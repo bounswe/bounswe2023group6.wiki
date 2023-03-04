@@ -8,7 +8,7 @@ One minor problem may be the number of open issues and pull requests, especially
 
 _- Ömer Talip Akalın_
 
-## [IVY](https://github.com/unifyai/ivy)
+## [Ivy](https://github.com/unifyai/ivy)
 
 Ivy is machine learning framework which unifies different popular machine learning frameworks into one and automates conversion between them. I find Ivy as an excellent github repository. It has a README which explains the purpose of the framework and gives different example usages. For the documentation, it has a website with lots of simple and explanatory visualizations. There is also a youtube channel where the founder of Ivy shares tutorials about the framework. 
 
