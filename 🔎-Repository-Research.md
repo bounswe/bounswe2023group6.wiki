@@ -15,3 +15,11 @@ Ivy is machine learning framework which unifies different popular machine learni
 One of the best features of Ivy is that they always encourage newcomers to create pull requests for issues. It has a wiki for contributing where they explain necessary things for both beginners and experienced developers. It also has a documentation for reviewing PRs. With all this together, the repository is always alive and new PRs are reviewed very quickly.
 
 _- Erkam Kavak_
+
+## [Angular](https://github.com/angular/angular)
+
+Angular is an open source Javascript framework written in TypeScript which is used to build fast and efficient single page applications. It has been developed and maintained by Google since 2009. It has a good README that explains how to use angular from zero. With angular repository's README, one can reach any subject of angular framework easily. Besides, it has community links for different platforms for people wanting to join angular community channels and be a part of a angular ecosystem.
+
+A very good feature of angular repository is that it is open anyone who wants to contribute the repository. It is open for creating issues and pull requests. In addition, angular also has a very good documentation page that explains every aspects of angular framework clearly. Having these features, angular is growing and being contributed by a large community every day. 
+
+_- Umut Demir_
