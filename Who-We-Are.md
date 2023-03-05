@@ -8,7 +8,7 @@ We are a group students who are taking this course.
 * Ömer Bahadıroğlu
 * Melih Portakal
 * [Emre Türker](https://github.com/bounswe/bounswe2023group6/wiki/Emre-T%C3%BCrker)
-* Erkam Kavak
+* [Erkam Kavak](https://github.com/bounswe/bounswe2023group6/wiki/Erkam-Kavak)
 * Ahmet Kudu 
 * Sena Özpınar
 * Hüseyin Çivi
