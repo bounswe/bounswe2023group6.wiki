@@ -6,7 +6,7 @@
     Who We Are
     </summary>
 
-* Umut Demir
+* [Umut Demir](https://github.com/bounswe/bounswe2023group6/wiki/Umut-Demir)
 * Ömer Bahadıroğlu
 * Melih Portakal
 * [Emre Türker](https://github.com/bounswe/bounswe2023group6/wiki/Emre-T%C3%BCrker)
