@@ -4,5 +4,5 @@
 
 **Who We Are**
 
-* [Person1]
-* [Person2]
+* [Member1]
+* [Member2]
