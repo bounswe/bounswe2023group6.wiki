@@ -2,9 +2,7 @@
 
 * [Home](https://github.com/bounswe/bounswe2023group6/wiki)
 <details>
-    <summary> 
-    Who We Are
-    </summary>
+    <summary> <a href="https://github.com/bounswe/bounswe2023group6/wiki/Who-We-Are">Who We Are</a></summary>
 
 * [Umut Demir](https://github.com/bounswe/bounswe2023group6/wiki/Umut-Demir)
 * Ömer Bahadıroğlu
