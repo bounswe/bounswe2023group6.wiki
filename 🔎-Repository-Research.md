@@ -23,3 +23,11 @@ Angular is an open source Javascript framework written in TypeScript which is us
 A very good feature of angular repository is that it is open anyone who wants to contribute the repository. It is open for creating issues and pull requests. In addition, angular also has a very good documentation page that explains every aspects of angular framework clearly. Having these features, angular is growing and being contributed by a large community every day. 
 
 _- Umut Demir_
+
+## [Numpy](https://github.com/numpy/numpy)
+
+NumPy is a popular Python library for numerical computing and data analysis. Its GitHub repository has a comprehensive documentation that covers everything from installation and basic usage to advanced features and customization. The repository also has an active issue tracker where users can report bugs, suggest new features, or ask questions about the library. The maintainers are responsive and usually provide helpful feedback in a timely manner. Additionally, the repository has a large community of contributors who help maintain the library and provide support to other users. 
+
+The NumPy library is widely used in scientific computing, machine learning, and data analysis due to its high performance and efficient data structures. Overall, the NumPy library on GitHub is a valuable resource for anyone working with numerical data in Python, with a strong community and dependable support. 
+
+_- Hüseyin Çivi_
