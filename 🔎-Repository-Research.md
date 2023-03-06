@@ -66,3 +66,8 @@ Some of the key features of GORM include:
 All considered GORM is a pretty useful tool. One minor downside of GORM could be its badly designed documentation. What I like about the most about the repository is its issues' being intuitive and ordered. 
 
 _- Emre Türker_
+
+## [Atlas-UI-Framework](https://github.com/mendix/Atlas-UI-Framework)
+Before discussing this repository, it is helpful to mention the Mendix platform on which I develop projects. Mendix is an academy that works with low code. The training at this academy is so powerful that there is no need for a repository to learn more about Mendix. It is the repository of Atlas-UI-Framework developers that I follow often. There are no so much companies that do work on low-code. The new low-code concept has just started to make a name for itself. In addition to the current UI components and widgets, this repository is made entirely in the components they designed themselves. They support the speed of the low-code back-end with powerful and creative components. Modern, stylish, and easy to use describe the Atlas UI design framework. You can get excellent responsive web, native mobile, and PWA solutions immediately by using pre-built templates, building blocks, and page layouts. Mendix allows developers to expand the system by combining components into larger patterns or producing reusable UI/UX packages.
+
+_- Ahmet Kudu_
