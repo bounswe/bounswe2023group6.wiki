@@ -78,3 +78,12 @@ Umbraco CMS is an open-source web content management system based on Microsoft's
 It has an active community of developers and users who contribute to its ongoing development and support. Overall, Umbraco CMS is a versatile and robust platform that can be customized to meet the unique needs of any organization. Its ease of use, flexibility, and active community make it a reliable choice for businesses looking for a CMS that can scale with their needs over time.
 
 _-Emre Sin_
+
+## [Scikit-learn](https://github.com/scikit-learn/scikit-learn)
+Scikit-learn is one of the popular Python libraries for machine learning that provides simple and efficient tools for data analysis. Its GitHub repository has a large and active open-source community where developers and users can contribute to the project's development, fix bugs, and suggest new features. The repository is well-organized and easy to navigate. Moreover, most of the Github features are used effectively.
+
+It has a simple README that explains how to get started and use the library and how to contribute to the development of the project. Users can create issues with good labels. Developers and community members respond to these issues and provide comments and solutions. Users can also submit pull requests to the repository to suggest changes or additions to the code. Pull requests are regularly reviewed by other developers and community members. Moreover, milestones are used effectively. They are helpful for showing improvements in each version of Scikit-learn and setting objectives with deadline. Besides, there is an useful and helpful discussion section. There is also a documentation that is comprehensive and user-friendly, with clear explanations and examples of how to use the library's many features. It includes user guide, API reference, various tutorials and examples to help users get started.
+
+One of the minor problems of this repository is that projects in the Projects section of the repository are not well organized and understandable. Also, large number of open issues can be considered as a problem.
+
+_- Süleyman Melih Portakal_
