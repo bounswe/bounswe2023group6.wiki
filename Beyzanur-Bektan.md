@@ -1,5 +1,3 @@
-# Beyzanur Bektan
-
 ## About Me
 Hi! I am Beyzanur. I am a junior Computer Engineering student at Bogazici University this year.
 
