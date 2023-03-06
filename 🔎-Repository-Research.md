@@ -49,3 +49,20 @@ The repository has over 162,000 stars and 77,000 forks on GitHub, which indicate
 Overall, Bootstrap is a powerful and flexible framework that has become a standard in web development, with a strong community and continuous development on GitHub.
 
 _- Ömer Bahadıroğlu_
+
+## [GORM](https://github.com/go-gorm/gorm)
+GORM is a popular ORM library for the Go programming language. It was originally developed for the Gin web framework, but can also be used as a standalone library in any Go project.
+
+Some of the key features of GORM include:
+
+* Database Support: GORM supports a wide range of database systems, including MySQL, PostgreSQL, SQLite, and Microsoft SQL Server. It also supports NoSQL databases such as MongoDB.
+
+* Object Mapping: GORM allows you to map Go structs to database tables, providing a simple and intuitive way to interact with databases using Go objects.
+
+* Associations: GORM provides support for associations between tables, such as one-to-one, one-to-many, and many-to-many relationships. This allows you to easily query related data and perform updates across multiple tables.
+
+* Transactions: GORM supports transactions, allowing you to perform multiple database operations as a single, atomic unit of work.
+
+All considered GORM is a pretty useful tool. One minor downside of GORM could be its badly designed documentation. What I like about the most about the repository is its issues' being intuitive and ordered. 
+
+_- Emre Türker_
