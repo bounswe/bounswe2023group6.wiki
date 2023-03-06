@@ -12,7 +12,7 @@ We are a group students who are taking this course.
 * Ahmet Kudu 
 * Sena Özpınar
 * [Hüseyin Çivi](https://github.com/bounswe/bounswe2023group6/wiki/H%C3%BCseyin-%C3%87ivi)
-* Ayberk Erdem
+* [Halis Ayberk Erdem](https://github.com/bounswe/bounswe2023group6/wiki/Halis-Ayberk-Erdem)
 * Beyzanur Bektan
 * [Ömer Talip Akalın](https://github.com/bounswe/bounswe2023group6/wiki/%C3%96mer-Talip-Akal%C4%B1n)
 * Emre Sin
