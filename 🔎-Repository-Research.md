@@ -31,3 +31,8 @@ NumPy is a popular Python library for numerical computing and data analysis. Its
 The NumPy library is widely used in scientific computing, machine learning, and data analysis due to its high performance and efficient data structures. Overall, the NumPy library on GitHub is a valuable resource for anyone working with numerical data in Python, with a strong community and dependable support. 
 
 _- Hüseyin Çivi_
+
+## [Ivy](https://github.com/unifyai/ivy)
+
+Ivy is a python library whose mission is to unify all machine learning frameworks such as TensorFlow, PyTorch, and Jax. It is an open source library where developers are able to contribute. It is in active development. Ivy's repository is frequently updated with bug fixes, new features, and performance improvements, demonstrating an active development community. 
+Apart from that the documentation being good, this also makes the repository more useful and better. The repository includes extensive documentation and examples to help users understand and use Ivy's capabilities. The repository also has a community support link which directs the user to a discord channel where the developers are able to discuss and ask questions to those who have more information.
