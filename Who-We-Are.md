@@ -5,7 +5,7 @@ We are a group students who are taking this course.
 ## Team Members
 
 * [Umut Demir](https://github.com/bounswe/bounswe2023group6/wiki/Umut-Demir)
-* Ömer Bahadıroğlu
+* [Ömer Bahadıroğlu](https://github.com/bounswe/bounswe2023group6/wiki/%C3%96mer-Bahad%C4%B1ro%C4%9Flu)
 * [Süleyman Melih Portakal](https://github.com/bounswe/bounswe2023group6/wiki/S%C3%BCleyman-Melih-Portakal)
 * [Emre Türker](https://github.com/bounswe/bounswe2023group6/wiki/Emre-T%C3%BCrker)
 * [Erkam Kavak](https://github.com/bounswe/bounswe2023group6/wiki/Erkam-Kavak)
