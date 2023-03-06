@@ -1,5 +1,5 @@
 ## About me
-will be edited soon.
+Hey! It's Ömer. I am a junior computer engineering student at Bogazici University.
 ## Skills
 will be edited soon.
 ## Contact
