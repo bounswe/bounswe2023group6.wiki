@@ -1,5 +1,4 @@
-## About Me
-will be edited soon
-## Skills
-will be edited
+## About Me 
+Hi it's Emre! I'm studying Computer Engineering at Bogazici University.
 ## Contacts
+[Linkedin](https://www.linkedin.com/in/emresin/)
