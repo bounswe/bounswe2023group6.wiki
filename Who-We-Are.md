@@ -15,4 +15,4 @@ We are a group students who are taking this course.
 * [Halis Ayberk Erdem](https://github.com/bounswe/bounswe2023group6/wiki/Halis-Ayberk-Erdem)
 * Beyzanur Bektan
 * [Ömer Talip Akalın](https://github.com/bounswe/bounswe2023group6/wiki/%C3%96mer-Talip-Akal%C4%B1n)
-* Emre Sin
+* [Emre Sin](https://github.com/bounswe/bounswe2023group6/wiki/Emre-Sin)
