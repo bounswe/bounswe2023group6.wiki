@@ -19,3 +19,7 @@
 </details>
 
 * [Repository Research](https://github.com/bounswe/bounswe2023group6/wiki/🔎-Repository-Research)
+
+## Meeting Notes
+* [Week 1 - 03.03.2022](https://github.com/bounswe/bounswe2023group6/wiki/Meeting-Notes-%231-03.03.2023)
+
