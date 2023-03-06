@@ -39,3 +39,13 @@ Ivy is a python library whose mission is to unify all machine learning framework
 Apart from that the documentation being good, this also makes the repository more useful and better. The repository includes extensive documentation and examples to help users understand and use Ivy's capabilities. The repository also has a community support link which directs the user to a discord channel where the developers are able to discuss and ask questions to those who have more information.
 
 _- Sena Özpınar_
+
+## [Bootstrap](https://github.com/twbs/bootstrap)
+
+Bootstrap is a popular open-source front-end web development framework maintained on GitHub. It was initially developed by Twitter and is now maintained by a community of developers. Bootstrap provides a collection of CSS and JavaScript files that can be used to create responsive, mobile-first web pages and web applications. It includes a wide range of UI components such as buttons, forms, alerts, navigation menus, modals, carousels, and more.
+
+The repository has over 162,000 stars and 77,000 forks on GitHub, which indicates its popularity and widespread use. The repository has over 1,300 contributors, demonstrating a strong community of developers who are actively contributing to the project. Its Github repository has also well explained guideline section for the ones who wants to contribute to the project. It also includes extensive documentation and examples, making it easy for developers to learn and use.
+
+Overall, Bootstrap is a powerful and flexible framework that has become a standard in web development, with a strong community and continuous development on GitHub.
+
+_- Ömer Bahadıroğlu_
