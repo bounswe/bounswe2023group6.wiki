@@ -3,6 +3,9 @@ Hello! My name is Hüseyin Çivi and I am a computer engineering student at Boğ
 
 # Skills
 * Java
+* Python
+* C++
+* Spring Boot
 
 # Contact
 * [Linkedin](https://www.linkedin.com/in/huseyincivi/)
