@@ -98,3 +98,8 @@ One of the problems of the Twint repository is that the tool can be prone to err
 Overall, I find the Twint repository to be a useful tool for scraping Twitter data. Its simplicity and ease of use make it accessible to users of all levels.
 
 _- Halis Ayberk Erdem_
+
+## [Pillow](https://github.com/python-pillow/Pillow)
+In today’s digital world, we come across lots of digital images. In case, we are working with Python programming language, it provides lot of image processing libraries to add image processing capabilities to digital images. One of the most popular ones, The Python Imaging Library (Pillow) adds image processing capabilities to your Python interpreter. This library provides extensive file format support, an efficient internal representation, and fairly powerful image processing capabilities. The core image library is designed for fast access to data stored in a few basic pixel formats. The Pillow library contains all the basic image processing functionality. You can do image resizing, rotation and transformation. Pillow module also allows you to pull some statistics data out of image using histogram method, which later can be used for statistical analysis and automatic contrast enhancement.
+
+_-Beyzanur Bektan_
