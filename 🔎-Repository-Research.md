@@ -87,3 +87,14 @@ It has a simple README that explains how to get started and use the library and 
 One of the minor problems of this repository is that projects in the Projects section of the repository are not well organized and understandable. Also, large number of open issues can be considered as a problem.
 
 _- Süleyman Melih Portakal_
+
+## [Twint](https://github.com/twintproject/twint)
+Twint is a powerful Twitter scraping tool written in Python that allows users to gather data from Twitter. The repository has become very well-liked thanks to its capacity to scrape Twitter data in bulk and offer insights on a variety of subjects. It has a README file that is comprehensive and provides clear instructions on how to install and use the tool. And there is also a wiki page which  includes more detailed information about setup and its features with several examples that demonstrate how to use Twint for various tasks such as searching for tweets, scraping user profiles, and more.
+
+One of the things that I like about the Twint repository is it does not use Twitter’s API  while extracting data from Twitter.  This is a very important feature of Twint because while accessing the Twitter API can be a formidable challenge due to the strict limitations on obtaining permissions, Twint presents an effective solution by allowing all users to extract data from Twitter without the need for such permissions.
+
+One of the problems of the Twint repository is that the tool can be prone to errors when scraping data from Twitter, especially when Twitter changes its API or its website layout.
+
+Overall, I find the Twint repository to be a useful tool for scraping Twitter data. Its simplicity and ease of use make it accessible to users of all levels.
+
+_- Halis Ayberk Erdem_
