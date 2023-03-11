@@ -1,10 +1,6 @@
-**Wiki**
+## 🏠  Home
 
-* [Home](https://github.com/bounswe/bounswe2023group6/wiki)
-
-
-* <details>
-    <summary> <a href="https://github.com/bounswe/bounswe2023group6/wiki/Who-We-Are">Who We Are</a></summary>
+## 👥 Team Members
 
    * [Umut Demir](https://github.com/bounswe/bounswe2023group6/wiki/Umut-Demir)
    * [Ömer Bahadıroğlu](https://github.com/bounswe/bounswe2023group6/wiki/%C3%96mer-Bahad%C4%B1ro%C4%9Flu)
@@ -18,12 +14,20 @@
    * [Beyzanur Bektan](https://github.com/bounswe/bounswe2023group6/wiki/Beyzanur-Bektan)
    * [Ömer Talip Akalın](https://github.com/bounswe/bounswe2023group6/wiki/%C3%96mer-Talip-Akal%C4%B1n)
    * [Emre Sin](https://github.com/bounswe/bounswe2023group6/wiki/Emre-Sin)
-</details>
 
-* [Repository Research](https://github.com/bounswe/bounswe2023group6/wiki/🔎-Repository-Research)
+## 🎮 Project
+## 📋   Meeting Notes
 
-## Meeting Notes
 * [Week 1 - 03.03.2022](https://github.com/bounswe/bounswe2023group6/wiki/Meeting-Notes-%231-03.03.2023)
 * [Week 2 - 03.10.2022](https://github.com/bounswe/bounswe2023group6/wiki/Meeting-Notes-%232-03.10.2023)
 
+
+## 🔬 Research
+
+* [Repository Research](https://github.com/bounswe/bounswe2023group6/wiki/🔎-Repository-Research)
+
+
+## 📑 Templates
+
+* Meeting Notes Template
 
