@@ -29,5 +29,5 @@
 
 ## 📑 Templates
 
-* Meeting Notes Template
+* [Meeting Notes Template](https://github.com/bounswe/bounswe2023group6/wiki/Meeting-Notes-Template)
 
