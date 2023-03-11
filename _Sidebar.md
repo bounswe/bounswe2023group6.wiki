@@ -30,4 +30,6 @@
 ## 📑 Templates
 
 * [Meeting Notes Template](https://github.com/bounswe/bounswe2023group6/wiki/Meeting-Notes-Template)
+* [Issue Template](https://github.com/bounswe/bounswe2023group6/wiki/Issue-Template)
+
 
