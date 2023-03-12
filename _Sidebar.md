@@ -16,6 +16,9 @@
    * [Emre Sin](https://github.com/bounswe/bounswe2023group6/wiki/Emre-Sin)
 
 ## 🎮 Project
+
+* [Requirements](https://github.com/bounswe/bounswe2023group6/wiki/Requirements)
+
 ## 📋   Meeting Notes
 
 * [Week 1 - 03.03.2022](https://github.com/bounswe/bounswe2023group6/wiki/Meeting-Notes-%231-03.03.2023)
