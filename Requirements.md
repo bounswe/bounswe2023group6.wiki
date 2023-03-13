@@ -25,7 +25,16 @@ To be filled.
    * 1.1.3.1.7 Users shall be able to send chat messages to other users.
 </details>
 <details><summary>1.1.3.2 User-Forum Interaction</summary></details>
-<details><summary>1.1.3.3 User-Event Interaction</summary></details>
+<details><summary>1.1.3.3 User-Event Interaction</summary>
+
+   * 1.1.3.3.1 Users shall be able to create events.
+   * 1.1.3.3.2 Users shall be able to update events.
+   * 1.1.3.3.3 Users shall be able to delete events
+   * 1.1.3.3.4 Users shall be able to participate in events.
+   * 1.1.3.3.5 Users shall be able to add details to the created events.
+   * 1.1.3.3.6 Users shall be able to create online or offline events.
+   * 1.1.3.3.7 Users shall be able to comment on the events.
+</details>
 <details><summary>1.1.3.4 User-Searchbar Interaction</summary> 
 
    * 1.1.3.4.1 Users shall be able to search posts, events, other users and groups.
