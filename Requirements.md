@@ -5,6 +5,20 @@ To be filled.
 ## 1. Functional Requirements
 ### 1.1 User Requirements
 <details><summary>1.1.1 Authentication</summary>
+<blockquote>
+<details><summary>1.1.1.1 Sign-Up</summary>
+</details>
+<details><summary>1.1.1.2 Email Verification</summary>
+</details>
+<details><summary>1.1.1.3 Login</summary>
+</details>
+<details><summary>1.1.1.4 Logout</summary>
+</details>
+<details><summary>1.1.1.5 Forgot Password</summary>
+</details>
+<details><summary>1.1.1.6 Change Password</summary>
+</details>
+</blockquote>
 </details>
 <details><summary>1.1.2 Profile</summary>
 <blockquote>
