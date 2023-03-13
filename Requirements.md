@@ -7,16 +7,46 @@ To be filled.
 <details><summary>1.1.1 Authentication</summary>
 <blockquote>
 <details><summary>1.1.1.1 Sign-Up</summary>
+
+   * 1.1.1.1.1 Guests shall provide their full name to sign up.
+   * 1.1.1.1.2 Guests shall provide a valid username to sign up.
+   * 1.1.1.1.3 Guests shall provide an unregistered  email address to sign up.
+   * 1.1.1.1.4 Guests shall provide a valid password to sign up.
+   * 1.1.1.1.5 Guests shall confirm their password to sign up.
+   * 1.1.1.1.6 Guests shall agree to the privacy policy and terms&conditions to sign up.
 </details>
 <details><summary>1.1.1.2 Email Verification</summary>
+
+   * 1.1.1.2.1 Guests shall receive a verification code via their registered email addresses.
+   * 1.1.1.2.2 Guests shall enter the verification code to complete the email verification process.
+
 </details>
 <details><summary>1.1.1.3 Login</summary>
+
+   * 1.1.1.3.1 Users shall enter their usernames or email addresses to login.
+   * 1.1.1.3.2 Users shall enter their passwords to login.
+
 </details>
 <details><summary>1.1.1.4 Logout</summary>
+
+   * 1.1.1.4.1 Users shall be able to logout.
+
 </details>
 <details><summary>1.1.1.5 Forgot Password</summary>
+
+   * 1.1.1.5.1 Users shall enter their registered email addresses.
+   * 1.1.1.5.2 Users shall receive a link to reset their passwords.
+   * 1.1.1.5.3 Users shall provide a new valid password.
+
 </details>
 <details><summary>1.1.1.6 Change Password</summary>
+
+   * 1.1.1.6.1 Users shall provide their current password.
+   * 1.1.1.6.2 Users shall provide a new password.
+   * 1.1.1.6.3 Users shall confirm their new password.
+   * 1.1.1.6.4 Users shall receive a verification code via their registered email addresses.
+   * 1.1.1.6.4 Users shall enter the verification code to change their password.
+
 </details>
 </blockquote>
 </details>
