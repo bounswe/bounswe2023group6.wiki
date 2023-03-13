@@ -36,4 +36,6 @@
 # Action Items
 |Action|Assignee|Deadline| Issue |
 | --- | --- | --- | --- |
-| TODO | Everyone | TODO | TODO |
+| Create Issue & Notes Template | Erkam Kavak & Ahmet Kudu | March 14, 23:59 | [#22](https://github.com/bounswe/bounswe2023group6/issues/22) |
+| Form the major topics of the draft on wiki | Sena Ozpinar | March 13, 23:59 | [#23](https://github.com/bounswe/bounswe2023group6/issues/23)|
+| Edit Github Issue labels | Erkam Kavak & Huseyin Civi | March 14, 23:59 | [#25](https://github.com/bounswe/bounswe2023group6/issues/25) |
