@@ -36,7 +36,7 @@ To be filled.
 
    * 1.1.1.5.1 Users shall enter their registered email addresses.
    * 1.1.1.5.2 Users shall receive a link to reset their passwords.
-   * 1.1.1.5.3 Users shall provide a new valid password.
+   * 1.1.1.5.3 Users shall create a new valid password using the link they received.
 
 </details>
 <details><summary>1.1.1.6 Change Password</summary>
