@@ -84,6 +84,10 @@ To be filled.
    * 1.1.3.2.12 Users shall be able to update comments.
    * 1.1.3.2.13 Users shall be able to downvote comments. 
    * 1.1.3.2.14 Users shall be able to add tags to their posts.
+   * 1.1.3.2.15 Users shall be able to reply to posts.
+   * 1.1.3.2.16 Users shall be able to reply to comments.
+
+   
 
 </details>
 <details><summary>1.1.3.3 User-Event Interaction</summary>
