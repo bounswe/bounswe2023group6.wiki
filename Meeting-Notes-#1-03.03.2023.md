@@ -6,7 +6,7 @@
 **Participants**: 
 - Ahmet Kudu
 - Ayberk Erdem 
-- Beyzanur Bektaş
+- Beyzanur Bektan
 - Emre Türker
 - Erkam Kavak
 - Hüseyin Çivi
