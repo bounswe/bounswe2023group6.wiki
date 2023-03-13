@@ -45,7 +45,7 @@ To be filled.
    * 1.1.1.6.2 Users shall provide a new password.
    * 1.1.1.6.3 Users shall confirm their new password.
    * 1.1.1.6.4 Users shall receive a verification code via their registered email addresses.
-   * 1.1.1.6.4 Users shall enter the verification code to change their password.
+   * 1.1.1.6.5 Users shall enter the verification code to change their password.
 
 </details>
 </blockquote>
