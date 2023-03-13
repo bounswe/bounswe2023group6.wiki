@@ -15,6 +15,7 @@ To be filled.
 <details><summary>1.1.3 User Interactions</summary>
 <blockquote>
 <details><summary>1.1.3.1 User-User Interaction</summary>
+
    * 1.1.3.1.1 Users shall be able to view profiles of other users.
    * 1.1.3.1.2 Users shall be able to follow other users.
    * 1.1.3.1.3 Users shall be able to invite other users to the events. 
