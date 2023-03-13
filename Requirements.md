@@ -68,7 +68,24 @@ To be filled.
    * 1.1.3.1.6 Users shall be able to report other users.
    * 1.1.3.1.7 Users shall be able to send chat messages to other users.
 </details>
-<details><summary>1.1.3.2 User-Forum Interaction</summary></details>
+<details><summary>1.1.3.2 User-Forum Interaction</summary>
+
+   * 1.1.3.2.1 Users shall be able to create posts.
+   * 1.1.3.2.2 Users shall be able to update their posts.
+   * 1.1.3.2.3 Users shall be able to delete their posts. 
+   * 1.1.3.2.4 Users shall be able to create comments.
+   * 1.1.3.2.5 Users shall be able to update their comments.
+   * 1.1.3.2.6 Users shall be able to delete their comments.
+   * 1.1.3.2.7 Users shall be able to report posts.
+   * 1.1.3.2.8 Users shall be able to report comments. 
+   * 1.1.3.2.9 Users shall be able to comment on posts.
+   * 1.1.3.2.10 Users shall be able to upvote posts.
+   * 1.1.3.2.11 Users shall be able to downvote posts.
+   * 1.1.3.2.12 Users shall be able to update comments.
+   * 1.1.3.2.13 Users shall be able to downvote comments. 
+   * 1.1.3.2.14 Users shall be able to add tags to their posts.
+
+</details>
 <details><summary>1.1.3.3 User-Event Interaction</summary>
 
    * 1.1.3.3.1 Users shall be able to create events.
