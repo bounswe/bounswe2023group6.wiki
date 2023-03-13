@@ -41,6 +41,8 @@
 | Documenting Requirements for User - Searchbar Interaction and Admin | Melih Portakal | March 14, 23:59 | [#24](https://github.com/bounswe/bounswe2023group6/issues/25) |
 | Edit Github Issue labels | Erkam Kavak & Huseyin Civi | March 14, 23:59 | [#25](https://github.com/bounswe/bounswe2023group6/issues/25) |
 | Create Meeting Notes #3 | Omer Talip Akalin | March 13, 23:59 | [#26](https://github.com/bounswe/bounswe2023group6/issues/26) |
+| Documenting Profile Requirements | Ahmet Kudu | March 13, 23:59 | [#27](https://github.com/bounswe/bounswe2023group6/issues/27) |
+
 
 
 
