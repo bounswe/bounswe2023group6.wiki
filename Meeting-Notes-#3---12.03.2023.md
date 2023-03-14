@@ -44,6 +44,7 @@
 | Documenting Profile Requirements | Ahmet Kudu | March 13, 23:59 | [#27](https://github.com/bounswe/bounswe2023group6/issues/27) |
 | Documenting Requirements for User-User Interaction | Ömer Bahadıroğlu | March 14, 23:59|[#28](https://github.com/bounswe/bounswe2023group6/issues/28)|
 | Documenting Requirements for Authentication | Ayberk Erdem | March 14, 23:59|[#30](https://github.com/bounswe/bounswe2023group6/issues/30)|
+| Documenting Requirements for User-Events Interaction | Emre Türker | March 14, 23:59|[#29](https://github.com/bounswe/bounswe2023group6/issues/29)
 
 
 
