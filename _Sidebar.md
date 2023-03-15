@@ -19,6 +19,7 @@
 ## 🎮 Project
 
 * [Requirements](https://github.com/bounswe/bounswe2023group6/wiki/Requirements)
+* [Questions About the Requirements](https://github.com/bounswe/bounswe2023group6/wiki/Questions-About-the-Requirements)
 
 ## 📋   Meeting Notes
 
