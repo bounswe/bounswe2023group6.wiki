@@ -51,11 +51,21 @@ To be filled.
 </blockquote>
 </details>
 <details><summary>1.1.2 Profile</summary>
-<blockquote>
-<details><summary>1.1.2.10 Interests / Tags</summary></details>
-<details><summary>1.1.2.11 User Type Specific Profile Tags</summary></details>
-</blockquote>
+
+  * 1.1.2.1 All users shall be able to show their own profile pages.
+  * 1.1.2.2 All users shall be able to show the other profile pages which are visible.
+  * 1.1.2.3 All users shall be able to delete their own profile pages.
+  * 1.1.2.4 All users shall be able to edit their profile pictures on the profile page.
+  * 1.1.2.5 All users shall be able to edit their own biographies on the profile page.
+  * 1.1.2.6 All users shall be able to show their own roles on the profile page.
+  * 1.1.2.7 All users shall be able to edit their visibility to others on the profile page.
+  * 1.1.2.8 All users shall be able to edit their interests on the profile page.
+  * 1.1.2.9 All users shall be able to have tags on the profile page.
+  * 1.1.2.10 All users shall be able to write titles that are members of communities on the profile page.
+  * 1.1.2.11 All users shall be able to show their attended event history on the profile page.
+
 </details>
+
 <details><summary>1.1.3 User Interactions</summary>
 <blockquote>
 <details><summary>1.1.3.1 User-User Interaction</summary>
