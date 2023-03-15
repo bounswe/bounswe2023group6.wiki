@@ -126,6 +126,12 @@ To be filled.
 
 ### 1.2 System Requirements
 
+<details><summary>1.2.5 Annotation</summary>
+</details>
+
+<details><summary>1.2.6 Search</summary>
+</details>
+
 ## 2. Non-Functional Requirements
 <details><summary>2.3 Accessibility & Availability</summary>
 
