@@ -127,3 +127,20 @@ To be filled.
 ### 1.2 System Requirements
 
 ## 2. Non-Functional Requirements
+<details><summary>2.3 Accessibility & Availability</summary>
+
+  * 2.3.1 Language of the system shall be English.
+  * 2.3.2 The web interface and the android application shall support the same functionality.
+  * 2.3.3 The platform should support [UTF-8](https://en.wikipedia.org/wiki/UTF-8) character encoding.
+
+</details>
+
+<details>
+  <summary><b>2.4. Performance and Reliability</b></summary>
+
+  * 2.4.1. The platform shall respond to any request in at most 5 seconds.
+  * 2.4.2. The platform shall support at least 10000 user accounts. 
+  * 2.4.3. The platform shall take a backup of the database every day. 
+
+
+</details>
