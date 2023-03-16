@@ -157,6 +157,29 @@ To be filled.
 </details>
 
 ## 2. Non-Functional Requirements
+
+<details><summary>2.1 Security</summary>
+
+  * 2.1.1 The system shall use HTTPS protocol. 
+  * 2.1.2 The system shall meet the modern SSL requirements.
+  * 2.1.3 All sensitive user data, such as passwords, shall be encrypted using a salted hashing algorithm(such as SHA-256).
+  * 2.1.4 Users shall be notified of suspicious activities of their accounts.
+  * 2.1.5 Users shall be notified in the event of a password change.
+
+</details>
+
+<details><summary>2.2 Privacy</summary>
+
+  * 2.2.1 The system shall strictly adhere to the regulations of GDPR and KVKK.
+  * 2.2.2 The data usage of the users shall be clearly stated in system’s policies.
+  * 2.2.3 Users shall be notified when the data policies change.
+  * 2.2.4 The privacy policy and user agreement shall be made available for users to read, accept, or decline.
+  * 2.2.5 Users should have the ability to download their personal data as allowed by the regulations.
+  * 2.2.6? Groups should have the option to adjust their privacy settings, allowing them to choose whether they are visible to the public or kept private.
+  * 2.2.7? Events should have the option to adjust their privacy settings, allowing them to be either publicly visible or restricted.
+
+</details>
+
 <details><summary>2.3 Accessibility & Availability</summary>
 
   * 2.3.1 Language of the system shall be English.
