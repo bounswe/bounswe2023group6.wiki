@@ -126,6 +126,30 @@ To be filled.
 
 ### 1.2 System Requirements
 
+<details><summary>1.2.1 Recommendation</summary>
+
+  * 1.2.1.1 The platform shall provide recommendations to users based on their previous activities.
+  * 1.2.1.2 The platform shall provide recommendations according to tags.
+  * 1.2.1.3 The recommendations provided by the platform shall be able to be visible on the home page.
+  * 1.2.1.4 The platform shall provide recommendations regarding users' interests.
+  * 1.2.1.5 The platform shall hierarchize the information used to make recommendations.
+</details>
+
+<details><summary>1.2.3 Forum</summary>
+
+  * 1.2.3.1 Posts that are created by users shall be visible in the forum.
+  * 1.2.3.2 Names of the post owners shall be visible in the forum.
+  * 1.2.3.3 Creating dates of the posts shall be visible in the forum.
+  * 1.2.3.4 Related tags of the posts shall be visible in the forum.
+  * 1.2.3.5 Number of upvotes given to the posts shall be visible in the forum.
+  * 1.2.3.6 Number of downvotes given to the posts shall be visible in the forum.
+  * 1.2.3.7 Number of upvotes given to the comments shall be visible in the forum.
+  * 1.2.3.8 Number of downvotes given to the comments shall be visible in the forum.
+  * 1.2.3.9 The platform shall mark posts of the post owners as "Original Poster".
+  * 1.2.3.10 The platform shall mark comments of the post owners as "Original Poster".
+  * 1.2.3.11 The platform shall sort posts in the forum according to their creating dates. 
+</details>
+
 <details><summary>1.2.5 Annotation</summary>
 </details>
 
