@@ -151,6 +151,13 @@ To be filled.
 </details>
 
 <details><summary>1.2.5 Annotation</summary>
+
+  * 1.2.5.1 Texts shall be annotated in the forum.
+  * 1.2.5.2 URL shall be annotated in the forum.
+  * 1.2.5.3 Images shall be annotated in the forum.
+  * 1.2.5.4 Annotations should comply to the [W3 Web Annotation Data Model](https://www.w3.org/TR/annotation-model/#annotations).
+  * 1.2.5.5 Texts can be highlighted in the forum.
+
 </details>
 
 <details><summary>1.2.6 Search</summary>
