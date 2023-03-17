@@ -161,6 +161,20 @@ To be filled.
 </details>
 
 <details><summary>1.2.6 Search</summary>
+
+* 1.2.6.1  All posts shall be searched in the forum.
+* 1.2.6.2  All events shall be searched in the forum.
+* 1.2.6.3  All groups shall be searched in the forum.
+* 1.2.6.4  All users shall be searched in the forum.
+* 1.2.6.5  All esport players shall be searched in the forum.
+* 1.2.6.6  Search is semantic.
+* 1.2.6.7  Searches shall be filtered by tags.
+* 1.2.6.8  Searches shall be filtered by sorting (nearest - furthest).
+* 1.2.6.9  Searches shall be filtered by titles.
+* 1.2.6.10  Searches shall be filtered by teams.
+* 1.2.6.11 Searches shall be filtered by companies.
+* 1.2.6.12 Searches shall be filtered by geotag.
+
 </details>
 
 ## 2. Non-Functional Requirements
