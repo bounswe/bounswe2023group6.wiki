@@ -167,7 +167,7 @@ To be filled.
 * 1.2.6.3  All groups shall be searched in the forum.
 * 1.2.6.4  All users shall be searched in the forum.
 * 1.2.6.5  All esport players shall be searched in the forum.
-* 1.2.6.6  Search is semantic.
+* 1.2.6.6  Search shall be semantic.
 * 1.2.6.7  Searches shall be filtered by tags.
 * 1.2.6.8  Searches shall be filtered by sorting (nearest - furthest).
 * 1.2.6.9  Searches shall be filtered by titles.
