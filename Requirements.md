@@ -149,6 +149,18 @@ To be filled.
   * 1.2.3.10 The platform shall mark comments of the post owners as "Original Poster".
   * 1.2.3.11 The platform shall sort posts in the forum according to their creating dates. 
 </details>
+<details><summary>1.2.4 Events</summary>
+
+  * 1.2.4.1 Events shall be either online or offline.
+  * 1.2.4.2 Offline events shall contain geotag information.
+  * 1.2.4.3 Events shall contain the location information.
+  * 1.2.4.4 Events shall contain the date information.
+  * 1.2.4.5 Events shall contain the time information.
+  * 1.2.4.6 Events shall contain the quota information.
+  * 1.2.4.7 Events shall contain the number of people participating in it.
+  * 1.2.4.8 Events shall contain a brief description.
+  * 1.2.4.9 Events shall be searchable by the users. 
+</details>
 
 <details><summary>1.2.5 Annotation</summary>
 
