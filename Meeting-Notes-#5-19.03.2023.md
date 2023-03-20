@@ -17,7 +17,7 @@
 - Umut Demir
 
 # Agenda:
-- Discussing what does the latest assignment on mock-ups tell us.
+- Discussing what the latest assignment on mock-ups tells us.
 - Discussing which tool to use for designing the mock-ups
 
 # Discussion Notes
