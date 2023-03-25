@@ -57,13 +57,16 @@
 # Action Items
 |Action|Assignee|Deadline| Issue |
 | --- | --- | --- | --- |
-| Creating mock-ups for homepage (web,mobile) | Assignees | DD/MM/YYYY | [Related Issue]() |
-| Creating mock-ups for forum and post creation (web) | Assignees | DD/MM/YYYY | [Related Issue]() |
-| Creating mock-ups for forum and post creation (mobile) | Assignees | DD/MM/YYYY | [Related Issue]() |
-| Creating mock-ups for forum and post creation (mobile) | Assignees | DD/MM/YYYY | [Related Issue]() |
-| Creating mock-ups for forum and post creation (mobile) | Assignees | DD/MM/YYYY | [Related Issue]() |
-| Creating mock-ups for forum and post creation (mobile) | Assignees | DD/MM/YYYY | [Related Issue]() |
-| Creating mock-ups for forum and post creation (mobile) | Assignees | DD/MM/YYYY | [Related Issue]() |
-| Creating mock-ups for forum and post creation (mobile) | Assignees | DD/MM/YYYY | [Related Issue]() |
-| Creating mock-ups for forum and post creation (mobile) | Assignees | DD/MM/YYYY | [Related Issue]() |
+| Creating mock-ups for homepage (web,mobile) | Ömer Bahadıroğlu | 25.03.2023 | [Related Issue]() |
+| Creating mock-ups for forum section and post creation (web) | Ayberk Erdem | 25.03.2023 | [Related Issue]() |
+| Creating mock-ups for forum section and post creation (mobile) | Beyzanur Bektan | 25.03.2023 | [Related Issue]() |
+| Creating mock-ups for displaying a post (web,mobile) | Ömer Talip Akalın | 25.03.2023 | [Related Issue]() |
+| Creating mock-ups for event section and event creation (web) | Erkam Kavak | 25.03.2023 | [Related Issue]() |
+| Creating mock-ups for event section and event creation (mobile) | Ahmet Kudu | 25.03.2023 | [Related Issue]() |
+| Creating mock-ups for displaying an event (web,mobile) | Emre Sin | DD/MM/YYYY | [Related Issue]() |
+| Creating mock-ups for group finding section and group-finding-post creation (web) | Sena Özpınar | 25.03.2023 | [Related Issue]() |
+| Creating mock-ups for group finding section and group-finding-post creation (mobile) | Hüseyin Çivi | 25.03.2023 | [Related Issue]() |
+| Creating mock-ups for displaying group-finding-post (web,mobile) | Melih Portakal | 25.03.2023 | [Related Issue]() |
+| Creating mock-ups for profile page (web,mobile) | Emre Türker | 25.03.2023 | [Related Issue]() |
+| Creating mock-ups for searchbar filtering (mobile) | Umut Demir | 25.03.2023 | [Related Issue]() |
 
