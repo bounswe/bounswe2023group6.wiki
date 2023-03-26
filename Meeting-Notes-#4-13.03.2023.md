@@ -6,7 +6,7 @@
 :busts_in_silhouette: **Participants**: 
 - Ahmet Kudu
 - Ayberk Erdem 
-- Beyzanur Bektaş
+- Beyzanur Bektan
 - Emre Türker
 - Emre Sin
 - Erkam Kavak
