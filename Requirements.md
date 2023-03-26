@@ -96,6 +96,8 @@ To be filled.
    * 1.1.3.2.14 Users shall be able to add tags to their posts.
    * 1.1.3.2.15 Users shall be able to reply to posts.
    * 1.1.3.2.16 Users shall be able to reply to comments.
+   * 1.1.3.2.17 Users shall be able to select the type of their posts.
+   * 1.1.3.2.18 Users shall be able to filter posts in the forum according to their types.
 
    
 
