@@ -6,7 +6,7 @@
 :busts_in_silhouette: **Participants**: 
 - Ahmet Kudu
 - Ayberk Erdem 
-- Beyzanur Bektaş
+- Beyzanur Bektan
 - Emre Türker
 - Erkam Kavak
 - Hüseyin Çivi
@@ -33,6 +33,6 @@
 |Action|Assignee|Deadline| Issue |
 | --- | --- | --- | --- |
 | Create Meeting Notes #5 | Emre Türker | 27/03/2023| [#39](https://github.com/bounswe/bounswe2023group6/issues/39) |
-| Create Mock-up Scenario-1 | Ahmet Kudu - Ayberk Erdem - Beyzanur Bektaş - Erkam Kavak | 27/03/2023 | [Related Issue]() |
+| Create Mock-up Scenario-1 | Ahmet Kudu - Ayberk Erdem - Beyzanur Bektan - Erkam Kavak | 27/03/2023 | [Related Issue]() |
 | Create Mock-up Scenario-2 | Melih Portakal - Hüseyin Çivi - Ömer Akalın - Ömer Bahadıroğlu| 27/03/2023 | [Related Issue]() |
 | Create Mock-up Scenario-3 | Emre Türker - Sena Özpınar - Umut Demir - Emre Sin | 27/03/2023 | [Related Issue]() |
