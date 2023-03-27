@@ -162,6 +162,7 @@ To be filled.
   * 1.2.4.7 Events shall contain the number of people participating in it.
   * 1.2.4.8 Events shall contain a brief description.
   * 1.2.4.9 Events shall be searchable by the users. 
+  * 1.2.4.10 Events shall be able to contain tags.
 </details>
 
 <details><summary>1.2.5 Annotation</summary>
