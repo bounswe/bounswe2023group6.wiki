@@ -67,6 +67,6 @@
 | Creating mock-ups for group finding section and group-finding-post creation (web) | Sena Özpınar | 27.03.2023 | [Related Issue]() |
 | Creating mock-ups for group finding section and group-finding-post creation (mobile) | Hüseyin Çivi | 27.03.2023 | [Related Issue]() |
 | Creating mock-ups for displaying group-finding-post (web,mobile) | Melih Portakal | 27.03.2023 | [#46](https://github.com/bounswe/bounswe2023group6/issues/46) |
-| Creating mock-ups for profile page (web,mobile) | Emre Türker | 27.03.2023 | [Related Issue]() |
+| Creating mock-ups for profile page (web,mobile) | Emre Türker | 27.03.2023 | [#55](https://github.com/bounswe/bounswe2023group6/issues/55) |
 | Creating mock-ups for searchbar filtering (mobile) | Umut Demir | 27.03.2023 | [Related Issue]() |
 
