@@ -61,7 +61,7 @@
 | Creating mock-ups for forum section and post creation (web) | Ayberk Erdem | 27.03.2023 | [Related Issue]() |
 | Creating mock-ups for forum section and post creation (mobile) | Beyzanur Bektan | 27.03.2023 | [Related Issue]() |
 | Creating mock-ups for displaying a post (web, mobile) | Ömer Talip Akalın | 27.03.2023 | [#51](https://github.com/bounswe/bounswe2023group6/issues/51) |
-| Creating mock-ups for event section and event creation (web) | Erkam Kavak | 27.03.2023 | [Related Issue]() |
+| Creating mock-ups for event section and event creation (web) | Erkam Kavak | 27.03.2023 | [#42](https://github.com/bounswe/bounswe2023group6/issues/42) |
 | Creating mock-ups for event section and event creation (mobile) | Ahmet Kudu | 27.03.2023 | [#54](https://github.com/bounswe/bounswe2023group6/issues/54) |
 | Creating mock-ups for displaying an event (web,mobile) | Emre Sin | 27.03.2023 | [Related Issue]() |
 | Creating mock-ups for group finding section and group-finding-post creation (web) | Sena Özpınar | 27.03.2023 | [Related Issue]() |
