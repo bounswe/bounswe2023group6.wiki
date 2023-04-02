@@ -68,6 +68,7 @@ To be filled.
 
 <details><summary>1.1.3 User Interactions</summary>
 <blockquote>
+
 <details><summary>1.1.3.1 User-User Interaction</summary>
 
    * 1.1.3.1.1 Users shall be able to view profiles of other users.
@@ -78,6 +79,7 @@ To be filled.
    * 1.1.3.1.6 Users shall be able to report other users.
    * 1.1.3.1.7 Users shall be able to send chat messages to other users.
 </details>
+
 <details><summary>1.1.3.2 User-Forum Interaction</summary>
 
    * 1.1.3.2.1 Users shall be able to create posts.
@@ -99,8 +101,6 @@ To be filled.
    * 1.1.3.2.17 Users shall be able to select the type of their posts.
    * 1.1.3.2.18 Users shall be able to filter posts in the forum according to their types.
 
-   
-
 </details>
 <details><summary>1.1.3.3 User-Event Interaction</summary>
 
@@ -112,11 +112,21 @@ To be filled.
    * 1.1.3.3.6 Users shall be able to create online or offline events.
    * 1.1.3.3.7 Users shall be able to comment on the events.
 </details>
-<details><summary>1.1.3.4 User-Searchbar Interaction</summary> 
+<details><summary>1.1.3.4 User-Group Interaction</summary>
 
-   * 1.1.3.4.1 Users shall be able to search posts, events, other users and groups.
-   * 1.1.3.4.2 Users shall be able to filter search results with regards to the tag.
-   * 1.1.3.4.3 Users shall be able to see their search history.
+   * 1.1.3.4.1 Users shall be able to create LFGs.
+   * 1.1.3.4.2 Users shall be able to update LFGs.
+   * 1.1.3.4.3 Users shall be able to delete LFGs.
+   * 1.1.3.4.4 Users shall be able to join groups (via LFG).
+   * 1.1.3.4.5 Users shall be able to add details (see 1.2.7) to LFG during the creation.
+   * 1.1.3.4.6 Users shall be able to comment on the LFGs.
+
+</details>
+<details><summary>1.1.3.5 User-Searchbar Interaction</summary> 
+
+   * 1.1.3.5.1 Users shall be able to search posts, events, other users and groups.
+   * 1.1.3.5.2 Users shall be able to filter search results with regards to the tag.
+   * 1.1.3.5.3 Users shall be able to see their search history.
 </details>
 </blockquote>
 </details>
@@ -189,6 +199,22 @@ To be filled.
 * 1.2.6.10  Searches shall be filtered by teams.
 * 1.2.6.11 Searches shall be filtered by companies.
 * 1.2.6.12 Searches shall be filtered by geotag.
+
+</details>
+
+<details><summary>1.2.7 Groups</summary>
+
+  * 1.2.7.1 LFG that are created by users shall be visible in the groups.
+  * 1.2.7.2 Title of the LFG shall be visible in the groups.
+  * 1.2.7.3 Creator of the LFG shall be visible in the groups.
+  * 1.2.7.4 Creation date of the LFG shall be visible in the groups.
+  * 1.2.7.5 Related tags of the LFG shall be visible in the groups.
+  * 1.2.7.6 LFGs shall contain the name of the game, title, required platform, required language, mic/cam required and member capacity informations.
+  * 1.2.7.7 LFGs shall contain a brief description.
+  * 1.2.7.8 LFGs shall be searchable by the users. 
+  * 1.2.7.9 LFGs shall be able to contain tags.
+  * 1.2.7.10 Number of upvotes given to the comments on LFG, shall be visible.
+  * 1.2.7.11 Number of downvotes given to the comments on LFG, shall be visible.
 
 </details>
 
