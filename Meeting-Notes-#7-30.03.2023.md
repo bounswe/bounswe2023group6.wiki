@@ -1,32 +1,35 @@
-:date: **Date**: \
-:world_map:  **Location**: \
-:clock1: **Time**: \
-:pencil2: **Note Taker**:
+:date: **Date**: 30.03.2001\
+:world_map:  **Location**: Google Meet\
+:clock1: **Time**: 20.30-22.30\
+:pencil2: **Note Taker**: Umut Demir
 
 :busts_in_silhouette: **Participants**: 
 - Ahmet Kudu
 - Ayberk Erdem 
-- Beyzanur Bektaş
 - Emre Türker
-- Erkam Kavak
 - Hüseyin Çivi
 - Melih Portakal
 - Ömer Akalın
 - Ömer Bahadıroğlu
-- Sena Özpınar
 - Umut Demir
 
 # Agenda:
-- 
--  
+- Review mock-ups and discuss its compability with glossary and.
+- Discuss whether we need to have a game page.
+- Discuss differences between guest user and registered user.
+- Decide how to start UML diagrams.
+- Discuss about created issues.
 
 # Discussion Notes
-- 
-- 
-- 
+- Issues is not compatible with templates. All issues must be edited wrt issue template.
+- We need to have a guide page for games.
+- All participants of this group will write glossary of their mock ups pages.
+- Requirements for guest users is necessary.
+- There will be 5 main part for UML diagram: forum, event, group, account, and search.
+- We will use miro for drawing UML diagram.
 
 # Action Items
 |Action|Assignee|Deadline| Issue |
 | --- | --- | --- | --- |
-| Action Name | Assignees | DD/MM/YYYY | [Related Issue]() |
-| Action Name | Assignees | DD/MM/YYYY | [Related Issue]() |
+| Create UML Diagram for Search Bar | Umut Demir | 02/02/2023 | [Related Issue](https://github.com/bounswe/bounswe2023group6/issues/60) |
+
