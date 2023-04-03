@@ -1,5 +1,7 @@
 # Glossary
-To be filled.
+- **Event**: Planned organization in which the attendees are users of this platform.
+- **Geolocation**: The actual location(latitude and longitude) of the user.
+- **Tag**: Identification labels of posts, events, groups, and forums. 
 
 # Requirements
 ## 1. Functional Requirements
