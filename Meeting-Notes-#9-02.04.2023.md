@@ -45,5 +45,6 @@
 | Adding meeting notes #9 | Beyzanur Bektan | 04/04/2023 | [#65](https://github.com/bounswe/bounswe2023group6/issues/65) |
 | Adding requirements for group finding | Ömer Bahadıroğlu | 04/04/2023 | [#63](https://github.com/bounswe/bounswe2023group6/issues/63) |
 | Creating UML diagram for account | Sena Özpınar | 07/04/2023 | [Related Issue]() |
+| Adding requirements for guest user | Sena Özpınar | 07/04/2023 | [Related Issue]() |
 
 
