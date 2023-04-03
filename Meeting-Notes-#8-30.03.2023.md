@@ -33,5 +33,8 @@
 | --- | --- | --- | --- |
 | Create UML Diagram for Search Bar | Umut Demir | 02/04/2023 | [Related Issue](https://github.com/bounswe/bounswe2023group6/issues/60) |
 | Creating a use-case diagram about event creation, viewing, deleting, and editing | Ahmet Kudu | 03/04/2023 | [#58](https://github.com/bounswe/bounswe2023group6/issues/58) |
+| Keeping glossary about Event requirements | Ahmet Kudu | 03/04/2023 | [#66](https://github.com/bounswe/bounswe2023group6/issues/66) |
+
+
 
 
