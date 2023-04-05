@@ -32,6 +32,7 @@
 * [Meeting #7 - 26.03.2023](https://github.com/bounswe/bounswe2023group6/wiki/Meeting-Notes-%237-26.03.2023)
 * [Meeting #8 - 30.03.2023](https://github.com/bounswe/bounswe2023group6/wiki/Meeting-Notes-%238-30.03.2023)
 * [Meeting #9 - 02.04.2023](https://github.com/bounswe/bounswe2023group6/wiki/Meeting-Notes-%239-02.04.2023)
+* [Meeting #10 - 04.04.2023](https://github.com/bounswe/bounswe2023group6/wiki/Meeting-Notes-%2310---04.04.2023)
 
 
 ## 🔬 Research
