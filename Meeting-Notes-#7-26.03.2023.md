@@ -1,4 +1,4 @@
-:date: **Date**: 26.03.2001\
+:date: **Date**: 26.03.2023\
 :world_map:  **Location**: Google Meet\
 :clock1: **Time**: 20.30-23.30\
 :pencil2: **Note Taker**: Ümmü Sena Özpınar
