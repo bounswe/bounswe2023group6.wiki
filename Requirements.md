@@ -2,6 +2,37 @@
 - **Event**: Planned organization in which the attendees are users of this platform.
 - **Geolocation**: The actual location(latitude and longitude) of the user.
 - **Tag**: Identification labels of posts, events, groups, and forums. 
+- **Guest**: açıklama
+- **User**: açıklama
+- **LFG**: açıklama
+- **Downvoote**: açıklama
+- **Upvote**: açıklama
+- **Creator of the LFG**: açıklama
+- **Company**: açıklama
+- **Team**: açıklama
+- **Esport Player**: açıklama
+- **Group**: açıklama
+- **Post**: açıklama
+- **Quota**: açıklama
+- **Original Poster**: açıklama
+- **Recommendation**: açıklama
+- **Admin**: açıklama
+- **Searchbar**: açıklama
+- **Comment**: açıklama
+- **Chat**: açıklama
+- **Report**: açıklama
+- **Block**: açıklama
+- **Ban**: açıklama
+- **History**: açıklama
+- **Visibility**: açıklama
+- **Authentication**: açıklama
+- **Post Owner**: açıklama
+- **System**: açıklama
+- **tanım**: açıklama
+- **tanım**: açıklama
+- **tanım**: açıklama
+- **tanım**: açıklama
+- **tanım**: açıklama
 
 # Requirements
 ## 1. Functional Requirements
