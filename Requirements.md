@@ -82,12 +82,11 @@
   * 1.1.2.5 All users shall be able to edit their about sections on the profile page.
   * 1.1.2.6 All users shall be able to show their own roles on the profile page.
   * 1.1.2.7 All users shall be able to edit their profile status (visibility) to others on the profile page.
-  * 1.1.2.8 All users shall be able to edit their interests on the profile page.
-  * 1.1.2.9 All users shall be able to have tags on the profile page.
-  * 1.1.2.10 All users shall be able to write titles that are members of communities on the profile page.
-  * 1.1.2.11 All users shall be able to show their attended event history on the profile page.
-  * 1.1.2.12 All users shall be able to show their upcoming events they will be attending.
-  * 1.1.2.13 All users shall be able to show their like history on their profile page
+  * 1.1.2.8 All users shall be able to have tags on the profile page.
+  * 1.1.2.9 All users shall be able to write titles that are members of communities on the profile page.
+  * 1.1.2.10 All users shall be able to show their attended event history on the profile page.
+  * 1.1.2.11 All users shall be able to show their upcoming events they will be attending.
+  * 1.1.2.12 All users shall be able to show their like history on their profile page
 
 </details>
 
@@ -168,8 +167,7 @@
   * 1.2.1.1 The platform shall provide recommendations to users based on their previous activities.
   * 1.2.1.2 The platform shall provide recommendations according to tags.
   * 1.2.1.3 The recommendations provided by the platform shall be able to be visible on the home page.
-  * 1.2.1.4 The platform shall provide recommendations regarding users' interests.
-  * 1.2.1.5 The platform shall hierarchize the information used to make recommendations.
+  * 1.2.1.4 The platform shall hierarchize the information used to make recommendations.
 </details>
 
 <details><summary>1.2.3 Forum</summary>
