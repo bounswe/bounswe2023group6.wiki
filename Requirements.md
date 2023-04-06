@@ -2,37 +2,27 @@
 - **Event**: Planned organization in which the attendees are users of this platform.
 - **Geolocation**: The actual location(latitude and longitude) of the user.
 - **Tag**: Identification labels of posts, events, groups, and forums. 
-- **Guest**: açıklama
-- **User**: açıklama
-- **LFG**: açıklama
-- **Downvoote**: açıklama
-- **Upvote**: açıklama
-- **Creator of the LFG**: açıklama
-- **Company**: açıklama
-- **Team**: açıklama
-- **Esport Player**: açıklama
-- **Group**: açıklama
-- **Post**: açıklama
-- **Quota**: açıklama
-- **Original Poster**: açıklama
-- **Recommendation**: açıklama
-- **Admin**: açıklama
-- **Searchbar**: açıklama
-- **Comment**: açıklama
-- **Chat**: açıklama
-- **Report**: açıklama
-- **Block**: açıklama
-- **Ban**: açıklama
-- **History**: açıklama
-- **Visibility**: açıklama
-- **Authentication**: açıklama
-- **Post Owner**: açıklama
-- **System**: açıklama
-- **tanım**: açıklama
-- **tanım**: açıklama
-- **tanım**: açıklama
-- **tanım**: açıklama
-- **tanım**: açıklama
+- **Guest**: User that does not sign up to the system.
+- **User**: People that use the system.
+- **LFG**: System feature for finding groups.
+- **Downvote**: A negative user feedback that shows disagreement with a post or a comment.
+- **Upvote**: A positive user feedback that shows agreement with a post or a comment.
+- **Creator of the LFG**: User that create a particular LFG.
+- **Company**: Organizations in systems that have active roles in game industry.
+- **Team**: Group of esports player that are on the same sade in a game.
+- **Esport Player**: Particular type of registered users that have active role in a particular team or teams in a game.
+- **Group**: Community of a user that have same interests, purposes, etc.
+- **Post**: A particular content that enables user to share their thoughts, feelings, feedbacks with a particular content for example a game review, forum, etc.
+- **Quota**: Maximum amount of user for a particular event, that is capacity of an event.
+- **Admin**: Privileged user that manage and ban any user.
+- **Searchbar**: Type of an input that enables searching events, profiles, groups, esports players, etc.
+- **Comment**: Response a post by a user.
+- **Chat**: Private messaging system between registered users.
+- **Report**: Action to inform admins that a particular user's unwanted behavior such as hate speech.
+- **Block**: Disable a particular user to reach any profile information or activity of us.
+- **Authentication**: Make a newly signed up user a registered user by an authentication mail or other ways.
+- **System**: Video game review platform.
+- **Post Owner**: Creator user of a particular post.
 
 # Requirements
 ## 1. Functional Requirements
