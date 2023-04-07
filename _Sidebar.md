@@ -1,5 +1,5 @@
 ## 🏠  Home
-
+   * [Communication Plan](https://github.com/bounswe/bounswe2023group6/wiki/Communication-Plan)
 ## 👥 Team Members
 
    * [Ahmet Kudu](https://github.com/bounswe/bounswe2023group6/wiki/About-Ahmet-Kudu)
