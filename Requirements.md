@@ -87,6 +87,8 @@
   * 1.1.2.10 All users shall be able to show their attended event history on the profile page.
   * 1.1.2.11 All users shall be able to show their upcoming events they will be attending.
   * 1.1.2.12 All users shall be able to show their like history on their profile page
+  * 1.1.2.13 All users shall be able to edit the tags on their profile
+  * 1.1.2.14 All users shall be able to show the posts, events, and LFGs that they own, on their profile.
 
 </details>
 
