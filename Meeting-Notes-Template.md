@@ -7,6 +7,7 @@
 - Ahmet Kudu
 - Ayberk Erdem 
 - Beyzanur Bektan
+- Emre Sin
 - Emre Türker
 - Erkam Kavak
 - Hüseyin Çivi
