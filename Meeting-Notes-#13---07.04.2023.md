@@ -27,7 +27,7 @@
 - We introduced sequence diagrams.
 - We looked at some sample sequence diagrams and talked about them.
 - Determined sequence diagrams to be created.
-- Started to be created seqeunce diagram with creating post diagram.
+- Started to be created sequence diagram with creating post diagram.
 - The distribution of tasks was ensured by distributing the other diagrams that were decided to be created among the people.
 
 
