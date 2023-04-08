@@ -172,74 +172,74 @@
   * 1.2.1.4 The platform shall hierarchize the information used to make recommendations.
 </details>
 
-<details><summary>1.2.3 Forum</summary>
+<details><summary>1.2.2 Forum</summary>
 
-  * 1.2.3.1 Posts that are created by users shall be visible in the forum.
-  * 1.2.3.2 Names of the post owners shall be visible in the forum.
-  * 1.2.3.3 Creating dates of the posts shall be visible in the forum.
-  * 1.2.3.4 Related tags of the posts shall be visible in the forum.
-  * 1.2.3.5 Number of upvotes given to the posts shall be visible in the forum.
-  * 1.2.3.6 Number of downvotes given to the posts shall be visible in the forum.
-  * 1.2.3.7 Number of upvotes given to the comments shall be visible in the forum.
-  * 1.2.3.8 Number of downvotes given to the comments shall be visible in the forum.
-  * 1.2.3.9 The platform shall mark posts of the post owners as "Original Poster".
-  * 1.2.3.10 The platform shall mark comments of the post owners as "Original Poster".
-  * 1.2.3.11 The platform shall sort posts in the forum according to their creating dates. 
+  * 1.2.2.1 Posts that are created by users shall be visible in the forum.
+  * 1.2.2.2 Names of the post owners shall be visible in the forum.
+  * 1.2.2.3 Creating dates of the posts shall be visible in the forum.
+  * 1.2.2.4 Related tags of the posts shall be visible in the forum.
+  * 1.2.2.5 Number of upvotes given to the posts shall be visible in the forum.
+  * 1.2.2.6 Number of downvotes given to the posts shall be visible in the forum.
+  * 1.2.2.7 Number of upvotes given to the comments shall be visible in the forum.
+  * 1.2.2.8 Number of downvotes given to the comments shall be visible in the forum.
+  * 1.2.2.9 The platform shall mark posts of the post owners as "Original Poster".
+  * 1.2.2.10 The platform shall mark comments of the post owners as "Original Poster".
+  * 1.2.2.11 The platform shall sort posts in the forum according to their creating dates. 
 </details>
-<details><summary>1.2.4 Events</summary>
+<details><summary>1.2.3 Events</summary>
 
-  * 1.2.4.1 Events shall be either online or offline.
-  * 1.2.4.2 Offline events shall contain geotag information.
-  * 1.2.4.3 Events shall contain the location information.
-  * 1.2.4.4 Events shall contain the date information.
-  * 1.2.4.5 Events shall contain the time information.
-  * 1.2.4.6 Events shall contain the quota information.
-  * 1.2.4.7 Events shall contain the number of people participating in it.
-  * 1.2.4.8 Events shall contain a brief description.
-  * 1.2.4.9 Events shall be searchable by the users. 
-  * 1.2.4.10 Events shall be able to contain tags.
-</details>
-
-<details><summary>1.2.5 Annotation</summary>
-
-  * 1.2.5.1 Texts shall be annotated in the forum.
-  * 1.2.5.2 URL shall be annotated in the forum.
-  * 1.2.5.3 Images shall be annotated in the forum.
-  * 1.2.5.4 Annotations should comply to the [W3 Web Annotation Data Model](https://www.w3.org/TR/annotation-model/#annotations).
-  * 1.2.5.5 Texts can be highlighted in the forum.
-
+  * 1.2.3.1 Events shall be either online or offline.
+  * 1.2.3.2 Offline events shall contain geotag information.
+  * 1.2.3.3 Events shall contain the location information.
+  * 1.2.3.4 Events shall contain the date information.
+  * 1.2.3.5 Events shall contain the time information.
+  * 1.2.3.6 Events shall contain the quota information.
+  * 1.2.3.7 Events shall contain the number of people participating in it.
+  * 1.2.3.8 Events shall contain a brief description.
+  * 1.2.3.9 Events shall be searchable by the users. 
+  * 1.2.3.10 Events shall be able to contain tags.
 </details>
 
-<details><summary>1.2.6 Search</summary>
+<details><summary>1.2.4 Annotation</summary>
 
-* 1.2.6.1  All posts shall be searched in the forum.
-* 1.2.6.2  All events shall be searched in the forum.
-* 1.2.6.3  All groups shall be searched in the forum.
-* 1.2.6.4  All users shall be searched in the forum.
-* 1.2.6.5  All esport players shall be searched in the forum.
-* 1.2.6.6  Search shall be semantic.
-* 1.2.6.7  Searches shall be filtered by tags.
-* 1.2.6.8  Searches shall be filtered by sorting (nearest - furthest).
-* 1.2.6.9  Searches shall be filtered by titles.
-* 1.2.6.10  Searches shall be filtered by teams.
-* 1.2.6.11 Searches shall be filtered by companies.
-* 1.2.6.12 Searches shall be filtered by geotag.
+  * 1.2.4.1 Texts shall be annotated in the forum.
+  * 1.2.4.2 URL shall be annotated in the forum.
+  * 1.2.4.3 Images shall be annotated in the forum.
+  * 1.2.4.4 Annotations should comply to the [W3 Web Annotation Data Model](https://www.w3.org/TR/annotation-model/#annotations).
+  * 1.2.4.5 Texts can be highlighted in the forum.
 
 </details>
 
-<details><summary>1.2.7 Groups</summary>
+<details><summary>1.2.5 Search</summary>
 
-  * 1.2.7.1 LFG that are created by users shall be visible in the groups.
-  * 1.2.7.2 Title of the LFG shall be visible in the groups.
-  * 1.2.7.3 Creator of the LFG shall be visible in the groups.
-  * 1.2.7.4 Creation date of the LFG shall be visible in the groups.
-  * 1.2.7.5 Related tags of the LFG shall be visible in the groups.
-  * 1.2.7.6 LFGs shall contain the name of the game, title, required platform, required language, mic/cam required and member capacity informations.
-  * 1.2.7.7 LFGs shall contain a brief description.
-  * 1.2.7.8 LFGs shall be searchable by the users. 
-  * 1.2.7.9 LFGs shall be able to contain tags.
-  * 1.2.7.10 Number of upvotes given to the comments on LFG, shall be visible.
-  * 1.2.7.11 Number of downvotes given to the comments on LFG, shall be visible.
+* 1.2.5.1  All posts shall be searched in the forum.
+* 1.2.5.2  All events shall be searched in the forum.
+* 1.2.5.3  All groups shall be searched in the forum.
+* 1.2.5.4  All users shall be searched in the forum.
+* 1.2.5.5  All esport players shall be searched in the forum.
+* 1.2.5.6  Search shall be semantic.
+* 1.2.5.7  Searches shall be filtered by tags.
+* 1.2.5.8  Searches shall be filtered by sorting (nearest - furthest).
+* 1.2.5.9  Searches shall be filtered by titles.
+* 1.2.5.10  Searches shall be filtered by teams.
+* 1.2.5.11 Searches shall be filtered by companies.
+* 1.2.5.12 Searches shall be filtered by geotag.
+
+</details>
+
+<details><summary>1.2.6 Groups</summary>
+
+  * 1.2.6.1 LFG that are created by users shall be visible in the groups.
+  * 1.2.6.2 Title of the LFG shall be visible in the groups.
+  * 1.2.6.3 Creator of the LFG shall be visible in the groups.
+  * 1.2.6.4 Creation date of the LFG shall be visible in the groups.
+  * 1.2.6.5 Related tags of the LFG shall be visible in the groups.
+  * 1.2.6.6 LFGs shall contain the name of the game, title, required platform, required language, mic/cam required and member capacity informations.
+  * 1.2.6.7 LFGs shall contain a brief description.
+  * 1.2.6.8 LFGs shall be searchable by the users. 
+  * 1.2.6.9 LFGs shall be able to contain tags.
+  * 1.2.6.10 Number of upvotes given to the comments on LFG, shall be visible.
+  * 1.2.6.11 Number of downvotes given to the comments on LFG, shall be visible.
 
 </details>
 
