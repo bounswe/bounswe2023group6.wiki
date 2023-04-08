@@ -45,11 +45,11 @@
 # Action Items
 |Action|Assignee|Deadline| Issue |
 | --- | --- | --- | --- |
-| Updating mock-ups of "Forum" and "Create Post" for Web pages | Halis Ayberk Erdem | 10/04/2023 | [Related Issue](https://github.com/bounswe/bounswe2023group6/issues/64) |
-| Adding requirements for "group finding" feature of the platform | Ömer Bahadıroğlu | 04/04/2023 | [Related Issue](https://github.com/bounswe/bounswe2023group6/issues/63) |
-| Revising mockups for Homepage (web,mobile) | Ömer Bahadıroğlu | 02/04/2023 | [Related Issue](https://github.com/bounswe/bounswe2023group6/issues/61) |
-| Revising mock-ups for group finding and group creation (mobile) | Hüseyin Çivi | 02/04/2023 | [Related Issue](https://github.com/bounswe/bounswe2023group6/issues/59) |
-| Revising mock-ups for displaying an event (web,mobile) | Emre Sin | 30/03/2023 | [Related Issue](https://github.com/bounswe/bounswe2023group6/issues/53) |
+| Updating mock-ups of "Forum" and "Create Post" for Web pages | Halis Ayberk Erdem | 10/04/2023 | [#64](https://github.com/bounswe/bounswe2023group6/issues/64) |
+| Adding requirements for "group finding" feature of the platform | Ömer Bahadıroğlu | 04/04/2023 | [#63](https://github.com/bounswe/bounswe2023group6/issues/63) |
+| Revising mockups for Homepage (web,mobile) | Ömer Bahadıroğlu | 02/04/2023 | [#61](https://github.com/bounswe/bounswe2023group6/issues/61) |
+| Revising mock-ups for group finding and group creation (mobile) | Hüseyin Çivi | 02/04/2023 | [#59](https://github.com/bounswe/bounswe2023group6/issues/59) |
+| Revising mock-ups for displaying an event (web,mobile) | Emre Sin | 30/03/2023 | [#53](https://github.com/bounswe/bounswe2023group6/issues/53) |
 
 
 
