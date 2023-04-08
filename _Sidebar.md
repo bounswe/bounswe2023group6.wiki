@@ -21,6 +21,10 @@
 * [Requirements](https://github.com/bounswe/bounswe2023group6/wiki/Requirements)
 * [Questions About the Requirements](https://github.com/bounswe/bounswe2023group6/wiki/Questions-About-the-Requirements)
 
+## 📲 Mockups
+
+## 📈 Diagrams
+
 ## 📋   Meeting Notes
 
 * [Meeting #1 - 03.03.2023](https://github.com/bounswe/bounswe2023group6/wiki/Meeting-Notes-%231-03.03.2023)
