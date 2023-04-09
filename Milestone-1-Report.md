@@ -56,6 +56,7 @@ Up until now, almost all members have put a tremendous amount of effort into the
 
 # List and Status of Deliverables
 ## D1 - Project Repository
+
 ### Up to date wiki pages
 Since the term began, we've held regular meetings among group members, which helped us allocate tasks weekly. As a result, we've kept the wiki pages consistently updated. We created pages, filled in the content, and made subsequent edits using specific templates for each page. With the regularly updated sidebar by group members, we made the hierarchy of the wiki pages easily traceable. All these efforts allowed any visitor to the wiki page to easily observe the project throughout the process.
 ### Issue tracking
@@ -92,14 +93,47 @@ In the end, we were able to create a set of comprehensive and well-designed UML 
 
 # Evaluation of Impact of Deliverables On Project Plan
 
+As the project has progressed, we have seen firsthand the impact that the deliverables have had on the project plan. By having a clear list of deliverables and their associated statuses, we have been able to maintain a high level of predictability throughout the project. This has allowed us to stay on track and make adjustments when necessary to ensure that we are meeting our deadlines and achieving our goals. In addition, the well-documented files associated with each deliverable have enabled us to foresee future steps of the project with greater accuracy, and have given us a more complete understanding of how each piece of the project fits together.
+
+The completion of an important part of the project plan has been a major milestone for our team, and we feel confident in the steps we have taken thus far. The documentation of progress has been clean and detailed, allowing us to understand where we have been and where we need to go in order to stay on track. Furthermore, the effort put forth by all group members to complete each deliverable has been outstanding, and has contributed greatly to the success of the project.
+
+Not only have the deliverables themselves been important, but the process of preparing them has also been valuable for our team. As we worked on each deliverable, we were able to get to know each other better. This will be crucial as we move forward, as we will need to work together effectively in order to ensure that the coding phase is completed  with high quality.
+
+In conclusion, the impact of the deliverables on the project plan has been significant, and we are grateful for the level of predictability they have brought to our project. As we move forward into the next phase of development, we feel confident in our ability to meet our goals and stay on track, thanks in large part to the well-prepared deliverables and the effort put forth by all members of our team.
+
 # Evaluation of the Tools and Processes We Have Used
+
+For this project, we tried many different tools to see the best fit for our group. Some of the regular tools among previous/other teams are not used due to the reasons that can be found below.
+
+Here’s a list of tools our group used along with a brief explanation:
+
 ## GitHub
+Github is a web-based platform for version control and collaboration, allowing us to work together on the project. We did not actually commit or push anything at this stage, but we still used some of the features such as issues and wiki, which helped us to have some idea of a development experience. During the rest of this project, we’re pretty sure that we’re going to learn more about this platform. Overall, Github has been valuable in fostering collaboration and transparency among team members.
 ## Google Meet
+Google Meet is a video conferencing tool that we used to have virtual meetings and discussions. It’s free to use, unlimited, and comes with good functionality. We have held our meetings using Google Meet by sharing our ideas, videos, and screens. It was really consistent and smooth for the team.
+Alternatives of Google Meet were Zoom and Discord. Zoom has a 40-minute limit and Discord channels do not provide a good environment for meetings, so we skipped both of these options.
+In general, our experience with Meet has been largely positive, and we plan to continue using it for the future.
 ## Whatsapp
+WhatsApp is the messaging app that we used for quick and informal communication between team members. For the purpose of such stuff, Whatsapp worked well for us. Other than that, important topics were collected in our Discord channel.
 ## Discord
+Discord is a communication platform that offers text, voice, and video chat capabilities. After the first lecture, we formed a Discord server for our project. We’ve added some channels, and made every discussion of our project in the relevant channels. We pinned the important links & topics to ensure that no one got lost in the threads of messages in this platform that we used frequently. It worked nicely for us in general.
+The major alternative of Discord was Slack. Actually, Slack could provide a nice environment for the project & team - however, its free version is limited to 10,000 messages. We simply did not want to go with that option as the CMPE352 & CMPE451 combination has a high possibility of exceeding that limit. No message should get lost, all of them are important.
+To sum up, Discord worked nice so far and the group will continue with it.
 ## Canva
+Canva is a graphic design tool that we used to create the contents of our project (i.e. mockups). It is free and super easy to use, and it was a good pick for completing our mockups. On separate pages, we built the mockups of our project for both mobile and web views based on the templates. By using Canva, we also did not deal with any of the complexities of visual design tools such as Figma and Illustrator. It is simple, effective, and cool.
 ## Miro
+Miro is an online whiteboard platform specifically designed for teams to collaborate visually and brainstorm their ideas effectively. We used Miro to create our use case, class, and sequence diagrams. It enabled us to do all of this process simultaneously (online) for free, and it also has features of backup and high-res export, along with a plugin like app support. 
+We could also use Lucidchart and diagrams.net for diagrams. However, Lucidchart strangely blocked us and gave us a limit of 80 objects (which is something completely useless). We have no idea on why this happened, and we also know that some other teams are actively using Lucidchart. Overall, we could not make it work, so we switched our diagram application to Miro completely. Additionally, we could also use diagrams.net but it does not allow people to work in sync at the same time. Thus, we kept our decision of using Miro.
+As a bonus, Miro is a very well-known and commonly used platform among software development teams. So it also adds the benefit of experience. It was nice to use it.
 ## Google Docs
+Google Docs is a web-based document editor that we used to produce documents in collaboration. It allowed us to form everything together, and made our work much easier. An important note is that we used Docs to form and update our drafts on some topics as it’s explicitly stated by the instructor that we should not use Docs to keep everything cumulatively. After drafting our work, we quickly moved the finalized versions to Github wiki pages. An alternative to Docs was using Notion, but we decided to keep this simple.
+For most of our cases, Docs worked fine as expected.
 ## When2Meet
+When2Meet is a scheduling tool for finding common availability on meetings and sessions. It really simplified the time selection process for our meetings. Luckily, most of our members were able to attend most of the meetings. For some meetings, this tool worked brilliantly.
+
+---
+
+In conclusion, the tools and processes of our group have proven effective in facilitating communication, collaboration, and organization. Each tool has served its specific purpose and contributed to the overall productivity. 
+
 
 # Individual Contribution Reports
