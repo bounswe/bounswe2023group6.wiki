@@ -43,7 +43,7 @@
 | Preparing list and status of deliverables for the milestone report(part D3-D4-D5) | Melih Portakal | 09/04/2023 | [#92](https://github.com/bounswe/bounswe2023group6/issues/92) |
 | Preparing evaluation of the status of deliverables for the milestone report | Huseyin Civi | 09/04/2023 | [#103](https://github.com/bounswe/bounswe2023group6/issues/103) |
 | Preparing evaluation of tools and processes for the milestone report | Omer Talip Akalin | 09/04/2023 | [Related Issue]() |
-| Resolving the shortcomings for the requirements part | Ahmet Kudu | 09/04/2023 | [Related Issue]() |
+| Resolving the shortcomings for the requirements part | Ahmet Kudu | 09/04/2023 | [#109](https://github.com/bounswe/bounswe2023group6/issues/109) |
 | Organizing the sidebar section and adding missing items | Beyzanur Bektan | 09/04/2023 | [Related Issue]() |
 | Organizing the mockups and completing missing parts | Ayberk Erdem | 09/04/2023 | [#87](https://github.com/bounswe/bounswe2023group6/issues/87) |
 | Creating the Use Case Diagram for the Account | Ayberk Erdem | 09/04/2023 | [#96](https://github.com/bounswe/bounswe2023group6/issues/96) |
