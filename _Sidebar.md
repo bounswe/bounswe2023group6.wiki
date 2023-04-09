@@ -29,8 +29,8 @@
 
 ## 📈 Diagrams
 
-* [Use Case Diagram](https://github.com/bounswe/bounswe2023group6/wiki/Use-Case-Diagram)
-* [Class Diagram](https://github.com/bounswe/bounswe2023group6/wiki/Class-Diagram)
+* [Use Case Diagram](https://github.com/bounswe/bounswe2023group6/wiki/Use-Case-Diagrams)
+* [Class Diagram](https://github.com/bounswe/bounswe2023group6/wiki/Class-Diagrams)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2023group6/wiki/Sequence-Diagrams)
 
 ## 📋   Meeting Notes
