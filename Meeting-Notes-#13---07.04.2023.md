@@ -45,7 +45,7 @@
 | Create sequence diagram for voting post and comment | Beyzanur Bektan | 08/04/2023 | [#86](https://github.com/bounswe/bounswe2023group6/issues/86) |
 | Create sequence diagram for participating event | Ahmet Kudu | 08/04/2023 | [#101](https://github.com/bounswe/bounswe2023group6/issues/101) |
 | Create sequence diagram for joining group | Ahmet Kudu | 08/04/2023 | [#101](https://github.com/bounswe/bounswe2023group6/issues/101) |
-| Create sequence diagram for sign-in and sign-up | Halis Ayberk Erdem | 08/04/2023 | [Related Issue]() |
+| Create sequence diagram for sign-in and sign-up | Halis Ayberk Erdem | 08/04/2023 | [#88](https://github.com/bounswe/bounswe2023group6/issues/88) |
 | Create sequence diagram for editing post | Rest of them | 08/04/2023 | [Related Issue]() |
 | Create sequence diagram for reporting content | Rest of them | 08/04/2023 | [Related Issue]() |
 | Create sequence diagram for deleting content | Rest of them | 08/04/2023 | [Related Issue]() |
