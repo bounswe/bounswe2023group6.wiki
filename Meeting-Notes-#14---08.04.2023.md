@@ -45,4 +45,4 @@
 | Preparing evaluation of tools and processes for the milestone report | Omer Talip Akalin | 09/04/2023 | [Related Issue]() |
 | Resolving the shortcomings for the requirements part | Ahmet Kudu-Erkam Kavak | 09/04/2023 | [Related Issue]() |
 | Organizing the sidebar section and adding missing items | Beyzanur Bektan | 09/04/2023 | [Related Issue]() |
-| Organizing the mockups and completing missing parts | Ayberk Erdem | 09/04/2023 | [Related Issue]() |
+| Organizing the mockups and completing missing parts | Ayberk Erdem | 09/04/2023 | [#87](https://github.com/bounswe/bounswe2023group6/issues/87) |
