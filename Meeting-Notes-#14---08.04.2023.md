@@ -41,7 +41,7 @@
 | Preparing executive summary for the milestone report | Emre Turker | 09/04/2023 | [Related Issue]() |
 | Preparing list and status of deliverables for the milestone report(part D1-D2) | Ömer Bahadıroglu | 09/04/2023 | [#95](https://github.com/bounswe/bounswe2023group6/issues/95) |
 | Preparing list and status of deliverables for the milestone report(part D3-D4-D5) | Melih Portakal | 09/04/2023 | [Related Issue]() |
-| Preparing evaluation of the status of deliverables for the milestone report | Huseyin Civi | 09/04/2023 | [Related Issue]() |
+| Preparing evaluation of the status of deliverables for the milestone report | Huseyin Civi | 09/04/2023 | [#103](https://github.com/bounswe/bounswe2023group6/issues/103) |
 | Preparing evaluation of tools and processes for the milestone report | Omer Talip Akalin | 09/04/2023 | [Related Issue]() |
 | Resolving the shortcomings for the requirements part | Ahmet Kudu-Erkam Kavak | 09/04/2023 | [Related Issue]() |
 | Organizing the sidebar section and adding missing items | Beyzanur Bektan | 09/04/2023 | [Related Issue]() |
