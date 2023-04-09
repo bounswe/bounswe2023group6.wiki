@@ -57,7 +57,7 @@
 # Action Items
 |Action|Assignee|Deadline| Issue |
 | --- | --- | --- | --- |
-| Creating mock-ups for homepage (web,mobile) | Ömer Bahadıroğlu | 27.03.2023 | [Related Issue]() |
+| Creating mock-ups for homepage (web,mobile) | Ömer Bahadıroğlu | 27.03.2023 | [#45](https://github.com/bounswe/bounswe2023group6/issues/45) |
 | Creating mock-ups for forum section and post creation (web) | Ayberk Erdem | 27.03.2023 | [Related Issue]() |
 | Creating mock-ups for forum section and post creation (mobile) | Beyzanur Bektan | 27.03.2023 | [#43](https://github.com/bounswe/bounswe2023group6/issues/43) |
 | Creating mock-ups for displaying a post (web, mobile) | Ömer Talip Akalın | 27.03.2023 | [#51](https://github.com/bounswe/bounswe2023group6/issues/51) |
