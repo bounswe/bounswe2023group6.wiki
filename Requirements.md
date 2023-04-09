@@ -1,28 +1,26 @@
 # Glossary
-- **Event**: Planned organization in which the attendees are users of this platform.
-- **Geolocation**: The actual location(latitude and longitude) of the user.
-- **Tag**: Identification labels of posts, events, groups, and forums. 
-- **Guest**: User that does not sign up to the system.
-- **User**: People that use the system.
-- **LFG**: System feature for finding groups.
-- **Downvote**: A negative user feedback that shows disagreement with a post or a comment.
-- **Upvote**: A positive user feedback that shows agreement with a post or a comment.
-- **Creator of the LFG**: User that create a particular LFG.
-- **Company**: Organizations in systems that have active roles in game industry.
-- **Team**: Group of esports player that are on the same sade in a game.
-- **Esport Player**: Particular type of registered users that have active role in a particular team or teams in a game.
-- **Group**: Community of a user that have same interests, purposes, etc.
-- **Post**: A particular content that enables user to share their thoughts, feelings, feedbacks with a particular content for example a game review, forum, etc.
-- **Quota**: Maximum amount of user for a particular event, that is capacity of an event.
 - **Admin**: Privileged user that manage and ban any user.
-- **Searchbar**: Type of an input that enables searching events, profiles, groups, esports players, etc.
-- **Comment**: Response a post by a user.
-- **Chat**: Private messaging system between registered users.
-- **Report**: Action to inform admins that a particular user's unwanted behavior such as hate speech.
-- **Block**: Disable a particular user to reach any profile information or activity of us.
+- **Annotation**: Resource referring to another resource with the link, image, etc.
 - **Authentication**: Make a newly signed up user a registered user by an authentication mail or other ways.
-- **System**: Video game review platform.
+- **Comment**: Response a post by a user.- **Report**: Action to inform admins that a particular user's unwanted behavior such as hate speech.
+- **Creator of the LFG**: User who wants to set up a group.
+- **Company**: Organizations in systems that have active roles in game industry.
+- **Downvote**: A negative user feedback that shows disagreement with a post or a comment.
+- **Event**: Planned organization in which the attendees are users of this platform.
+- **Esport Player**: Particular type of registered users that have active role in a particular team or teams in a game.
+- **Geolocation**: The actual location(latitude and longitude) of the user.
+- **Guest**: User that does not sign up to the system.
+- **Group**: Those who want to play games and the game development they want to make the community.
+- **Filter**: Finding event, post, LFG titles or user name according to the entered key.
+- **User**: People that use the system.
+- **Upvote**: A positive user feedback that shows agreement with a post or a comment.
+- **LFG**: Participants of the groups waiting.
 - **Post Owner**: Creator user of a particular post.
+- **Post**: A particular content that enables user to share their thoughts, feelings, feedbacks with a particular content for example a game review, forum, etc.
+- **Team**: Group of esports player that are on the same sade in a game.
+- **Tag**: Identification labels of posts, events, groups, and forums.
+- **Searchbar**: Type of an input that enables searching events, profiles, groups, esports players, etc.
+- **Quota**: Maximum amount of user for a particular event, that is capacity of an event.
 
 # Requirements
 ## 1. Functional Requirements
@@ -75,20 +73,20 @@
 </details>
 <details><summary>1.1.2 Profile</summary>
 
-  * 1.1.2.1 All users shall be able to show their own profile pages.
-  * 1.1.2.2 All users shall be able to show the other profile pages which are visible.
-  * 1.1.2.3 All users shall be able to delete their own profile pages.
-  * 1.1.2.4 All users shall be able to edit their profile pictures on the profile page.
-  * 1.1.2.5 All users shall be able to edit their about sections on the profile page.
-  * 1.1.2.6 All users shall be able to show their own roles on the profile page.
-  * 1.1.2.7 All users shall be able to edit their profile status (visibility) to others on the profile page.
-  * 1.1.2.8 All users shall be able to have tags on the profile page.
-  * 1.1.2.9 All users shall be able to write titles that are members of communities on the profile page.
-  * 1.1.2.10 All users shall be able to show their attended event history on the profile page.
-  * 1.1.2.11 All users shall be able to show their upcoming events they will be attending.
-  * 1.1.2.12 All users shall be able to show their like history on their profile page
-  * 1.1.2.13 All users shall be able to edit the tags on their profile
-  * 1.1.2.14 All users shall be able to show the posts, events, and LFGs that they own, on their profile.
+  * 1.1.2.1 Users shall be able to show their own profile pages.
+  * 1.1.2.2 Users shall be able to show the other profile pages which are visible.
+  * 1.1.2.3 Users shall be able to delete their own profile pages.
+  * 1.1.2.4 Users shall be able to edit their profile pictures on the profile page.
+  * 1.1.2.5 Users shall be able to edit their about sections on the profile page.
+  * 1.1.2.6 Users shall be able to show their own roles on the profile page.
+  * 1.1.2.7 Users shall be able to edit their profile status (visibility) to others on the profile page.
+  * 1.1.2.8 Users shall be able to have tags on the profile page.
+  * 1.1.2.9 Users shall be able to write titles that are members of company on the profile page.
+  * 1.1.2.10 Users shall be able to show their attended event history on the profile page.
+  * 1.1.2.11 Users shall be able to show their upcoming events they will be attending.
+  * 1.1.2.12 Users shall be able to show their like history on their profile page
+  * 1.1.2.13 Users shall be able to edit the tags on their profile
+  * 1.1.2.14 Users shall be able to show the posts, events, and LFGs that they own, on their profile.
 
 </details>
 
@@ -99,11 +97,6 @@
 
    * 1.1.3.1.1 Users shall be able to view profiles of other users.
    * 1.1.3.1.2 Users shall be able to follow other users.
-   * 1.1.3.1.3 Users shall be able to invite other users to the events. 
-   * 1.1.3.1.4 Users shall be able to form up teams with other users.
-   * 1.1.3.1.5 Users shall be able to block other users.
-   * 1.1.3.1.6 Users shall be able to report other users.
-   * 1.1.3.1.7 Users shall be able to send chat messages to other users.
 </details>
 
 <details><summary>1.1.3.2 User-Forum Interaction</summary>
@@ -116,16 +109,16 @@
    * 1.1.3.2.6 Users shall be able to delete their comments.
    * 1.1.3.2.7 Users shall be able to report posts.
    * 1.1.3.2.8 Users shall be able to report comments. 
-   * 1.1.3.2.9 Users shall be able to comment on posts.
-   * 1.1.3.2.10 Users shall be able to upvote posts.
-   * 1.1.3.2.11 Users shall be able to downvote posts.
-   * 1.1.3.2.12 Users shall be able to update comments.
-   * 1.1.3.2.13 Users shall be able to downvote comments. 
-   * 1.1.3.2.14 Users shall be able to add tags to their posts.
-   * 1.1.3.2.15 Users shall be able to reply to posts.
-   * 1.1.3.2.16 Users shall be able to reply to comments.
-   * 1.1.3.2.17 Users shall be able to select the type of their posts.
-   * 1.1.3.2.18 Users shall be able to filter posts in the forum according to their types.
+   * 1.1.3.2.9 Users shall be able to upvote posts.
+   * 1.1.3.2.10 Users shall be able to downvote posts.
+   * 1.1.3.2.11 Users shall be able to upvote comments.
+   * 1.1.3.2.12 Users shall be able to downvote comments. 
+   * 1.1.3.2.13 Users shall be able to add tags to their posts.
+   * 1.1.3.2.14 Users shall be able to reply to posts.
+   * 1.1.3.2.15 Users shall be able to reply to comments.
+   * 1.1.3.2.16 Users shall be able to select the type of their post categories.
+   * 1.1.3.2.17 Users shall be able to filter post categories in the forum according to their types.
+   * 1.1.3.2.18 Users shall be able to view the names of the post owners in the forum.
 
 </details>
 <details><summary>1.1.3.3 User-Event Interaction</summary>
@@ -137,54 +130,60 @@
    * 1.1.3.3.5 Users shall be able to add details to the created events.
    * 1.1.3.3.6 Users shall be able to create online or offline events.
    * 1.1.3.3.7 Users shall be able to comment on the events.
+   * 1.1.3.2.8 Users shall be able to upvote comments on events.
+   * 1.1.3.2.9 Users shall be able to downvote comments on events. 
+
 </details>
-<details><summary>1.1.3.4 User-Group Interaction</summary>
+<details><summary>1.1.3.4 User-LFG Interaction</summary>
 
    * 1.1.3.4.1 Users shall be able to create LFGs.
    * 1.1.3.4.2 Users shall be able to update LFGs.
    * 1.1.3.4.3 Users shall be able to delete LFGs.
-   * 1.1.3.4.4 Users shall be able to join groups (via LFG).
+   * 1.1.3.4.4 Users shall be able to join LFGs.
    * 1.1.3.4.5 Users shall be able to add details (see 1.2.7) to LFG during the creation.
    * 1.1.3.4.6 Users shall be able to comment on the LFGs.
+   * 1.1.3.4.7 Users shall be able to upvote comments on LFGs.
+   * 1.1.3.4.8 Users shall be able to downvote comments on LFGs. 
 
 </details>
 <details><summary>1.1.3.5 User-Searchbar Interaction</summary> 
 
-   * 1.1.3.5.1 Users shall be able to search posts, events, other users and groups.
-   * 1.1.3.5.2 Users shall be able to filter search results with regards to the tag.
-   * 1.1.3.5.3 Users shall be able to see their search history.
+   * 1.1.3.5.1 Users shall be able to search for post titles according to the key provided.
+   * 1.1.3.5.2 Users shall be able to search for event titles according to the key provided.
+   * 1.1.3.5.3 Users shall be able to search for LFG titles according to the key provided.
+   * 1.1.3.5.4 Users shall be able to search for other users according to the key provided.
+   * 1.1.3.5.5 Users shall be able to see their search history.
 </details>
 </blockquote>
 </details>
 <details><summary>1.1.4 Admin</summary>
 
-  * 1.1.4.1 Admins shall be able to manage all contents
-  * 1.1.4.2 Admins shall be able to ban users
+  * 1.1.4.1 Admins shall be able to see reports with the related events.
+  * 1.1.4.2 Admins shall be able to see reports with the related forums.
+  * 1.1.4.3 Admins shall be able to ban users.
 </details>
 
 ### 1.2 System Requirements
 
 <details><summary>1.2.1 Recommendation</summary>
 
-  * 1.2.1.1 The platform shall provide recommendations to users based on their previous activities.
-  * 1.2.1.2 The platform shall provide recommendations according to tags.
-  * 1.2.1.3 The recommendations provided by the platform shall be able to be visible on the home page.
-  * 1.2.1.4 The platform shall hierarchize the information used to make recommendations.
+  * 1.2.1.1 The system shall provide recommendations according to tags.
+  * 1.2.1.2 The recommendations provided by the system shall be able to be visible on the home page.
+  * 1.2.1.3 The system shall order recommendations according to the closest date.
 </details>
 
 <details><summary>1.2.2 Forum</summary>
 
   * 1.2.2.1 Posts that are created by users shall be visible in the forum.
-  * 1.2.2.2 Names of the post owners shall be visible in the forum.
-  * 1.2.2.3 Creating dates of the posts shall be visible in the forum.
-  * 1.2.2.4 Related tags of the posts shall be visible in the forum.
-  * 1.2.2.5 Number of upvotes given to the posts shall be visible in the forum.
-  * 1.2.2.6 Number of downvotes given to the posts shall be visible in the forum.
-  * 1.2.2.7 Number of upvotes given to the comments shall be visible in the forum.
-  * 1.2.2.8 Number of downvotes given to the comments shall be visible in the forum.
-  * 1.2.2.9 The platform shall mark posts of the post owners as "Original Poster".
-  * 1.2.2.10 The platform shall mark comments of the post owners as "Original Poster".
-  * 1.2.2.11 The platform shall sort posts in the forum according to their creating dates. 
+  * 1.2.2.2 Creating dates of the posts shall be visible in the forum.
+  * 1.2.2.3 Related tags of the posts shall be visible in the forum.
+  * 1.2.2.4 Number of upvotes given to the posts shall be visible in the forum.
+  * 1.2.2.5 Number of downvotes given to the posts shall be visible in the forum.
+  * 1.2.2.6 Number of upvotes given to the comments shall be visible in the forum.
+  * 1.2.2.7 Number of downvotes given to the comments shall be visible in the forum.
+  * 1.2.2.8 The platform shall mark posts of the post owners as "Original Poster".
+  * 1.2.2.9 The platform shall mark comments of the post owners as "Original Poster".
+  * 1.2.2.10 The platform shall sort posts in the forum according to their creating dates. 
 </details>
 <details><summary>1.2.3 Events</summary>
 
@@ -198,50 +197,39 @@
   * 1.2.3.8 Events shall contain a brief description.
   * 1.2.3.9 Events shall be searchable by the users. 
   * 1.2.3.10 Events shall be able to contain tags.
+  * 1.2.3.11 Events shall contain additional information.
 </details>
 
-<details><summary>1.2.4 Annotation</summary>
+<details><summary>1.2.4 Groups</summary>
 
-  * 1.2.4.1 Texts shall be annotated in the forum.
-  * 1.2.4.2 URL shall be annotated in the forum.
-  * 1.2.4.3 Images shall be annotated in the forum.
-  * 1.2.4.4 Annotations should comply to the [W3 Web Annotation Data Model](https://www.w3.org/TR/annotation-model/#annotations).
-  * 1.2.4.5 Texts can be highlighted in the forum.
-
-</details>
-
-<details><summary>1.2.5 Search</summary>
-
-* 1.2.5.1  All posts shall be searched in the forum.
-* 1.2.5.2  All events shall be searched in the forum.
-* 1.2.5.3  All groups shall be searched in the forum.
-* 1.2.5.4  All users shall be searched in the forum.
-* 1.2.5.5  All esport players shall be searched in the forum.
-* 1.2.5.6  Search shall be semantic.
-* 1.2.5.7  Searches shall be filtered by tags.
-* 1.2.5.8  Searches shall be filtered by sorting (nearest - furthest).
-* 1.2.5.9  Searches shall be filtered by titles.
-* 1.2.5.10  Searches shall be filtered by teams.
-* 1.2.5.11 Searches shall be filtered by companies.
-* 1.2.5.12 Searches shall be filtered by geotag.
+  * 1.2.4.1 LFG that are created by users shall be visible in the groups.
+  * 1.2.4.2 Title of the LFG shall be visible in the groups.
+  * 1.2.4.3 Creator of the LFG shall be visible in the groups.
+  * 1.2.4.4 Creation date of the LFG shall be visible in the groups.
+  * 1.2.4.5 Related tags of the LFG shall be visible in the groups.
+  * 1.2.4.6 LFGs shall contain the name of the game, title, required platform, required language, mic/cam required and member capacity informations.
+  * 1.2.4.7 LFGs shall contain a brief description.
+  * 1.2.4.8 LFGs shall be searchable by the users. 
+  * 1.2.4.9 LFGs shall be able to contain tags.
+  * 1.2.4.10 Number of upvotes given to the comments on LFG, shall be visible.
+  * 1.2.4.11 Number of downvotes given to the comments on LFG, shall be visible.
 
 </details>
 
-<details><summary>1.2.6 Groups</summary>
+<details><summary>1.2.5 Annotation</summary>
 
-  * 1.2.6.1 LFG that are created by users shall be visible in the groups.
-  * 1.2.6.2 Title of the LFG shall be visible in the groups.
-  * 1.2.6.3 Creator of the LFG shall be visible in the groups.
-  * 1.2.6.4 Creation date of the LFG shall be visible in the groups.
-  * 1.2.6.5 Related tags of the LFG shall be visible in the groups.
-  * 1.2.6.6 LFGs shall contain the name of the game, title, required platform, required language, mic/cam required and member capacity informations.
-  * 1.2.6.7 LFGs shall contain a brief description.
-  * 1.2.6.8 LFGs shall be searchable by the users. 
-  * 1.2.6.9 LFGs shall be able to contain tags.
-  * 1.2.6.10 Number of upvotes given to the comments on LFG, shall be visible.
-  * 1.2.6.11 Number of downvotes given to the comments on LFG, shall be visible.
+  * 1.2.5.1 Texts shall be annotated in the forum.
+  * 1.2.5.2 URL shall be annotated in the forum.
+  * 1.2.5.3 Images shall be annotated in the forum.
+  * 1.2.5.4 Annotations should comply to the [W3 Web Annotation Data Model](https://www.w3.org/TR/annotation-model/#annotations).
 
 </details>
+
+<details><summary>1.2.6 Search</summary>
+
+* 1.2.6.1  Search shall be semantic.
+</details>
+
 
 ## 2. Non-Functional Requirements
 
@@ -250,8 +238,7 @@
   * 2.1.1 The system shall use HTTPS protocol. 
   * 2.1.2 The system shall meet the modern SSL requirements.
   * 2.1.3 All sensitive user data, such as passwords, shall be encrypted using a salted hashing algorithm(such as SHA-256).
-  * 2.1.4 Users shall be notified of suspicious activities of their accounts.
-  * 2.1.5 Users shall be notified in the event of a password change.
+  * 2.1.4 Users shall be notified in the event of a password change.
 
 </details>
 
@@ -262,8 +249,8 @@
   * 2.2.3 Users shall be notified when the data policies change.
   * 2.2.4 The privacy policy and user agreement shall be made available for users to read, accept, or decline.
   * 2.2.5 Users should have the ability to download their personal data as allowed by the regulations.
-  * 2.2.6? Groups should have the option to adjust their privacy settings, allowing them to choose whether they are visible to the public or kept private.
-  * 2.2.7? Events should have the option to adjust their privacy settings, allowing them to be either publicly visible or restricted.
+  * 2.2.6 Groups should have the option to adjust their privacy settings, allowing them to choose whether they are visible to the public or kept private.
+  * 2.2.7 Events should have the option to adjust their privacy settings, allowing them to be either publicly visible or restricted.
 
 </details>
 
