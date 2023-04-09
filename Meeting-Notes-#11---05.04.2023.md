@@ -49,7 +49,7 @@
 | --- | --- | --- | --- |
 | Creating Class Diagram About User-Profile-Account| Beyza Bektan - Emre Turker | 06/04/2023 | [#70](https://github.com/bounswe/bounswe2023group6/issues/70)|
 | Creating Class Diagram for classes: Feed, Report, Comment, Tags and SearchBar | Omer Bahadiroglu - Omer Talip Akalin - Melih Portakal | 06/04/2023 | [#74](https://github.com/bounswe/bounswe2023group6/issues/74) |
-| Creating Class Diagram for Post / Event / LFG  | Ahmet Kudu  - Erkam Kavak | 06/04/2023 | null |
+| Creating Class Diagram for Post / Event / LFG  | Ahmet Kudu  - Erkam Kavak | 06/04/2023 | [#100](https://github.com/bounswe/bounswe2023group6/issues/100) |
 
 
 
