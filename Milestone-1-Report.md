@@ -137,3 +137,15 @@ In conclusion, the tools and processes of our group have proven effective in fac
 
 
 # Individual Contribution Reports
+   * [Ahmet Kudu]
+   * [Beyzanur Bektan]
+   * [Emre Sin]
+   * [Emre Türker]
+   * [Erkam Kavak]
+   * [Halis Ayberk Erdem]
+   * [Hüseyin Çivi]
+   * [Ömer Bahadıroğlu]
+   * [Ömer Talip Akalın]
+   * [Sena Özpınar]
+   * [Süleyman Melih Portakal]
+   * [Umut Demir]
