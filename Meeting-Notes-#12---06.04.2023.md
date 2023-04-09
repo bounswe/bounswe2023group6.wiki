@@ -40,6 +40,6 @@
 # Action Items
 |Action|Assignee|Deadline| Issue |
 | --- | --- | --- | --- |
-| Drawing Sequence Diagram to join the existing event and to be included in the existing LFG for registered user. | Ahmet Kudu  - Ömer Talip Akalın | 06/04/2023 | [#101](https://github.com/bounswe/bounswe2023group6/issues/101) |
+| Drawing Sequence Diagram to join the existing event and to be included in the existing LFG for registered user. | Ahmet Kudu  - Ömer Talip Akalın | 06/04/2023 | [#101](https://github.com/bounswe/bounswe2023group6/issues/100) |
 
 
