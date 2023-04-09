@@ -23,6 +23,10 @@
 
 ## 📲 Mockups
 
+* [Web Mockups](https://github.com/bounswe/bounswe2023group6/wiki/Web-Mockups)
+* [Mobile Mockups](https://github.com/bounswe/bounswe2023group6/wiki/Mobile-Mockups)
+
+
 ## 📈 Diagrams
 
 ## 📋   Meeting Notes
