@@ -46,3 +46,4 @@
 | Resolving the shortcomings for the requirements part | Ahmet Kudu-Erkam Kavak | 09/04/2023 | [Related Issue]() |
 | Organizing the sidebar section and adding missing items | Beyzanur Bektan | 09/04/2023 | [Related Issue]() |
 | Organizing the mockups and completing missing parts | Ayberk Erdem | 09/04/2023 | [#87](https://github.com/bounswe/bounswe2023group6/issues/87) |
+| Creating the Use Case Diagram for the Account | Ayberk Erdem | 09/04/2023 | [#96](https://github.com/bounswe/bounswe2023group6/issues/96) |
