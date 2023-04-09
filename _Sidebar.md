@@ -62,4 +62,8 @@
 * [Issue Template](https://github.com/bounswe/bounswe2023group6/wiki/Issue-Template)
 * [Canva Mockups](https://www.canva.com/design/DAFdqnceS1g/w6aX4gu2bvV_ONFZYhnPzg/edit?utm_content=DAFdqnceS1g&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) ([Mobile](https://www.canva.com/design/DAFdqmB816E/r1846X4h0OgaGwsCK54EsQ/edit?utm_content=DAFdqmB816E&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton))
 
+## 🚚 Deliverables
+
+* [Milestone 1 Report](https://github.com/bounswe/bounswe2023group6/wiki/Milestone-1-Report#d5-milestone-report)
+
 
