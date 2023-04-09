@@ -37,7 +37,7 @@
 | Adding meeting notes #13 | Hüseyin Çivi | 08/04/2023 | [#80](https://github.com/bounswe/bounswe2023group6/issues/80) |
 | Create sequence diagram for using searchbar and filter | Ömer Talip Akalın & Erkam Kavak | 08/04/2023 | [Related Issue]() |
 | Create sequence diagram for admin features | Ömer Talip Akalın & Erkam Kavak | 08/04/2023 | [Related Issue]() |
-| Create sequence diagram for creating and editing lfg | Melih Portakal | 08/04/2023 | [Related Issue]() |
+| Create sequence diagram for creating and editing lfg | Melih Portakal | 08/04/2023 | [#91](https://github.com/bounswe/bounswe2023group6/issues/91) |
 | Create sequence diagram for creating and editing event | Ömer Bahadıroğlu | 08/04/2023 | [#94](https://github.com/bounswe/bounswe2023group6/issues/94) |
 | Create sequence diagram for creating and editing comment | Hüseyin Çivi | 08/04/2023 | [#82](https://github.com/bounswe/bounswe2023group6/issues/82) |
 | Create sequence diagram for editing account | Sena Özpınar | 08/04/2023 | [Related Issue]() |
