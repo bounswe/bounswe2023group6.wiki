@@ -7,41 +7,42 @@ I regularly attended all meetings each week and took responsibility on some of t
 
 ## Main contributions
 * Completion of Introductions [#4](https://github.com/bounswe/bounswe2023group6/issues/4) 
-* Completion of Research Page [#6]()
 
-* Creation of an introduction page for Ömer Bahadıroğlu [#10]()
+* Completion of Research Page [#6](https://github.com/bounswe/bounswe2023group6/issues/6)
 
-* Documenting Requirements for User - User Interaction [#28]()
+* Creation of an introduction page for Ömer Bahadıroğlu [#10](https://github.com/bounswe/bounswe2023group6/issues/10)
 
-* Edit questions about requirements and general aspects of project to ask to TA. [#40]()
+* Documenting Requirements for User - User Interaction [#28](https://github.com/bounswe/bounswe2023group6/issues/28)
 
-* Adding Meeting Notes #6 [#41]()
+* Edit questions about requirements and general aspects of project to ask to TA. [#40](https://github.com/bounswe/bounswe2023group6/issues/40)
 
-* Creating mockups for Homepage (web, mobile) [#45]()
+* Adding Meeting Notes #6 [#41](https://github.com/bounswe/bounswe2023group6/issues/41)
 
-* Revising mockups for Homepage (web,mobile) [#61]()
+* Creating mockups for Homepage (web, mobile) [#45](https://github.com/bounswe/bounswe2023group6/issues/45)
 
-* Creating a use-case diagram for Personal Feed on the Homepage (web,mobile) [#62]()
+* Revising mockups for Homepage (web,mobile) [#61](https://github.com/bounswe/bounswe2023group6/issues/61)
 
-* Adding requirements for "group finding" feature of the platform. [#63]()
+* Creating a use-case diagram for Personal Feed on the Homepage (web,mobile) [#62](https://github.com/bounswe/bounswe2023group6/issues/62)
 
-* Creating Class Diagram for classes: Feed, Report, Comment, Tags and SearchBar [#74]()
+* Adding requirements for "group finding" feature of the platform. [#63](https://github.com/bounswe/bounswe2023group6/issues/63)
 
-* Creation and documentation of Communication Plan page for Deliverables [#79]()
+* Creating Class Diagram for classes: Feed, Report, Comment, Tags and SearchBar [#74](https://github.com/bounswe/bounswe2023group6/issues/74)
 
-* Forming a sequence diagram for Event creation and Event Editing [#94]()
+* Creation and documentation of Communication Plan page for Deliverables [#79](https://github.com/bounswe/bounswe2023group6/issues/79)
 
-* Preparing list and status of deliverables for the milestone report(part D1-D2) [#95]()
+* Forming a sequence diagram for Event creation and Event Editing [#94](https://github.com/bounswe/bounswe2023group6/issues/94)
 
-* Creation of milestone report template and importing prepared content [#108]()
+* Preparing list and status of deliverables for the milestone report(part D1-D2) [#95](https://github.com/bounswe/bounswe2023group6/issues/95)
 
-* Forming Individual Contribution Report for Milestone report 1 [#111]()
+* Creation of milestone report template and importing prepared content [#108](https://github.com/bounswe/bounswe2023group6/issues/108)
 
-* Filling the Responsibility Assignment Matrix [#112]()
+* Forming Individual Contribution Report for Milestone report 1 [#111](https://github.com/bounswe/bounswe2023group6/issues/111)
 
-* Filling the Project Plan Chart [#113]()
+* Filling the Responsibility Assignment Matrix [#112](https://github.com/bounswe/bounswe2023group6/issues/112)
 
-* Adding Meeting Notes #15 [#114]()
+* Filling the Project Plan Chart [#113](https://github.com/bounswe/bounswe2023group6/issues/113)
+
+* Adding Meeting Notes #15 [#114](https://github.com/bounswe/bounswe2023group6/issues/114)
 
 
 
