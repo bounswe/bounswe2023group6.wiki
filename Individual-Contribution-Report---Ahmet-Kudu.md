@@ -18,6 +18,7 @@ Since I follow the face-to-face lessons on campus, I am responsible for conveyin
 * Creating sequence diagrams [#101](https://github.com/bounswe/bounswe2023group6/issues/101)
 * Resolving the shortcomings for the requirements part [#109](https://github.com/bounswe/bounswe2023group6/issues/109)
 * Creating a project plan [#110](https://github.com/bounswe/bounswe2023group6/issues/110)
+* Forming an individual report for milestone 1 [#123](https://github.com/bounswe/bounswe2023group6/issues/123)
 
 **Management-related significant issues**
 * Document the meeting note 1 [#17](https://github.com/bounswe/bounswe2023group6/issues/17)
