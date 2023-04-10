@@ -17,9 +17,10 @@ I have been regularly attending all problem sessions and classes each week. I ma
 * Creating Class Diagram for classes: Feed, Report, Comment, Tags and SearchBar [#74](https://github.com/bounswe/bounswe2023group6/issues/74)
 * Creation of Sequence Diagrams for creating and updating LFG [#91](https://github.com/bounswe/bounswe2023group6/issues/91)
 * Writing status of deliverables 3,4 and 5 for milestone report [#92](https://github.com/bounswe/bounswe2023group6/issues/92) 
-
+* Creation and Organization of the Responsibility Assignment Matrix [#127](https://github.com/bounswe/bounswe2023group6/issues/127)
+* Forming an individual report for milestone 1 [#129](https://github.com/bounswe/bounswe2023group6/issues/129)
+* Filling the Project Plan and RAM [#140](https://github.com/bounswe/bounswe2023group6/issues/140)
 ## Management related significant issues
-### TODO
 
-## Additional information (optional): 
-### TODO
+* Add Meeting Notes #4 [#32](https://github.com/bounswe/bounswe2023group6/issues/32) 
+* Creation and Organization of the Responsibility Assignment Matrix [#127](https://github.com/bounswe/bounswe2023group6/issues/127)
