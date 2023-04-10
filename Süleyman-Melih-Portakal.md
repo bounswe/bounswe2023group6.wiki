@@ -1,6 +1,6 @@
 ## About
 
-Hello! My name is Süleyman Melih Portakal and I am a junior computer engineering student at Boğaziçi University.
+Hello! My name is Süleyman Melih Portakal and I am a junior computer engineering student at Boğaziçi University. I am interested in Machine Learning and Image Processing.
 
 ## Skills
 
