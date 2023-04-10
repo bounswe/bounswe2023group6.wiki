@@ -49,9 +49,10 @@
 
 
 ## View Event
-![9](https://user-images.githubusercontent.com/123978913/230794383-c06da7ab-451c-454a-b1f7-13b755bb1dba.jpg)
+![10 Orta](https://user-images.githubusercontent.com/123978913/230973879-45f73e0e-3c10-4c6b-9c74-f590029f12c8.png)
+![11 Orta](https://user-images.githubusercontent.com/123978913/230973885-67e57369-7565-43c5-ae1d-6f957d732687.png)
 
-![10](https://user-images.githubusercontent.com/123978913/230794385-122978fc-233c-4408-b5fb-44d461973fd1.jpg)
+
 
 ***
 
