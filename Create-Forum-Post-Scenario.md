@@ -42,15 +42,14 @@ Maggie is a registered user of the platform and she loves playing games. She is 
 
 ### While creating the post:
 
-![5](https://user-images.githubusercontent.com/123978913/230966152-140452c8-5b28-415b-b853-705f2f7fd889.jpg)
-
+![5 Orta](https://user-images.githubusercontent.com/123978913/230967451-dee90795-61ab-4257-ba0e-ecd645b3153a.png)
 
 *** 
 
 ### After sharing the post:
 
+![4 Orta](https://user-images.githubusercontent.com/123978913/230967470-4cfa84e4-729d-41a8-8c2e-a51f866123b8.png)
 
-![4](https://user-images.githubusercontent.com/123978913/230966138-26879f21-c5f0-4fbe-b81f-702311efe17b.jpg)
 
 
 
