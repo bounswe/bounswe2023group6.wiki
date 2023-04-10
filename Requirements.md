@@ -228,7 +228,7 @@
   * 1.2.3.11 Events shall contain additional information.
 </details>
 
-<details><summary>1.2.4 Groups</summary>
+<details><summary>1.2.4 LFGs</summary>
 
   * 1.2.4.1 LFG that are created by users shall be visible in the groups.
   * 1.2.4.2 Title of the LFG shall be visible in the groups.
