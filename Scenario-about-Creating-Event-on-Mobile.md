@@ -1,5 +1,3 @@
-# Scenario: Creating Event on Mobile
-
 ## The User, Persona
 ![Dirk_Williams](https://user-images.githubusercontent.com/74921213/230899000-bbcc6fba-98fd-4330-892a-e3c883be51de.png)
 
