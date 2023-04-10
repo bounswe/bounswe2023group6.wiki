@@ -18,7 +18,7 @@ While following lectures on campus and online platforms, I have responsibilities
 * Create Sequence Diagrams for Delete Content [#99](https://github.com/bounswe/bounswe2023group6/issues/99)
 * Prepare images for UML and Sequence Diagrams [#106](https://github.com/bounswe/bounswe2023group6/issues/106)
 * Completing Project Plan Excel File [#135](https://github.com/bounswe/bounswe2023group6/issues/135)
-* Completing RAM Table Excel File [#137](https://github.com/bounswe/bounswe2023group6/issues/31137
+* Completing RAM Table Excel File [#137](https://github.com/bounswe/bounswe2023group6/issues/137)
 
 
 **Management-related significant issues**
