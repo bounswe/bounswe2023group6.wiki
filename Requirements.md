@@ -180,7 +180,7 @@
 </details>
 <details><summary>1.1.5.4 Guest-LFG Interaction</summary>
 
-   * 1.1.5.4.1 Users shall be able to view LFGs and their details(see 1.2.4).
+   * 1.1.5.4.1 Guests shall be able to view LFGs and their details(see 1.2.4).
 </details>
 <details><summary>1.1.5.5 Guest-Searchbar Interaction</summary>
 
