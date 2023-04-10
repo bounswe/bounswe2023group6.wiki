@@ -10,8 +10,16 @@ The most obvious responsibility that I took on was attending the meetings and ac
 
 #### Main Contributions
 
-
-
-
+* Creating an Introductory Page for myself [➡️](https://github.com/bounswe/bounswe2023group6/issues/2)
+* Documenting a GitHub repository, namely GORM [➡️](https://github.com/bounswe/bounswe2023group6/issues/3)
+* Creating and Revising README page [➡️](https://github.com/bounswe/bounswe2023group6/issues/21)
+* Documenting User&Event Interaction Requirements [➡️](https://github.com/bounswe/bounswe2023group6/issues/29)
+* Documenting Event Requirements [➡️](https://github.com/bounswe/bounswe2023group6/issues/35)
+* Creating both mobile and web mock ups for Profile Page [➡️](https://github.com/bounswe/bounswe2023group6/issues/44)
+* Updating and revising the mock ups [➡️](https://github.com/bounswe/bounswe2023group6/issues/55)
+* Creating Use Case Diagrams for Profile Page related features [➡️](https://github.com/bounswe/bounswe2023group6/issues/56)
+* Revising the UCD that I created [➡️](https://github.com/bounswe/bounswe2023group6/issues/78)
+* Creation of the Sequence Diagram for the Profile Page Editing [➡️](https://github.com/bounswe/bounswe2023group6/issues/81)
+* Creating Executive Summary-Project Status-Future Plans sections for the Milestone 1 report [➡️](https://github.com/bounswe/bounswe2023group6/issues/104)
 
 
