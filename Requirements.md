@@ -291,7 +291,7 @@
 </details>
 
 <details>
-  <summary><b>2.4. Performance and Reliability</b></summary>
+  <summary>2.4. Performance and Reliability</b></summary>
 
   * 2.4.1. The platform shall respond to any request in at most 5 seconds.
   * 2.4.2. The platform shall support at least 10000 user accounts. 
