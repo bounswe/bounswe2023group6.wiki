@@ -15,7 +15,9 @@ As a member of the group, my primary responsibility was contributing to the proj
 
 * Contributing to the repository research. [Pillow](https://github.com/bounswe/bounswe2023group6/wiki/%F0%9F%94%8E-Repository-Research#pillow)
 
-* Creating mockups of Forum page and post creating page for the mobile version. [#43](https://github.com/bounswe/bounswe2023group6/issues/43)
+* Documenting requirements for Recommendations and Forum. [#36](https://github.com/bounswe/bounswe2023group6/issues/36)
+
+* Creating mockups of Forum page and post creation page for the mobile version. [#43](https://github.com/bounswe/bounswe2023group6/issues/43)
 
 * Creating use case diagram for creating and editing forum posts.
 
