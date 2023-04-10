@@ -165,7 +165,7 @@ In conclusion, the tools and processes of our group have proven effective in fac
 
 
 # Individual Contribution Reports
-   * [Ömer Talip Akalın]
+   * [Ömer Talip Akalın](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-%7C-Omer-Talip-Akalin)
    * [Ömer Bahadıroğlu]
    * [Beyzanur Bektan]
    * [Hüseyin Çivi]
