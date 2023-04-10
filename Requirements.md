@@ -140,7 +140,7 @@
    * 1.1.3.4.2 Users shall be able to update LFGs.
    * 1.1.3.4.3 Users shall be able to delete LFGs.
    * 1.1.3.4.4 Users shall be able to join LFGs.
-   * 1.1.3.4.5 Users shall be able to add details (see 1.2.7) to LFG during the creation.
+   * 1.1.3.4.5 Users shall be able to add details (see 1.2.4) to LFG during the creation.
    * 1.1.3.4.6 Users shall be able to comment on the LFGs.
    * 1.1.3.4.7 Users shall be able to upvote comments on LFGs.
    * 1.1.3.4.8 Users shall be able to downvote comments on LFGs. 
