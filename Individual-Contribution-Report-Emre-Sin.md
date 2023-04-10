@@ -17,8 +17,12 @@ I almost joined every meeting except last week, and last week I did my best to p
 * Revising mock-ups for displaying an event for both web mobile [#53](https://github.com/bounswe/bounswe2023group6/issues/53)
     * After doing the mock-ups for web and mobile I took feedback from the group in order to fix the problems and to check if there something missing
     * According to the feedbacks that are given I fixed the some problems and implemented some extra functionalities to the mock-ups.
+* Filling the Project Plan [#145](https://github.com/bounswe/bounswe2023group6/issues/145)
+    * Filling the related areas of the Project Plan for the Milestone Report 1
+* Filling the RAM [#146](https://github.com/bounswe/bounswe2023group6/issues/146)
+    * Filling the related areas of the Project Plan for the Milestone Report 1
 ### Management-Related Issues
-There is none, yet.
+Unfortunately there is none, yet.
 ### Additional Information
 I had extremely busy week last week struggling with a lot of problems and also having a busy schedule so I couldn't actively take role in the development process. Apparently and unfortunately it was the week that required a lot of effort as well. So I was planning to do less in this period and more in the future and thankfully my group mates carried me on in this process and we are able to deliver everything on time. But due to the deadline dates that are clarified very recently, I happened to choose the wrong time to do less now and recover it later. I felt like I needed to explain this situation of mine in order to seek for more fair evaluation of my work. And also to add, I think this problem I had is originated from the uncertainty of the deadlines. I don't mean specifically this course but in general, so this caused a chaotic situation that made me fail planning my schedule. 
 
