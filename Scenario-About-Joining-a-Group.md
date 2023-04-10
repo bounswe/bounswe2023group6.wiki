@@ -1,5 +1,8 @@
 ## Samantha Park
 
+
+![sam](https://user-images.githubusercontent.com/56885279/230969634-552ad251-02fd-4b20-93e9-a7c45c24f423.png)
+
 ## User Info
 
 User Type: Gamer
@@ -43,6 +46,13 @@ Sam's goal is to make new friends in Azeroth and enjoy playing World of Warcraft
 * 1.2.4.9 LFGs shall be able to contain tags.
 
 ## Mockups
+1- She is on the Home page. She clicks to Groups button on sidebar.
+![14](https://user-images.githubusercontent.com/56885279/230969993-3533033f-7e4e-4fb3-8a96-add7c93e866c.png)
+2- She clicks to a LFG post.
 
-
+![15](https://user-images.githubusercontent.com/56885279/230970009-c6b48bd7-9848-4985-aae7-0b4f1a0c710a.png)
+3- She write a comment on LFG and join the group
+![16](https://user-images.githubusercontent.com/56885279/230970023-2003921d-b6be-429f-b44e-09f176eec6b1.png)
+4- The LFG appears in the display page
+![17](https://user-images.githubusercontent.com/56885279/230970033-97dff85b-85ff-407d-afc7-f40fc1cebe17.png)
 
