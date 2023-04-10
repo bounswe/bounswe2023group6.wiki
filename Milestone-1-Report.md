@@ -169,7 +169,7 @@ In conclusion, the tools and processes of our group have proven effective in fac
    * [Ömer Bahadıroğlu]
    * [Beyzanur Bektan]
    * [Hüseyin Çivi]
-   * [Umut Demir]
+   * [Umut Demir](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-%7C-Umut-Demir)
    * [Halis Ayberk Erdem]
    * [Erkam Kavak]
    * [Ahmet Kudu](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report---Ahmet-Kudu)
