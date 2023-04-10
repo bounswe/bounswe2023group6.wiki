@@ -1,5 +1,5 @@
 ## 🏠  Home
-   * [Communication Plan](https://github.com/bounswe/bounswe2023group6/wiki/Communication-Plan)
+  * [Home Page](https://github.com/bounswe/bounswe2023group6/wiki)
 ## 🚚 Deliverables
 * [Milestone 1 Deliverables](https://github.com/bounswe/bounswe2023group6/wiki/Milestone-1-Deliverables)
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2023group6/wiki/Milestone-1-Report#d5-milestone-report)
@@ -23,7 +23,9 @@
 
 * [Requirements](https://github.com/bounswe/bounswe2023group6/wiki/Requirements)
 * [Questions About the Requirements](https://github.com/bounswe/bounswe2023group6/wiki/Questions-About-the-Requirements)
-
+* [Communication Plan](https://github.com/bounswe/bounswe2023group6/wiki/Communication-Plan)
+* [RAM](https://github.com/bounswe/bounswe2023group6/wiki/Responsibility-Assignment-Matrix-(RAM))
+* [Project Plan](https://github.com/bounswe/bounswe2023group6/wiki/Project-Plan)
 ## 📲 Scenarios and Mockups
 
 * [Scenarios](https://github.com/bounswe/bounswe2023group6/wiki/Scenarios)
