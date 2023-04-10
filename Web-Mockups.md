@@ -52,7 +52,7 @@
 ***
 
 ## View Event
-![9](https://user-images.githubusercontent.com/123978913/230794839-9faf4f01-e77c-4e7f-af49-cb372d23700f.jpg)
+![Group Finding (1)](https://user-images.githubusercontent.com/123978913/230974277-411d84fa-cfdb-4f5a-b3a8-4542cbe31c3d.png)
 
 ***
 
