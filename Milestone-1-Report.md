@@ -103,13 +103,21 @@ As we progressed with our tasks, we frequently discussed and shared our progress
 In the end, we were able to create a set of comprehensive and well-designed UML diagrams that accurately captured the system interactions and allowed us to better understand the functionality of the system. These diagrams will be valuable resources when we begin the coding phase of the project and will help us ensure that the system is implemented in a way that aligns with the project requirements.
 
 ## D4 - Project plan & RAM & Communication plan
-### Project Plan
--- TODO
-### RAM
--- TODO
-### Communication Plan
--- TODO
+During the initial weeks of our project, we developed a communication plan tailored to the needs and availability of each group member. We then documented this plan in a table format and uploaded it to GitHub for easy reference. Our weekly meetings are held on Google Meets, and we utilize both WhatsApp and Discord for general communication purposes.
+
+To keep track of our progress and ensure that we are staying on track, we reviewed meeting notes and issues and used them to create our project plan and RAM (Responsibility Assignment Matrix). The RAM is a detailed record of each group member's contributions and the tasks they have completed while working on the project. The project plan includes information about our tasks, the timeframe for completing them, and which tasks are dependent on others.
+
+To ensure that everyone is on the same page and aware of their responsibilities, we created an Excel sheet where each group member can document their assigned tasks and any associated issues. 
+
+Overall, our detailed communication plan, project plan and RAM have been instrumental in keeping our project on track and ensuring that everyone is contributing effectively.
+
 ## D5 - Milestone Report
+
+To prepare our milestone report, we first divided the report into several sections and shared them among the group members. We then collaborated on each section and made the necessary edits before uploading the final report to GitHub.
+
+Our milestone report provides an excellent summary of the progress we've made so far and the group's collective effort in achieving our goals. The report includes details on project status, future plans, tools we've used, and individual work done by each group member. Additionally, we've included links to all the wiki pages that we've created to document our work thus far.
+
+Overall, our milestone report is a comprehensive and well-organized summary of our progress so far, and it serves as a valuable resource for tracking our project's success.
 
 # Evaluation of Impact of Deliverables On Project Plan
 
