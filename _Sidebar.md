@@ -67,4 +67,10 @@
 
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2023group6/wiki/Milestone-1-Report#d5-milestone-report)
 
+## 📄 Scenarios
+
+* [Create Event](https://github.com/bounswe/bounswe2023group6/wiki/Create-Event-Scenario)
+
+
+
 
