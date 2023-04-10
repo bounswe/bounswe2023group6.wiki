@@ -1,5 +1,52 @@
-- Member: Info about myself (name, group)
-- Responsibilities: Overall description of the responsibilities that are assigned to me
-- Main contributions: Overall description of my contributions to the project until milestone. Provide the links to your work and related issues in your project repository,
-- Management related significant issues: My issues that contribute to the management of our software project (Please only lists the most-significant ones, we DO track all your issues separately.)
-- Additional information (optional): Further relevant information related to my contributions
+## Member
+Name: Ömer Huzeyfe Bahadıroğlu    
+Group: 6 
+
+## Responsibilities 
+I regularly attended all meetings each week and took responsibility on some of the work that needed to be done that week. I made an important contribution to each of the deliverables up to Milestone 1. I took part in the preparation of SRS, mockups, use case diagrams, class diagrams, sequence diagrams and milestone report 1. In addition to these, I was the note taker in 2 out of 15 meetings held in total.
+
+## Main contributions
+* Completion of Introductions [#4](https://github.com/bounswe/bounswe2023group6/issues/4) 
+* Completion of Research Page [#6]()
+
+* Creation of an introduction page for Ömer Bahadıroğlu [#10]()
+
+* Documenting Requirements for User - User Interaction [#28]()
+
+* Edit questions about requirements and general aspects of project to ask to TA. [#40]()
+
+* Adding Meeting Notes #6 [#41]()
+
+* Creating mockups for Homepage (web, mobile) [#45]()
+
+* Revising mockups for Homepage (web,mobile) [#61]()
+
+* Creating a use-case diagram for Personal Feed on the Homepage (web,mobile) [#62]()
+
+* Adding requirements for "group finding" feature of the platform. [#63]()
+
+* Creating Class Diagram for classes: Feed, Report, Comment, Tags and SearchBar [#74]()
+
+* Creation and documentation of Communication Plan page for Deliverables [#79]()
+
+* Forming a sequence diagram for Event creation and Event Editing [#94]()
+
+* Preparing list and status of deliverables for the milestone report(part D1-D2) [#95]()
+
+* Creation of milestone report template and importing prepared content [#108]()
+
+* Forming Individual Contribution Report for Milestone report 1 [#111]()
+
+* Filling the Responsibility Assignment Matrix [#112]()
+
+* Filling the Project Plan Chart [#113]()
+
+* Adding Meeting Notes #15 [#114]()
+
+
+
+## Management related significant issues
+### TODO
+
+## Additional information (optional): 
+### TODO
