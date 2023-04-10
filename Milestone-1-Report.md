@@ -21,24 +21,21 @@
 # Table of Contents
 1. [Executive Summary](#executive-summary)  
    1.1. [Summary of the Project Status](#summary-of-the-project-status)  
-   1.2. [Future Plans for the Project](#future-plans-for-the-project)  
+   1.2. [Plans of Moving Forward](#plans-of-moving-forward)  
 2. [List and Status of Deliverables](#list-and-status-of-deliverables)  
-   2.1. [D1 - Project Repository](#d1-project-repository)  
+   2.1. [D1 - Project Repository](#d1---project-repository)  
 &nbsp;&nbsp;&nbsp;&nbsp;2.1.1. [Up to date wiki pages](#up-to-date-wiki-pages)  
 &nbsp;&nbsp;&nbsp;&nbsp;2.1.2. [Issue tracking](#issue-tracking)  
-   2.2. [D2 - Requirements](#d2-requirements)  
+   2.2. [D2 - Requirements](#d2---requirements)  
 &nbsp;&nbsp;&nbsp;&nbsp;2.2.1. [SRS](#srs)  
 &nbsp;&nbsp;&nbsp;&nbsp;2.2.2. [Mockups](#mockups)    
 &nbsp;&nbsp;&nbsp;&nbsp;2.2.3. [Scenarios](#scenarios)    
-   2.3. [D3 - Software design documents in UML](#d3-software-design-documents-in-uml)  
+   2.3. [D3 - Software design documents in UML](#d3---software-design-documents-in-uml)  
 &nbsp;&nbsp;&nbsp;&nbsp;2.3.1. [Use Case Diagrams](#use-case-diagrams)  
 &nbsp;&nbsp;&nbsp;&nbsp;2.3.2. [Class Diagrams](#class-diagrams)  
 &nbsp;&nbsp;&nbsp;&nbsp;2.3.3. [Sequence Diagrams](#sequence-diagrams)  
-   2.4. [D4 - Project plan & RAM & Communication plan](#d4-project-plan--ram--communication-plan)  
-&nbsp;&nbsp;&nbsp;&nbsp;2.4.1. [Project Plan](#project-plan)  
-&nbsp;&nbsp;&nbsp;&nbsp;2.4.2. [Responsibility Assignment Matrix](#ram)  
-&nbsp;&nbsp;&nbsp;&nbsp;2.4.3. [Communication Plan](#communication-plan)  
-   2.5. [D5 - Milestone Report](#d5-milestone-report)  
+   2.4. [D4 - Project plan & RAM & Communication plan](#d4---project-plan--ram--communication-plan)  
+   2.5. [D5 - Milestone Report](#d5---milestone-report)  
 3. [Evaluation of Impact of Deliverables On Project Plan](#evaluation-of-impact-of-deliverables-on-project-plan)  
 4. [Evaluation of the Tools and Processes We Have Used](#evaluation-of-the-tools-and-processes-we-have-used)  
    4.1. [GitHub](#github)  
@@ -51,13 +48,13 @@
    4.8. [When2Meet](#when2meet)  
 5. [Individual Contribution Reports](#individual-contribution-reports)
 
-# 1. Executive Summary
+# Executive Summary
 
 We are currently working on a Video Game Platform where gamers, developers, and e-sports players can interact with others in many different ways by providing various unique features of its three main sections: Forum, Event, and LFG.
 
 Users can share posts to tell about their experiences, and they can discuss any topic in the context of the games. They can participate in events that are organized by others or they can create their own events. The platform also offers an LFG section to bring game enthusiasts together.
 
-## 1.1 Summary of the Project Status
+## Summary of the Project Status
 
 We started off the development process by determining the requirements of the project and simultaneously organizing the wiki page. At first, the requirements were quite subtle, and we were barely able to meet the expectations of our project owner. A lot of brainstorming and time were required, and elicitation was crucial to overcome that phase. At this stage, the requirements are pretty much final.
 
@@ -72,7 +69,7 @@ During all those missions, we have done some parts of the tasks together to make
 Up until now, almost all members have put a tremendous amount of effort into the project. We are quite confident and satisfied with our product. Also, we believe that communication is the key factor in a well-designed and concrete application. To accomplish this, we arranged meetings quite often and kept in touch with each other through various means of communication, mainly Discord and Google Meetings.
 
 
-## 1.2 Plans for Moving Forward
+## Plans of Moving Forward
 Having gotten so far, we are thrilled to move forward and see how things will be working together in the future. We have a solid foundation, and we will be building the rest of the project upon that. After spending exceptional amount of time asking the question “what”, we are excited to switch to the “how” question. We hope that us having asked the “what” question accurately will help us answering the “how” question. The leadership of our instructors combined with the collective hardwork of our team members will yield a bright product.
 
 # List and Status of Deliverables
