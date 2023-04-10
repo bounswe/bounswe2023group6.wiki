@@ -20,6 +20,8 @@ I have been regularly attending all problem sessions and classes each week. I ma
 * Creation and Organization of the Responsibility Assignment Matrix [#127](https://github.com/bounswe/bounswe2023group6/issues/127)
 * Forming an individual report for milestone 1 [#129](https://github.com/bounswe/bounswe2023group6/issues/129)
 * Filling the Project Plan and RAM [#140](https://github.com/bounswe/bounswe2023group6/issues/140)
+* Preparing Joining a Group Scenario for web [#148](https://github.com/bounswe/bounswe2023group6/issues/148)
+
 ## Management related significant issues
 
 * Add Meeting Notes #4 [#32](https://github.com/bounswe/bounswe2023group6/issues/32) 
