@@ -44,10 +44,7 @@ I regularly attended all meetings each week and took responsibility on some of t
 
 * Adding Meeting Notes #15 [#114](https://github.com/bounswe/bounswe2023group6/issues/114)
 
-
-
 ## Management related significant issues
-### TODO
 
-## Additional information (optional): 
-### TODO
+I contributed to the organization of some meetings. Throughout the whole process, I tried to give feedback to other group members as much as I could, apart from the reviewer tasks that were specially assigned to me. I tried to do my best thanks to my group mates' valuable feedback on my works.
+
