@@ -2,6 +2,7 @@
    * [Communication Plan](https://github.com/bounswe/bounswe2023group6/wiki/Communication-Plan)
 ## 🚚 Deliverables
 * [Milestone 1 Deliverables](https://github.com/bounswe/bounswe2023group6/wiki/Milestone-1-Deliverables)
+* [Milestone 1 Report](https://github.com/bounswe/bounswe2023group6/wiki/Milestone-1-Report#d5-milestone-report)
 ## 👥 Team Members
 
    * [Ahmet Kudu](https://github.com/bounswe/bounswe2023group6/wiki/About-Ahmet-Kudu)
@@ -23,8 +24,9 @@
 * [Requirements](https://github.com/bounswe/bounswe2023group6/wiki/Requirements)
 * [Questions About the Requirements](https://github.com/bounswe/bounswe2023group6/wiki/Questions-About-the-Requirements)
 
-## 📲 Mockups
+## 📲 Scenarios and Mockups
 
+* [Create Event](https://github.com/bounswe/bounswe2023group6/wiki/Create-Event-Scenario)
 * [Web Mockups](https://github.com/bounswe/bounswe2023group6/wiki/Web-Mockups)
 * [Mobile Mockups](https://github.com/bounswe/bounswe2023group6/wiki/Mobile-Mockups)
 
@@ -65,13 +67,12 @@
 * [Issue Template](https://github.com/bounswe/bounswe2023group6/wiki/Issue-Template)
 * [Canva Mockups](https://www.canva.com/design/DAFdqnceS1g/w6aX4gu2bvV_ONFZYhnPzg/edit?utm_content=DAFdqnceS1g&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) ([Mobile](https://www.canva.com/design/DAFdqmB816E/r1846X4h0OgaGwsCK54EsQ/edit?utm_content=DAFdqmB816E&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton))
 
-## 🚚 Deliverables
 
-* [Milestone 1 Report](https://github.com/bounswe/bounswe2023group6/wiki/Milestone-1-Report#d5-milestone-report)
 
-## 📄 Scenarios
 
-* [Create Event](https://github.com/bounswe/bounswe2023group6/wiki/Create-Event-Scenario)
+
+
+
 
 
 
