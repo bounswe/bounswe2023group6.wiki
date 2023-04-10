@@ -22,4 +22,11 @@ The most obvious responsibility that I took on was attending the meetings and ac
 * Creation of the Sequence Diagram for the Profile Page Editing [➡️](https://github.com/bounswe/bounswe2023group6/issues/81)
 * Creating Executive Summary-Project Status-Future Plans sections for the Milestone 1 report [➡️](https://github.com/bounswe/bounswe2023group6/issues/104)
 
+---
+
+#### Management Related Significant Issues
+* Taking the meeting note for the meeting #5  [➡️](https://github.com/bounswe/bounswe2023group6/issues/39)
+* Taking the meeting note for the meeting #10 [➡️](https://github.com/bounswe/bounswe2023group6/issues/69)
+* Creation and Organization of the Responsibility Assignment Matrix  [➡️](https://github.com/bounswe/bounswe2023group6/issues/127)
+
 
