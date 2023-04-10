@@ -1,9 +1,10 @@
 ### Member
 Name: Erkam Kavak
+
 Group: 6
 
 ### Responsibilities
-
+I have been actively involved in the project by attending almost all meetings, taking on duties and responsibilities, and contributing to the preparation of important project components like SRS, mockups, and diagrams(use case, class and sequence). I always strive to complete the tasks assigned to me, so I can contribute to the group's success.
 
 ## Main contributions
 * Create introduction page of Erkam Kavak [#1](https://github.com/bounswe/bounswe2023group6/issues/1)
