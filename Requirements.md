@@ -162,6 +162,34 @@
   * 1.1.4.2 Admins shall be able to see reports with the related forums.
   * 1.1.4.3 Admins shall be able to ban users.
 </details>
+<details><summary>1.1.5 Guest</summary>
+<blockquote>
+<details><summary>1.1.5.1 Guest-Registered User Interaction</summary>
+
+   * 1.1.5.1.1 Guests shall be able to view the profiles of registered users.
+</details>
+<details><summary>1.1.5.2 Guest-Forum Interaction</summary>
+
+   * 1.1.5.2.1 Guests shall be able to view the posts in the forum.
+   * 1.1.5.2.2 Guests shall be able to filter post categories in the forum according to their types.
+   * 1.1.5.2.3 Guests shall be able to view the names of the post owners in the forum.
+</details>
+<details><summary>1.1.5.3 Guest-Event Interaction</summary>
+
+   * 1.1.5.3.1 Guests shall be able to view events and their details(see 1.2.3).
+</details>
+<details><summary>1.1.5.4 Guest-LFG Interaction</summary>
+
+   * 1.1.5.4.1 Users shall be able to view LFGs and their details(see 1.2.4).
+</details>
+<details><summary>1.1.5.5 Guest-Searchbar Interaction</summary>
+
+   * 1.1.5.5.1 Guests shall be able to search for post titles according to the key provided.
+   * 1.1.5.5.2 Guests shall be able to search for event titles according to the key provided.
+   * 1.1.5.5.3 Guests shall be able to search for LFG titles according to the key provided.
+   * 1.1.5.5.4 Guests shall be able to search for other users according to the key provided.
+</details>
+</details>
 
 ### 1.2 System Requirements
 
