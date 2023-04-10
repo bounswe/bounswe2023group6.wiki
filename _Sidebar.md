@@ -2,7 +2,6 @@
   * [Home Page](https://github.com/bounswe/bounswe2023group6/wiki)
 ## 🚚 Deliverables
 * [Milestone 1 Deliverables](https://github.com/bounswe/bounswe2023group6/wiki/Milestone-1-Deliverables)
-* [Milestone 1 Report](https://github.com/bounswe/bounswe2023group6/wiki/Milestone-1-Report#d5-milestone-report)
 ## 👥 Team Members
 
    * [Ahmet Kudu](https://github.com/bounswe/bounswe2023group6/wiki/About-Ahmet-Kudu)
