@@ -31,7 +31,7 @@
 * [Mobile Mockups](https://github.com/bounswe/bounswe2023group6/wiki/Mobile-Mockups)
 
 
-## 📈 Diagrams
+## 📈 UML Diagrams
 
 * [Use Case Diagram](https://github.com/bounswe/bounswe2023group6/wiki/Use-Case-Diagrams)
 * [Class Diagram](https://github.com/bounswe/bounswe2023group6/wiki/Class-Diagrams)
