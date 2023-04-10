@@ -27,6 +27,8 @@ As a member of the group, my primary responsibility was contributing to the proj
 
 * Preparing images of mockups we did as group and adding them to the sidebar. [#107](https://github.com/bounswe/bounswe2023group6/issues/107)
 
+* Preparing user scenario about forum post and add to the sidebar. [#147](https://github.com/bounswe/bounswe2023group6/issues/147)
+
 * Forming an individual report for Milestone 1. [#125](https://github.com/bounswe/bounswe2023group6/issues/125)
 
 * Filling the project plan chart and RAM chart. [#126](https://github.com/bounswe/bounswe2023group6/issues/126)
