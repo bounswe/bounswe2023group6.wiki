@@ -16,15 +16,15 @@ Maggie is a registered user of the platform and she loves playing games. She is 
 
 ## Scenario, Actions
 
-**-Navigate to the Forum:** Sarah clicks on the "Forum" button in the main menu of the platform to navigate to the forum page.
+**-Navigate to the Forum:** Maggie clicks on the "Forum" button in the main menu of the platform to navigate to the forum page.
 
-**-Click Create a Post:** Sarah clicks on the "Create Post" button on the forum page.
+**-Click Create a Post:** Maggie clicks on the "Create Post" button on the forum page.
 
-**-Enter Post Details:** Sarah fills in the details of her post, including the title, content, and tags. She selects the category of her post as "Discussion".
+**-Enter Post Details:** Maggie fills in the details of her post, including the title, content, and tags. She selects the category of her post as "Discussion".
 
-**-Submit Post:** After reviewing her post, Sarah clicks on the "Share" button to create the post.
+**-Submit Post:** After reviewing her post, Maggie clicks on the "Share" button to create the post.
 
-**-View Post:** Sarah's post is now visible in the forum. Other users can view, upvote, and comment on her post.
+**-View Post:** Maggie's post is now visible in the forum. Other users can view, upvote, and comment on her post.
 
 ## Acceptance Criteria
 
