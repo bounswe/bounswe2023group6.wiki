@@ -17,10 +17,10 @@ Sequence diagrams page is also avaliable [here](https://miro.com/app/board/uXjVM
 <img width="813" alt="editComment" src="https://user-images.githubusercontent.com/59342830/230795001-7765edde-8c14-4c09-bb65-4f13604e803c.png">
 
 ## Use Searchbar and Filter
-<img width="395" alt="useSearchbar" src="https://user-images.githubusercontent.com/59342830/230795044-5a287a47-2bc7-4117-b844-0597a73b0f74.png">
+![image](https://user-images.githubusercontent.com/70749779/230969829-5a8024ad-2ee6-4fd2-8769-90836d45f14d.png)
 
 ## Admin - Ban User
-<img width="387" alt="banUser" src="https://user-images.githubusercontent.com/59342830/230795056-5d5583bc-8326-4766-a47f-071030e6df2f.png">
+![image](https://user-images.githubusercontent.com/70749779/230969798-25eb13a0-2af0-4469-b938-076c2513f925.png)
 
 ## Sign Up
 <img width="907" alt="signup" src="https://user-images.githubusercontent.com/59342830/230795060-fc006744-2b48-45f5-ba76-5b5b736790c6.png">
