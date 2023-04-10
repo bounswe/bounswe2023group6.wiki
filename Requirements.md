@@ -1,25 +1,24 @@
 # Glossary
 - **Admin**: Privileged user that manage and ban any user.
 - **Annotation**: Resource referring to another resource with the link, image, etc.
-- **Authentication**: Make a newly signed up user a registered user by an authentication mail or other ways.
-- **Comment**: Response a post by a user.- **Report**: Action to inform admins that a particular user's unwanted behavior such as hate speech.
+- **Authentication**: Make a new user registered by an authentication mail or other ways.
+- **Comment**: Response to a post by a user.
 - **Creator of the LFG**: User who wants to set up a group.
-- **Company**: Organizations in systems that have active roles in game industry.
+- **Company**: Organizations in the system that have active roles in game industry.
 - **Downvote**: A negative user feedback that shows disagreement with a post or a comment.
 - **Event**: Planned organization in which the attendees are users of this platform.
-- **Esport Player**: Particular type of registered users that have active role in a particular team or teams in a game.
 - **Geolocation**: The actual location(latitude and longitude) of the user.
 - **Guest**: User that does not sign up to the system.
 - **Group**: Those who want to play games and the game development they want to make the community.
 - **Filter**: Finding event, post, LFG titles or user name according to the entered key.
 - **User**: People that use the system.
 - **Upvote**: A positive user feedback that shows agreement with a post or a comment.
-- **LFG**: Participants of the groups waiting.
+- **LFG**: Special contents for users looking for group to play games.
 - **Post Owner**: Creator user of a particular post.
-- **Post**: A particular content that enables user to share their thoughts, feelings, feedbacks with a particular content for example a game review, forum, etc.
-- **Team**: Group of esports player that are on the same sade in a game.
-- **Tag**: Identification labels of posts, events, groups, and forums.
-- **Searchbar**: Type of an input that enables searching events, profiles, groups, esports players, etc.
+- **Post**: A particular content that enables user to share their thoughts, feelings, feedbacks with a particular content for example a game review, discussion, guide etc.
+- **Report**: Action to inform admins that a particular user's unwanted behavior such as hate speech.
+- **Tag**: Identification labels of posts, events, groups, and users.
+- **Searchbar**: Type of an input that enables searching events, profiles, LFGs, etc.
 - **Quota**: Maximum amount of user for a particular event, that is capacity of an event.
 
 # Requirements
