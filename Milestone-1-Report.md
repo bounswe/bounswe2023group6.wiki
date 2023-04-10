@@ -72,7 +72,7 @@ Up until now, almost all members have put a tremendous amount of effort into the
 
 
 ## 1.2 Plans for Moving Forward
--- TODO
+Having gotten so far, we are thrilled to move forward and see how things will be working together in the future. We have a solid foundation, and we will be building the rest of the project upon that. After spending exceptional amount of time asking the question “what”, we are excited to switch to the “how” question. We hope that us having asked the “what” question accurately will help us answering the “how” question. The leadership of our instructors combined with the collective hardwork of our team members will yield a bright product.
 
 # List and Status of Deliverables
 ## D1 - Project Repository
