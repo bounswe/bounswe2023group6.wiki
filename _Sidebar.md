@@ -1,5 +1,7 @@
 ## 🏠  Home
    * [Communication Plan](https://github.com/bounswe/bounswe2023group6/wiki/Communication-Plan)
+## 🚚 Deliverables
+* [Milestone 1 Deliverables](https://github.com/bounswe/bounswe2023group6/wiki/Milestone-1-Deliverables)
 ## 👥 Team Members
 
    * [Ahmet Kudu](https://github.com/bounswe/bounswe2023group6/wiki/About-Ahmet-Kudu)
