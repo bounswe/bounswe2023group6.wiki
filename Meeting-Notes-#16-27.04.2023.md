@@ -1,0 +1,30 @@
+:date: **Date**: 27.04.2023\
+:world_map:  **Location**: Google Meets\
+:clock1: **Time**: 21.00 - 21.30\
+:pencil2: **Note Taker**: Süleyman Melih Portakal
+
+:busts_in_silhouette: **Participants**: 
+- Ahmet Kudu
+- Emre Türker
+- Hüseyin Çivi
+- Melih Portakal
+- Ömer Bahadıroğlu
+- Umut Demir
+
+# Agenda:
+- Deciding language and framework
+- Planning Milestone 2
+
+# Discussion Notes
+- We decided using Flask of Python with Talip's suggestion
+- We searched some Flask course videos in Youtube
+- For now, we have decided that the practice app does not need to be similar to the application we will make.
+- We will learn Flask by Sunday.
+- We will write an API as an example at the meeting on Sunday.
+- Until Tuesday, everyone will write their own APIs based on the example.
+
+# Action Items
+|Action|Assignee|Deadline| Issue |
+| --- | --- | --- | --- |
+| Action Name | Assignees | DD/MM/YYYY | [Related Issue]() |
+| Action Name | Assignees | DD/MM/YYYY | [Related Issue]() |
