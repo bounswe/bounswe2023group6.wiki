@@ -27,6 +27,7 @@
 - Decided that the POST requests should be made to our own API rather than an external one.
 - Decided that what to store in the DB should be up to the group members
 - Deployment will be done through the AWS.
+- Decided which ORM to use: SQLAlchemy. 
 
 # Action Items
 |Action|Assignee|Deadline| Issue |
