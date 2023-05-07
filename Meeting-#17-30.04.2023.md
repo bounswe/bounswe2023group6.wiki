@@ -1,7 +1,7 @@
-:date: **Date**: \
-:world_map:  **Location**: \
-:clock1: **Time**: \
-:pencil2: **Note Taker**:
+:date: **Date**: 30.04.2023\
+:world_map:  **Location**: Google Meet\
+:clock1: **Time**: 21.00 - 22.30\
+:pencil2: **Note Taker**: Emre Türker
 
 :busts_in_silhouette: **Participants**: 
 - Ahmet Kudu
