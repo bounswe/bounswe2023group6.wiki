@@ -23,13 +23,12 @@
 - Discussed how members should contribute to the project.
 - Decided that each group member should add his/her handler function to the API
 - Each group member should create another branch before manipulating the project
-- ~~Decided that no database will be implemented, the GET POST request should be implemented by sending requests to an external API~~.
+- Decided that no database will be implemented, the GET POST request should be implemented by sending requests to an external API.
 
 # Action Items
 |Action|Assignee|Deadline| Issue |
 | --- | --- | --- | --- |
 | Requesting API supporting the GET and POST methods to show world time | Ahmet Kudu | 01/05/2023 | [#157](https://github.com/bounswe/bounswe2023group6/issues/157) |
-| Creating database and login page in practice-app | Ahmet Kudu | 05/05/2023 | [#168](https://github.com/bounswe/bounswe2023group6/issues/168) |
 | Adding Handler Functions | Beyzanur Bektan | 12/05/2023 | [Related Issue]() |
 | Adding Handler Functions | Emre Sin | 12/05/2023 | [Related Issue]() |
 | Adding Handler Functions | Emre Türker | 12/05/2023 | [Related Issue]() |
