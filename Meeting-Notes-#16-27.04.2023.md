@@ -26,5 +26,5 @@
 # Action Items
 |Action|Assignee|Deadline| Issue |
 | --- | --- | --- | --- |
-| Action Name | Assignees | DD/MM/YYYY | [Related Issue]() |
-| Action Name | Assignees | DD/MM/YYYY | [Related Issue]() |
+| Researching and Learning about world time API | Ahmet Kudu | 01/05/2023 | [#151](https://github.com/bounswe/bounswe2023group6/issues/151) |
+| Creating Web UI | Ahmet Kudu | 01/05/2023 | [#156](https://github.com/bounswe/bounswe2023group6/issues/156) |
