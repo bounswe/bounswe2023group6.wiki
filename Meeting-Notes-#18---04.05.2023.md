@@ -32,5 +32,5 @@
 # Action Items
 |Action|Assignee|Deadline| Issue |
 | --- | --- | --- | --- |
-| Action Name | Assignees | DD/MM/YYYY | [Related Issue]() |
+| Creating database and login page in practice-app | Ahmet Kudu | 05/05/2023 | [#168](https://github.com/bounswe/bounswe2023group6/issues/168) |
 | Action Name | Assignees | DD/MM/YYYY | [Related Issue]() |
