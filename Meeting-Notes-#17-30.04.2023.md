@@ -23,7 +23,7 @@
 - Discussed how members should contribute to the project.
 - Decided that each group member should add his/her handler function to the API
 - Each group member should create another branch before manipulating the project
-- Decided that no database will be implemented, the GET POST request should be implemented by sending requests to an external API.
+- ~~Decided that no database will be implemented, the GET POST request should be implemented by sending requests to an external API~~.
 
 # Action Items
 |Action|Assignee|Deadline| Issue |
