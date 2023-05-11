@@ -28,7 +28,8 @@
 # Action Items
 |Action|Assignee|Deadline| Issue |
 | --- | --- | --- | --- |
-| Adding Handler Functions | Ahmet Kudu | 12/05/2023 | [Related Issue]() |
+| Requesting API supporting the GET and POST methods to show world time | Ahmet Kudu | 01/05/2023 | [#157](https://github.com/bounswe/bounswe2023group6/issues/157) |
+| Creating database and login page in practice-app | Ahmet Kudu | 05/05/2023 | [#168](https://github.com/bounswe/bounswe2023group6/issues/168) |
 | Adding Handler Functions | Beyzanur Bektan | 12/05/2023 | [Related Issue]() |
 | Adding Handler Functions | Emre Sin | 12/05/2023 | [Related Issue]() |
 | Adding Handler Functions | Emre Türker | 12/05/2023 | [Related Issue]() |
