@@ -36,6 +36,27 @@ There are 7 unit tests that I have included
 * test_show_saved_activities() => Checks if the system was able to show all the activities that are present in the database
 
 ## Example API Calls
+Since I am directly rendering HTML templates from the server, there is no actual JSON data that is going on between the frontend and backend. If we had an actual frontend that was sending real AJAX calls rather than using HTML templating I could easily detect the JSON information that was sent back and forth.
+
+### The Bored API Call
+The request header that I send to the Bored API is as follows
+
+![image](https://github.com/bounswe/bounswe2023group6/assets/74266381/138e86ca-cfd1-45b1-9c1c-5e98759e5777)
+
+The request body is empty.
+
+The response is as follows
+
+> {
+>     "activity": "Learn to write with your nondominant hand",
+>     "type": "recreational",
+>     "participants": 1,
+>     "price": 0,
+>     "link": "",
+>     "key": "1645485",
+>     "accessibility": 0.02
+> }
+
 
 ## Challenges
 The hardest challenge I have come across was how counter intuitive was the Flask framework. I am used to the mechanics Node.js and Go, and I believe that the rendering mechanism of Flask was a real pain.
