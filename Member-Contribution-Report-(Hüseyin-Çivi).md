@@ -41,8 +41,13 @@ This is my database table for recording favorite locations.
 
 These are the my application's codes.
 
-![image](https://github.com/bounswe/bounswe2023group6/assets/113240964/16b4b792-38c2-46d1-ae5b-95cd697e47b8)
-![image](https://github.com/bounswe/bounswe2023group6/assets/113240964/0e6cc5ad-b92b-4fdb-9979-153e78a55b05)
+![image](https://github.com/bounswe/bounswe2023group6/assets/113240964/1efe53f9-aeeb-4694-9429-c7d8cf666a0f)
+![image](https://github.com/bounswe/bounswe2023group6/assets/113240964/bda9b4a4-6dbb-4898-9648-19f07b758f79)
+![image](https://github.com/bounswe/bounswe2023group6/assets/113240964/661256c5-9b6b-4b8f-9289-1f6ac294f75d)
+![image](https://github.com/bounswe/bounswe2023group6/assets/113240964/e5fd5cd3-75d7-49b8-a769-003230cdb6a8)
+![image](https://github.com/bounswe/bounswe2023group6/assets/113240964/471d2c1e-c261-46c5-b6d0-8823a1bd3978)
+![image](https://github.com/bounswe/bounswe2023group6/assets/113240964/2eb5797d-3a7d-4d6e-8c3d-0437e8c4e26b)
+
 
 ### Description of the unit tests
 
