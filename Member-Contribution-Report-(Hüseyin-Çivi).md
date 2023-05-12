@@ -14,6 +14,13 @@ The API name used is [Google Maps API](https://console.cloud.google.com/google/m
 
 ### The name, route, and description of the created API functions
 
+I wrote 3 endpoints. Thanks to these endpoints, I was able to access my application, search for any address, save any address to favorites and access favorite addresses.
+* The first is the endpoint named "show_map". I can search any address with this endpoint. If there is an address I am looking for, it shows this address on the map, if it is an invalid address, it informs the user that there is no such address.
+* My second endpoint is the endpoint named "add_location_to_favorites". Thanks to this endpoint, I can save the address I am looking for in my favorites.
+* My third endpoint is the endpoint named "show_all_favorite_locations". Thanks to this endpoint, I can access the addresses I added to my favorites before.
+
+I will introduce my application with photos below.
+
 After logging into the web application, please register if you do not have an account; If using the endpoint named "/show_map" the following page will appear. Here is a text box that needs to be filled.
 ![image](https://github.com/bounswe/bounswe2023group6/assets/113240964/4585dde0-2b7d-4512-87ef-eebf22185470)
 
