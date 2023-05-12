@@ -14,7 +14,13 @@ Name: Süleyman Melih Portakal
 
 ## The name, route, description of utilized third party URIs
 
-TODO
+The Dungeons and Dragons 5 API is a valuable resource for programmers and gaming enthusiasts looking to gather information on the various spells, monsters, rules, classes and races within the game. Link is [here](https://www.dnd5eapi.co/docs/#overview).
+
+One of the routes provided by the Dungeons and Dragons 5 API is the `https://www.dnd5eapi.co/api/classes/{class}` route, which accepts a parameter for the desired class (Example: Ranger) and returns JSON data including information such as hit dice, proficiencies, and class features. In my API, I use name and hit dice fields.
+
+
+Another route available is the `https://www.dnd5eapi.co/api/races/{race}` route, which provides information on various races within the game (Example: Elf) and returns JSON data including size information, traits, abilities, and subraces. In my API, I use name , speed, bonusses, age, alignment, language description and size description fields.
+
 
 ## The name, route, description of the created API functions
 
