@@ -6,6 +6,7 @@
 - [Creating an UI for PokemonApi #189](https://github.com/bounswe/bounswe2023group6/issues/189)
 - [Creating unittests for PokemonApi #204](https://github.com/bounswe/bounswe2023group6/issues/204)
 - [Creating an individual contribution report #210](https://github.com/bounswe/bounswe2023group6/issues/210)
+- [Adding swagger doc support for pokemonapi #234](https://github.com/bounswe/bounswe2023group6/issues/234)
 
 ### Third Party URIs
 - **Name:** PokeAPI
