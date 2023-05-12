@@ -32,6 +32,7 @@
 | --- | --- | --- | --- |
 | Create Individual Contribution Report | Ahmet Kudu | 12/05/2023 | [#206](https://github.com/bounswe/bounswe2023group6/issues/206) |
 | Description of the basic functionality of practice-app | Ahmet Kudu | 12/05/2023 | [#209](https://github.com/bounswe/bounswe2023group6/issues/209) |
-| Create Individual Contribution Report | Emre Türker | 12/05/2023 | [#218](https://github.com/bounswe/bounswe2023group6/issues/213) |
+| Create Individual Contribution Report | Emre Türker | 12/05/2023 | [#217](https://github.com/bounswe/bounswe2023group6/issues/217) |
+| Create Meeting Notes | Emre Türker | 12/05/2023 | [#218](https://github.com/bounswe/bounswe2023group6/issues/213) |
 
 
