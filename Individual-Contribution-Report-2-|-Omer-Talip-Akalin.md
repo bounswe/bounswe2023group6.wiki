@@ -28,17 +28,29 @@ To fetch the page, I also added the route of ```get_status_page```:
 
 TODO
 
-
 ## Sample Calls
 
 TODO
 
 ## Any other significant work
 
-TODO
+I've handled many pull requests as a reviewer, and I also tried my best to solve problems regarding Git.
+In these pull requests, I requested many reasonable changes, which's been liked by my teammates.
+ 
+Here are some of the pull requests that I reviewed:
 
-# Challenges that I encountered
+* [#161](https://github.com/bounswe/bounswe2023group6/issues/161) 
+* [#188](https://github.com/bounswe/bounswe2023group6/issues/188) 
+* [#191](https://github.com/bounswe/bounswe2023group6/pull/191) 
+* [#205](https://github.com/bounswe/bounswe2023group6/pull/205) 
 
-TODO
+I also proposed the idea of using Flask as it's easy to onboard. I also showed a couple of tricks for development.
 
+I have joined the implementation & discussion phases two weeks late (due to some personal problems). But I truly believe that I contributed to the team, especially in terms of organization, effectively.
+
+## Challenges that I encountered
+
+As a person who uses Docker daily, I never knew it was that challenging to build Postgresql to use in the container localhost. We (me and @erkamkavak) have encountered so many interesting bugs that at some point I was proposing to change it to Postgresql.
+
+Other than that, this task made me remember how much I prefer not to write Javascript.
 
