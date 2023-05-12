@@ -24,12 +24,153 @@ Another route available is the `https://www.dnd5eapi.co/api/races/{race}` route,
 
 ## The name, route, description of the created API functions
 
-TODO
+- Name: dnd 
+- Route: `/dnd`
+- Description:
+- Code:
+``` python
+@app.route("/dnd", methods=["GET", "POST"])
+def dnd(log=None):
+    if request.method == "POST":
+        race_name = request.form.get("race")
+        if not race_name:
+            log = "Race name is required!"
+        class_name = request.form.get("class")
+        if not class_name:
+            log = "Class name is required!"
+        else:
+            dnd_information = get_dnd_information(race_name, class_name)
+            if dnd_information == None:
+                log = "Information can not be found! Try with a different race or class"
+            else:
+                return render_template("dnd.html", response=dnd_information)
 
+    return render_template("dnd.html", log=log) 
+```
+- Name: like_combination
+- Route: `/like_combination`
+- Description:
+- Code:
+``` python
+@app.route("/like_combination", methods=["POST"])
+def like_combination():
+    race_name = request.form.get("race_name")
+    class_name = request.form.get("class_name")
+    log = None
+    if not race_name or not class_name:
+        log = "Problems occured!"
+    else:
+        previously_added = FavoriteRCCombination.query.filter_by(
+            user_id=current_user.id, race_name=race_name, class_name=class_name
+        ).all()
+        if len(previously_added) != 0:
+            log = "Combination already liked!"
+        else:
+            combination = FavoriteRCCombination(
+                user_id=current_user.id, race_name=race_name, class_name=class_name
+            )
+            session.add(combination)
+            session.commit()
+            log = "Combination added!"
+    return {"log": log}
+```
+- Name: show_most_liked_combinations
+- Route: `/show_most_liked_combinations`
+- Description:
+- Code:
+``` python
+@app.route("/show_most_liked_combinations", methods=["POST"])
+def show_most_liked_combinations():
+    counts = (
+        FavoriteRCCombination.query.with_entities(
+            FavoriteRCCombination.race_name,
+            FavoriteRCCombination.class_name,
+            func.count(FavoriteRCCombination.id).label("count"),
+        )
+        .group_by(FavoriteRCCombination.race_name, FavoriteRCCombination.class_name)
+        .all()
+    )
+
+    counts.sort(key=lambda a: a.count, reverse = True)
+    return render_template("dnd.html", combinations=counts)
+```
 ## Description of Unit Tests
 
-TODO
+- Name:
+- Description:
+- Code:
+``` python
+def test_get_dnd_information(client):
+    response = get_dnd_information("elf","barbarian")
 
+    assert response["name"] == "Elf" and response["class_name"] == "Barbarian"
+```
+- Name:
+- Description:
+- Code:
+``` python
+def test_get_dnd(client):
+    response = client.get("/dnd")
+    assert b"<h1>Dungeons and Dragons Race-Class Description</h1>" in response.data
+```
+- Name:
+- Description:
+- Code:
+``` python
+def test_post_dnd_info(client):
+    response = client.post("/dnd", data={
+    "race" : "elf",
+    "class" : "barbarian"
+    }, follow_redirects=True)
+
+    assert response.status_code == 200
+
+    assert b"Race: Elf" in response.data
+    assert b"Class: Barbarian" in response.data
+```
+- Name:
+- Description:
+- Code:
+``` python
+def test_show_most_liked(client):
+    response = client.post("/show_most_liked_combinations", follow_redirects=True)
+
+    assert response.status_code == 200
+    assert b"<h1>Dungeons and Dragons Race-Class Description</h1>" in response.data
+```
+- Name:
+- Description:
+- Code:
+``` python
+def test_like_combination(client):
+    client.post("/login", data=dict(
+    username=TEST_USER, password=TEST_USERPASS
+    ), follow_redirects=True)
+    response = client.post("/like_combination", data={
+    "race_name" : "elf",
+    "class_name" : "barbarian"
+    }, follow_redirects=True)
+
+    assert response.status_code == 200
+    assert  b"\"log\":\"Combination added!\"" in response.data
+```
+- Name:
+- Description:
+- Code:
+``` python
+def test_clean(session):
+
+    user = User.query.filter_by(username=TEST_USER).first()
+    combin = FavoriteRCCombination.query.filter_by(user_id= user.id).all()
+    if combin:
+        for i in combin:
+            session.delete(i)
+            session.commit()
+
+    if user:
+        session.delete(user)
+        session.commit()
+```
 
 ## Sample Calls
 
