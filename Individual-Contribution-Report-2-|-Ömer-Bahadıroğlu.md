@@ -118,15 +118,7 @@ A sample call to the Pokemon Page function:
 requests.post('/pokemon', data={'poke_name': 'pikachu'})
 ```
 **Response**
-```python
-{
-  "status_code": 200,
-  "json": {
-    "name": "pikachu",
-    "height": 4,
-    "weight": 60
-  }
-}
+```json
 ```
 
 ### Other Work
