@@ -114,12 +114,49 @@ def test_clean(session):
 A sample call to the Pokemon Page function:
 
 **Request**
-```python
-requests.post('/pokemon', data={'poke_name': 'pikachu'})
+```cmd
+curl -X GET http://localhost:5000/pokemon
 ```
-**Response**
+**Response**\
+It returns html directly. This is not the correct way to do it. I realized at the end of the process. I can say that i learnt the correct practice i should use from now on.
+___
+**Request**
+```cmd
+curl -X POST -H "Content-Type: application/x-www-form-urlencoded" -d "poke_name=pikachu" http://localhost:5000/pokemon
+```
+**Response**\
+It returns html with other response data. This is not the correct way to do it. I realized at the end of the process. I can say that i learnt the correct practice i should use from now on. It was supposed to be a json like below: 
 ```json
+{
+  "status_code": 200,
+  "json": {
+    "name": "pikachu",
+    "height": 4,
+    "weight": 60
+  }
+}
 ```
+___
+**Request**
+```cmd
+curl -X POST -H "Content-Type: application/x-www-form-urlencoded" -d "name=pikachu&weight=60&height=4" http://localhost:5000/pokesave
+```
+**Response**\
+It returns html with other response data. This is not the correct way to do it. I realized at the end of the process. I can say that i learnt the correct practice i should use from now on. It was supposed to be a json like below:
+```json
+{
+  "status_code": 200,
+  "json": {
+    "name": "pikachu",
+    "height": 4,
+    "weight": 60,
+    "user_id": 1,
+    "succeed_message": "Congrats! This pokemon is now yours."
+  }
+}
+```
+
+
 
 ### Other Work
 
