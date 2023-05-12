@@ -140,5 +140,5 @@ Url of our deployed docker container: erkamkavak/group6-practice-app-container
    * [Ahmet Kudu](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-2-%7C-Ahmet-Kudu)
    * [Sena Özpınar](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-of-Sena-%C3%96zp%C4%B1nar-for-Milestone-1)
    * [Süleyman Melih Portakal](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-S%C3%BCleyman-Melih-Portakal)
-   * [Emre Sin](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-Emre-Sin)
+   * [Emre Sin](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-2-%7C-Emre-Sin)
    * [Emre Türker](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-%7C-Emre-T%C3%BCrker)
