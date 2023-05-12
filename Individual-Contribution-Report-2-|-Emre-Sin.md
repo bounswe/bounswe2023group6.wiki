@@ -6,6 +6,8 @@ Name: Emre Sin
 [Implementing an UI for REST Countries API #185](https://github.com/bounswe/bounswe2023group6/issues/185)  
 [Implementing the backend for REST Countries API #219](https://github.com/bounswe/bounswe2023group6/issues/219)  
 [Implementing the Unit Tests for the REST Countries API #220](https://github.com/bounswe/bounswe2023group6/issues/220)  
+[Adding Swagger Support to WorldCountries #231](https://github.com/bounswe/bounswe2023group6/issues/231)  
+[Form an Individual Contribution Page #221](https://github.com/bounswe/bounswe2023group6/issues/221)
 # The name, route, description of utilized third party URIs
 For the practice app I preferred to use REST Countries API
 
