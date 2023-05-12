@@ -31,5 +31,5 @@
 - Decided that timestamp can be another solution for people who are not using login. 
 
 # Action Items
-|Action|Assignee|Deadline| Issue |
+|Action|Assignee|Deadline| Issue |  
 | Creating unit tests on WorldTime API | Ahmet Kudu | 12/05/2023 | [#173](https://github.com/bounswe/bounswe2023group6/issues/173) |
