@@ -26,7 +26,7 @@ Another route available is the `https://www.dnd5eapi.co/api/races/{race}` route,
 
 - Name: dnd 
 - Route: `/dnd`
-- Description:
+- Description: this function render dnd.html using dnd_information. Dnd information include some race and class information
 - Code:
 ``` python
 @app.route("/dnd", methods=["GET", "POST"])
@@ -49,7 +49,7 @@ def dnd(log=None):
 ```
 - Name: like_combination
 - Route: `/like_combination`
-- Description:
+- Description: This function post race-class combination to database and return a log about what happened.
 - Code:
 ``` python
 @app.route("/like_combination", methods=["POST"])
@@ -76,7 +76,7 @@ def like_combination():
 ```
 - Name: show_most_liked_combinations
 - Route: `/show_most_liked_combinations`
-- Description:
+- Description: this function render dnd.html using combinations. I get combinations and their like count from database.
 - Code:
 ``` python
 @app.route("/show_most_liked_combinations", methods=["POST"])
@@ -96,8 +96,7 @@ def show_most_liked_combinations():
 ```
 ## Description of Unit Tests
 
-- Name:
-- Description:
+- Description: testing external api return a true response
 - Code:
 ``` python
 def test_get_dnd_information(client):
@@ -105,16 +104,15 @@ def test_get_dnd_information(client):
 
     assert response["name"] == "Elf" and response["class_name"] == "Barbarian"
 ```
-- Name:
-- Description:
+- Description: testing whether /dnd route is working in "GET".
 - Code:
 ``` python
 def test_get_dnd(client):
     response = client.get("/dnd")
     assert b"<h1>Dungeons and Dragons Race-Class Description</h1>" in response.data
 ```
-- Name:
-- Description:
+
+- Description: testing whether /dnd route is working in "POST". it controls status_code and it looks for a line in rendered dnd.html.
 - Code:
 ``` python
 def test_post_dnd_info(client):
@@ -128,8 +126,8 @@ def test_post_dnd_info(client):
     assert b"Race: Elf" in response.data
     assert b"Class: Barbarian" in response.data
 ```
-- Name:
-- Description:
+
+- Description: testing whether /show_most_liked_combinationsr oute is working. it controls status_code and it looks for a line in dnd.html.
 - Code:
 ``` python
 def test_show_most_liked(client):
@@ -138,8 +136,7 @@ def test_show_most_liked(client):
     assert response.status_code == 200
     assert b"<h1>Dungeons and Dragons Race-Class Description</h1>" in response.data
 ```
-- Name:
-- Description:
+- Description: testing whether /like_combination route is working. First it login to system. Then, it controls status_code and it looks for a message in returned log message.
 - Code:
 ``` python
 def test_like_combination(client):
@@ -154,8 +151,8 @@ def test_like_combination(client):
     assert response.status_code == 200
     assert  b"\"log\":\"Combination added!\"" in response.data
 ```
-- Name:
-- Description:
+
+- Description: it cleans databes
 - Code:
 ``` python
 def test_clean(session):
