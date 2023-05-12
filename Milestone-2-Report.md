@@ -122,7 +122,9 @@ Url of our deployed docker container: erkamkavak/group6-practice-app-container
 
 `python -m pytest `
 
-7. You may encounter many bugs while trying to build on mac system. Be patient, good luck...
+7. IMPORTANT: You can view the swagger from the link: {API_URL}/apidocs
+
+8. You may encounter many bugs while trying to build on mac system. Be patient, good luck...
 
 ## Links to meeting notes
 - [Meeting #17 - 30.04.2023](https://github.com/bounswe/bounswe2023group6/wiki/Meeting-Notes-%2317-30.04.2023)  
