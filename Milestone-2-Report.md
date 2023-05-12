@@ -38,6 +38,11 @@ The second step was to learn about the Git version control system. Git has been 
 Next was the integration of the APIs that were chosen by each team member and creation of the endpoints that our server would be serving to. This stage has been completed parallelly. Each team member used Git to collaborate, thus compensating the downsides of working in a team.
 Later stages included deployment, dockerization, unit testing, documenting the API endpoints using Swagger, and organization of the Wiki page. All those stages have been completed as of now.
 
+## Plans for Moving Forward
+
+This practice app taught grasp the fundamentals of web application architecture, what elements comprises a fully functional web application, how separate parts of a web application communicate utilizing HTTP requests, which technologies are used while creating a web application, how an application is deployed making use of cloud computing platforms like AWS, and finally the use of containers and Docker. Besides, we learnt how team members can effectively collaborate using version control systems like Git.
+Having built a solid foundation on which technologies to use and how to do so, we are now ready to move forward by starting off the development process of the main project, a Video Game Platform. We believe that we will be benefiting from the experiences we have gained by developing this practice application during the implementation of the main project.
+
 ## The Description of the Basic Functionality of Practice-app
 
 This sign-in page requires a username and password in the user table in the database, which implies that you have to sign up if you don't have an account. If so, click the _Doesn't have any account? Sign Up_ text.
@@ -52,15 +57,15 @@ When signing in to the web, the landing page, as shown below, will meet you.
 To see all the APIs created by each of the team members, click _GET STARTED_ button or just scroll down. Then you can see all of them as shown below. Details on how to use those APIs are described in each of the team member's individual contribution reports.  
 ![Screenshot 2023-05-12 at 21 05 40](https://github.com/bounswe/bounswe2023group6/assets/74921213/2c8bde0d-66ca-4e8c-9105-dcd4d2c1c76c)
 
-- URL of practice app code and the tag:
+## URL of practice app code and the tag
 
 Url of our deployed web app is: http://13.50.250.218:5000
  
-- URL of your application that was deployed with docker:
+## URL of your application that was deployed with Docker
 
 Url of our deployed docker container: erkamkavak/group6-practice-app-container
 
-- Instructions for building the application with docker: 
+## Instructions for building the application with Docker: 
 
 1. First clone our repository from github(git needs to be installed)
 
@@ -83,7 +88,7 @@ Url of our deployed docker container: erkamkavak/group6-practice-app-container
 6. Now docker container should be started on your localhost. You can reach the website from localhost:5000. 
 
 
-- Any information we may need to test your application
+## Any information we may need to test your application
 
 1. First clone our repository from github(git needs to be installed)
 
@@ -113,13 +118,12 @@ Url of our deployed docker container: erkamkavak/group6-practice-app-container
 
 7. You may encounter many bugs while trying to build on mac system. Be patient, good luck...
 
+## Links to meeting notes
+--- TODO
 
-## Plans for Moving Forward
+## Lessons Learned...
+--- TODO
 
-This practice app taught grasp the fundamentals of web application architecture, what elements comprises a fully functional web application, how separate parts of a web application communicate utilizing HTTP requests, which technologies are used while creating a web application, how an application is deployed making use of cloud computing platforms like AWS, and finally the use of containers and Docker. Besides, we learnt how team members can effectively collaborate using version control systems like Git.
-Having built a solid foundation on which technologies to use and how to do so, we are now ready to move forward by starting off the development process of the main project, a Video Game Platform. We believe that we will be benefiting from the experiences we have gained by developing this practice application during the implementation of the main project.
-
----
 
 # Individual Contribution Reports
    * [Ömer Talip Akalın](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-2-%7C-Omer-Talip-Akalin)
