@@ -65,7 +65,9 @@ To see all the APIs created by each of the team members, click _GET STARTED_ but
 
 ## URL of practice app code and the tag
 
-Url of our deployed web app is: http://13.50.250.218:5000
+Url of our deployed web app is: http://13.50.250.218:5000 - can be seen at [main](https://github.com/bounswe/bounswe2023group6/tree/main/practice-app) branch.
+
+You can also view the tag [here](https://github.com/bounswe/bounswe2023group6/releases/tag/Group6-Practice-App-Release-v.0.1).
  
 ## URL of your application that was deployed with Docker
 
