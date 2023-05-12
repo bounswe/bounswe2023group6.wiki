@@ -8,8 +8,8 @@
 
 ### The name, route, and description of utilized third-party URIs
 
-The API name used is [Google Maps API](https://console.cloud.google.com/google/maps-apis/), which provides location information about any address. Users of this API can quickly get location data with the help of this API and easily get all the information about the location of the relevant place.
-...
+The API name used is [Google Maps API](https://console.cloud.google.com/google/maps-apis/), which provides location information about any address. Users of this API can quickly get location data with the help of this API and easily get all the information about the location of the relevant place. While doing this, latitude and longitude values are obtained and displayed on the map by using the gmaps.geocode() function of the googlemaps library.
+
 
 ### The name, route, and description of the created API functions
 
