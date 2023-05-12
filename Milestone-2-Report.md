@@ -51,6 +51,40 @@ When signing in to the web, the landing page, as shown below, will meet you.
 To see all the APIs created by each of the team members, click _GET STARTED_ button or just scroll down. Then you can see all of them as shown below. Details on how to use those APIs are described in each of the team member's individual contribution reports.  
 ![Screenshot 2023-05-12 at 21 05 40](https://github.com/bounswe/bounswe2023group6/assets/74921213/2c8bde0d-66ca-4e8c-9105-dcd4d2c1c76c)
 
+- URL of practice app code and the tag:
+Url of our deployed web app is: http://13.50.250.218:5000
+ 
+- URL of your application that was deployed with docker:
+Url of our deployed docker container: erkamkavak/group6-practice-app-container
+
+- Instructions for building the application with docker: 
+1. First clone our repository from github(git needs to be installed)
+`git clone https://github.com/bounswe/bounswe2023group6.git`
+2. cd into the practice-app folder
+`cd practice-app/`
+3. Create a .env file and enter environment variables(you can copy the necessary variables from .env.example file)
+4. Start docker-compose build(docker and docker-compose need to be installed)
+`sudo docker-compose --build`
+5. Start the docker-compose container(postgres service needs to be stopped on your computer)
+`sudo docker-compose up -d`
+6. Now docker container should be started on your localhost. You can reach the website from localhost:5000. 
+
+- Any information we may need to test your application
+1. First clone our repository from github(git needs to be installed)
+`git clone https://github.com/bounswe/bounswe2023group6.git`
+2. cd into the practice-app folder
+`cd practice-app/`
+3. Create virtual environment(this commands runs on linux and mac)
+`python -m venv .venv`
+`source env/bin/activate`
+4. Install required packages
+`pip install -r requirements.txt`
+5. cd into tests folder
+`cd tests/`
+6. Start all the tests
+`python -m pytest `
+
+
 ## Plans for Moving Forward
 
 This practice app taught grasp the fundamentals of web application architecture, what elements comprises a fully functional web application, how separate parts of a web application communicate utilizing HTTP requests, which technologies are used while creating a web application, how an application is deployed making use of cloud computing platforms like AWS, and finally the use of containers and Docker. Besides, we learnt how team members can effectively collaborate using version control systems like Git.
