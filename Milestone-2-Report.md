@@ -157,4 +157,4 @@ Hopefully, it will be easier next year...
    * [Sena Özpınar](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-of-Sena-%C3%96zp%C4%B1nar-for-Milestone-1)
    * [Süleyman Melih Portakal](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-2-%7C-S%C3%BCleyman-Melih-Portakal)
    * [Emre Sin](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-2-%7C-Emre-Sin)
-   * [Emre Türker](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-%7C-Emre-T%C3%BCrker)
+   * [Emre Türker](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-2-%7C-Emre-T%C3%BCrker)
