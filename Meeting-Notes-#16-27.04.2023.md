@@ -30,3 +30,4 @@
 | Creating Web UI | Ahmet Kudu | 01/05/2023 | [#156](https://github.com/bounswe/bounswe2023group6/issues/156) |
 | Learning Flask and Git | Emre Türker | 01/05/2023 | [#165](https://github.com/bounswe/bounswe2023group6/issues/165) |
 | Researching the Bored API | Emre Türker | 01/05/2023 | [#180](https://github.com/bounswe/bounswe2023group6/issues/180) |
+| Learning Flask and Git | Melih Portakal | 01/05/2023 | [#150](https://github.com/bounswe/bounswe2023group6/issues/150)
