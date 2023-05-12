@@ -1,7 +1,7 @@
 :date: **Date**: 07.05.2023\
 :world_map:  **Location**: Google Meet\
 :clock1: **Time**: 21.00 - 23.00\
-:pencil2: **Note Taker**: Halis Atberk Erdem
+:pencil2: **Note Taker**: Halis Ayberk Erdem
 
 :busts_in_silhouette: **Participants**: 
 - Ahmet Kudu
