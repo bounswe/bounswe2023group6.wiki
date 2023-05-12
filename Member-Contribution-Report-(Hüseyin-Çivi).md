@@ -44,6 +44,10 @@ In test_location_api.py, the functions relating to login operation was prepared 
 
 ![image](https://github.com/bounswe/bounswe2023group6/assets/113240964/b9dc75de-4db8-4339-a6c1-c39a260855e7)
 
+### Describe any challenges you met during the implementation
+
+Since I did not know the Flask framework before, I had a hard time with this at first. I also had difficulties because I did not have experience in the testing part.
+
 
 
 
