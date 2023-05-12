@@ -10,7 +10,7 @@
    * [Emre Sin](https://github.com/bounswe/bounswe2023group6/wiki/Emre-Sin)
    * [Emre Türker](https://github.com/bounswe/bounswe2023group6/wiki/Emre-T%C3%BCrker)
    * [Erkam Kavak](https://github.com/bounswe/bounswe2023group6/wiki/Erkam-Kavak)
-   * [Halis Ayberk Erdem](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-for-Practice-App-Halis-Ayberk-Erdem)
+   * [Halis Ayberk Erdem](https://github.com/bounswe/bounswe2023group6/wiki/Halis-Ayberk-Erdem)
    * [Hüseyin Çivi](https://github.com/bounswe/bounswe2023group6/wiki/H%C3%BCseyin-%C3%87ivi)
    * [Ömer Bahadıroğlu](https://github.com/bounswe/bounswe2023group6/wiki/%C3%96mer-Bahad%C4%B1ro%C4%9Flu)
    * [Ömer Talip Akalın](https://github.com/bounswe/bounswe2023group6/wiki/%C3%96mer-Talip-Akal%C4%B1n)
