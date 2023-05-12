@@ -34,7 +34,7 @@ In conclusion, the tools and processes of our group have proven effective in fac
 
 # Individual Contribution Reports
    * [Ömer Talip Akalın](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-%7C-Omer-Talip-Akalin)
-   * [Ömer Bahadıroğlu](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-%7C-%C3%96mer-Bahad%C4%B1ro%C4%9Flu)
+   * [Ömer Bahadıroğlu](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-2-%7C-%C3%96mer-Bahad%C4%B1ro%C4%9Flu)
    * [Beyzanur Bektan](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-Beyzanur-Bektan)
    * [Hüseyin Çivi](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-H%C3%BCseyin-%C3%87ivi)
    * [Umut Demir](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-2-%7C-Umut-Demir)
