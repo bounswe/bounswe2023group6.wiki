@@ -5,6 +5,7 @@
 - [Researching and implementing PokemonApi #176](https://github.com/bounswe/bounswe2023group6/issues/176)
 - [Creating an UI for PokemonApi #189](https://github.com/bounswe/bounswe2023group6/issues/189)
 - [Creating unittests for PokemonApi #204](https://github.com/bounswe/bounswe2023group6/issues/204)
+- [Creating an individual contribution report #210](https://github.com/bounswe/bounswe2023group6/issues/210)
 
 ### Third Party URIs
 - **Name:** PokeAPI
@@ -14,7 +15,7 @@
 ### API Functions
 - **Name:** pokemon_page
 - **Route:** `/pokemon`
-- **Description:** This function serves a Pokemon page and fetches Pokemon data from the PokeAPI.
+- **Description:** This endpoint serves a Pokemon page and fetches Pokemon data from the PokeAPI. In the GET method, it simply renders the 'pokemon.html' page. However, in the POST method, it accepts a 'poke_name' from the form data, which it uses to request data from the PokeAPI. If the response from the PokeAPI is successful (HTTP status code 200), it processes the JSON response to create a Pokemon instance and render the 'pokemon.html' page with the Pokemon data. If the response from the PokeAPI is not successful, it renders the 'pokemon.html' page with an error message..
 - **Code**
 ```python
 @app.route("/pokemon", methods=["GET", "POST"])
@@ -40,7 +41,7 @@ def pokemon_page():
 ```
 - **Name:** save_pokemon
 - **Route:** `/pokesave`
-- **Description:** This function saves a Pokemon's data to the user's account.
+- **Description:** This endpoint allows users to save a Pokemon's data to their account. It accepts 'name', 'weight', and 'height' from the form data. If the Pokemon already exists in the user's account, it renders the 'pokemon.html' page with an error message. Otherwise, it creates a new Pokemon instance with the provided data and the current user's id, adds it to the session, commits the session, and renders the 'pokemon.html' page with a success message and the Pokemon data.
 - **Code**
 ```python
 @app.route("/pokesave", methods=["POST"])
