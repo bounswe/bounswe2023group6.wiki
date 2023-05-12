@@ -119,7 +119,11 @@ Url of our deployed docker container: erkamkavak/group6-practice-app-container
 7. You may encounter many bugs while trying to build on mac system. Be patient, good luck...
 
 ## Links to meeting notes
---- TODO
+- [Meeting #17 - 30.04.2023](https://github.com/bounswe/bounswe2023group6/wiki/Meeting-Notes-%2317-30.04.2023)  
+- [Meeting #18 - 04.05.2023](https://github.com/bounswe/bounswe2023group6/wiki/Meeting-Notes-%2318---04.05.2023)  
+- [Meeting #19 - 07.05.2023](https://github.com/bounswe/bounswe2023group6/wiki/Meeting-Notes-%2319---07.05.2023)  
+- [Meeting #20 - 11.05.2023](https://github.com/bounswe/bounswe2023group6/wiki/Meeting-Notes-%2320-11.05.2023)  
+
 
 ## Lessons Learned...
 --- TODO
