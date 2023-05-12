@@ -1,0 +1,8 @@
+- Their own name (as section name)
+- Links to important issues (git issues) and wiki documentation related to practice application
+- The name, route, description of utilized third party URIs
+- The name, route, description of the created API functions
+- Description of unit tests. You can include code fragments to illustrate.
+- Sample calls: Show a transcript of a request and response for the API functions you used and that you provide. The transcript should include the request and the detailed response (headers, status code, json etc.)
+- Any other significant work related to this release (such as Docker, AWS, DB, Framework)
+- Describe any challenges you met during implementation.
