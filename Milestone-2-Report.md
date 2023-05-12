@@ -21,7 +21,8 @@
 # Table of Contents
 1. [Executive Summary](#executive-summary)  
    1.1. [Summary of the Project Status](#summary-of-the-project-status)  
-   1.2. [Plans for Moving Forward](#plans-for-moving-forward)  
+   1.2. [The Description of the Basic Functionality of Practice-app](#the-description-of-the-basic-functionality-of-practice-app)  
+   1.3. [Plans for Moving Forward](#plans-for-moving-forward)  
 2. [Individual Contribution Reports](#individual-contribution-reports)
 
 # Executive Summary
