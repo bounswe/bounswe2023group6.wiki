@@ -5,6 +5,7 @@ Name: Omer Talip Akalin
 
 * We were storing passwords without hash :) [#179](https://github.com/bounswe/bounswe2023group6/issues/179) 
 * Implementing the task (with unit tests, in a single issue) [#195](https://github.com/bounswe/bounswe2023group6/issues/195) 
+* Adding swagger template [#226](https://github.com/bounswe/bounswe2023group6/issues/226)
 
 ## The name, route, description of utilized third party URIs
 For this practice app, I've used the [Instatus API](https://instatus.com/help/api). 
