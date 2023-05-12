@@ -22,11 +22,53 @@ I've configured API functions for a ```GET``` request and a ```POST``` request.
 
 To fetch the page, I also added the route of ```get_status_page```:
 
-```get_status_page```: This function is accessed via the route /status_page and is used to render the status page of our application.
+```get_status_page```: This function is accessed via the route ```/status_page``` and is used to render the status page of our application.
 
 ## Description of Unit Tests
 
-TODO
+In the unit tests, I've tried to validate my API endpoints. To do so, I used ```pytest``` and ```unittest``` libraries, which are quite handy to use.
+
+I added tests to the endpoint with mocks to:
+
+- Test the status page & title
+```python
+@patch("app.views.get_current_status")
+def test_get_status_page(mock_get_current_status, client):
+    mock_get_current_status.return_value = MagicMock(
+        response=[json.dumps({"status": 200, "message": "RESOLVED"})]
+    )
+    response = client.get("/status_page")
+    assert response.status_code == 200
+    assert b"Current Status: STABLE" in response.data
+```
+
+- Test invalid post request
+```python
+def test_change_status_invalid(client):
+    response = client.post("/change_status/invalid")
+    assert response.json == {"status": 404, "message": "Page not found"}
+```
+
+- Test the investigating case
+```python
+@patch("app.views.get_all_incidents")
+@patch("requests.post")
+def test_change_status_investigating(mock_post, mock_get_all_incidents, client):
+    mock_get_all_incidents.return_value = [{"id": "1", "status": "RESOLVED"}]
+    mock_post.return_value.status_code = 200
+    response = client.post("/change_status/investigating")
+    assert response.json == {
+        "status": 200,
+        "message": "Status changed - investigating",
+    } or response.json == {
+        "message": "Status INVESTIGATING already",
+        "status": 200,
+    }
+```
+
+- Test the resolved case
+- Test whether fetching the current status works correctly
+
 
 ## Sample Calls
 
