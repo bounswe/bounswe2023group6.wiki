@@ -29,5 +29,5 @@
 # Action Items
 |Action|Assignee|Deadline| Issue |
 | --- | --- | --- | --- |
-| Action Name | Assignees | DD/MM/YYYY | [Related Issue]() |
-| Action Name | Assignees | DD/MM/YYYY | [Related Issue]() |
+| Create Individual Contribution Report | Ahmet Kudu | 12/05/2023 | [#206](https://github.com/bounswe/bounswe2023group6/issues/206) |
+| Description of the basic functionality of practice-app | Ahmet Kudu | 12/05/2023 | [#209](https://github.com/bounswe/bounswe2023group6/issues/209) |
