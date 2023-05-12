@@ -1,0 +1,44 @@
+# Member
+Name: Omer Talip Akalin
+
+## Main git issues (significant ones only)
+
+* TODO---[#4](https://github.com/bounswe/bounswe2023group6/issues/4) 
+
+
+## The name, route, description of utilized third party URIs
+For this practice app, I've used the [Instatus API](https://instatus.com/help/api). 
+
+[Instatus](https://instatus.com/) a service for companies to announce the status of their systems in real time. I've utilized the API to fetch the status of incidents and to update the status of incidents based on a mock company I formed, namely ```Tcorp```. For this specific purpose, I prepared a template incident and used it only. You can check it [here](https://tcorp.instatus.com).
+
+The routes used are ```https://api.instatus.com/v1/{PAGE_ID}/incidents``` for fetching incidents and ```https://api.instatus.com/v2/{PAGE_ID}/incidents/{curr_inc_id}/incident-updates/{template_id}``` for updating incidents, where one template is for resolving an incident and the other one is for investigating an incident.
+
+## The name, route, description of the created API functions
+I've configured API functions for a ```GET``` request and a ```POST``` request. 
+
+```POST``` - ```change_status```: This function is accessed via the route ```/change_status/<new_status>``` and is used to change the status of incident of the application, by setting <new_status> to ```resolved``` or ```investigating```. Otherwise, it returns an error.
+
+```GET``` - ```get_current_status```: This function is accessed via the route ```/get_current_status``` and is used to fetch the current status of incident / page.
+
+To fetch the page, I also added the route of ```get_status_page```:
+
+```get_status_page```: This function is accessed via the route /status_page and is used to render the status page of our application.
+
+## Description of Unit Tests
+
+TODO
+
+
+## Sample Calls
+
+TODO
+
+## Any other significant work
+
+TODO
+
+# Challenges that I encountered
+
+TODO
+
+
