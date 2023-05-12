@@ -173,10 +173,8 @@ def test_clean(session):
 
 TODO
 
-## Any other significant work
+## Challenges that I encountered
 
-TODO
+The first challenge I encountered was learning Flask and Git because I had never written backend or frontend code before and had not used Git before. Therefore, I practiced and learned them through practical experience.
 
-# Challenges that I encountered
-
-TODO
+The biggest challenge I faced was when my friend Umut merged my pull request into the main branch, but the previous commits were deleted, so we had to revert the merge. Afterwards, I couldn't open a pull request for the same branch, so I created a new branch and opened a new pull request.
