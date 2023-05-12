@@ -171,7 +171,8 @@ def test_clean(session):
 
 ## Sample Calls
 
-TODO
+this link show sample calls for dnd api get class: [here](https://www.dnd5eapi.co/docs/#get-/api/classes/-index-)
+this link show sample calls for dnd api get races: [here](https://www.dnd5eapi.co/docs/#get-/api/races/-index-)
 
 ## Challenges that I encountered
 
