@@ -105,6 +105,100 @@ Content-Length: 0
 ```
 Here's the response json with status - 200 (it's huge, so I'm putting the link): https://pastebin.ubuntu.com/p/wM8Wwz9ZnX/
 
+## Sample Calls to my endpoints
+Here's the status getter (I made that from browser to fetch more data):
+```HTTP
+Note: curl --verbose --request GET 127.0.0.1:5000/get_current_status
+
+Note: Unnecessary use of -X or --request, GET is already inferred.
+Note: Trying 127.0.0.1:5000...
+Note: Connected to 127.0.0.1 (127.0.0.1) port 5000 (#0)
+GET /get_current_status HTTP/1.1
+Host: 127.0.0.1:5000
+User-Agent: curl/7.87.0
+Accept: */*
+ 
+Note:  Mark bundle as not supporting multiuse
+HTTP/1.1 200 OK
+Server: Werkzeug/2.3.2 Python/3.11.3
+Date: Fri, 12 May 2023 18:18:00 GMT
+Content-Type: application/json
+Content-Length: 36
+Connection: close
+{"message":"RESOLVED","status":200}
+Note: Closing connection 0
+```
+
+And here's the status updater (three consecutive calls for better understanding):
+```HTTP
+Note: curl --verbose --request POST 127.0.0.1:5000/change_status/investigating -H "Authorization: Bearer {TOKEN_HERE}"
+Note: Trying 127.0.0.1:5000...
+Note: Connected to 127.0.0.1 (127.0.0.1) port 5000 (#0)
+
+POST /change_status/investigating HTTP/1.1
+Host: 127.0.0.1:5000
+User-Agent: curl/7.87.0
+Accept: */*
+Authorization: Bearer {TOKEN_HERE}
+ 
+Note: Mark bundle as not supporting multiuse
+HTTP/1.1 200 OK
+Server: Werkzeug/2.3.2 Python/3.11.3
+Date: Fri, 12 May 2023 18:20:03 GMT
+Content-Type: application/json
+Content-Length: 58
+Connection: close
+
+{"message":"Status changed - investigating","status":200}
+Note: Closing connection 0
+```
+
+```HTTP
+Note: curl --verbose --request POST 127.0.0.1:5000/change_status/resolved -H "Authorization: Bearer {TOKEN_HERE}"
+Note: Trying 127.0.0.1:5000...
+Note: Connected to 127.0.0.1 (127.0.0.1) port 5000 (#0)
+
+POST /change_status/resolved HTTP/1.1
+Host: 127.0.0.1:5000
+User-Agent: curl/7.87.0
+Accept: */*
+Authorization: Bearer {TOKEN_HERE}
+ 
+Note: Mark bundle as not supporting multiuse
+HTTP/1.1 200 OK
+Server: Werkzeug/2.3.2 Python/3.11.3
+Date: Fri, 12 May 2023 18:20:03 GMT
+Content-Type: application/json
+Content-Length: 58
+Connection: close
+
+{"message":"Status changed - resolved","status":200}
+Note: Closing connection 0
+```
+
+```HTTP
+Note: curl --verbose --request POST 127.0.0.1:5000/change_status/resolved -H "Authorization: Bearer {TOKEN_HERE}"
+Note: Trying 127.0.0.1:5000...
+Note: Connected to 127.0.0.1 (127.0.0.1) port 5000 (#0)
+
+POST /change_status/resolved HTTP/1.1
+Host: 127.0.0.1:5000
+User-Agent: curl/7.87.0
+Accept: */*
+Authorization: Bearer {TOKEN_HERE}
+ 
+Note: Mark bundle as not supporting multiuse
+HTTP/1.1 200 OK
+Server: Werkzeug/2.3.2 Python/3.11.3
+Date: Fri, 12 May 2023 18:20:03 GMT
+Content-Type: application/json
+Content-Length: 58
+Connection: close
+
+{"message":"Status RESOLVED already","status":200}
+Note: Closing connection 0
+```
+
 ## Any other significant work
 
 I've handled many pull requests as a reviewer, and I also tried my best to solve problems regarding Git.
