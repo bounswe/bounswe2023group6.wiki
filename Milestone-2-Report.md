@@ -128,8 +128,18 @@ Url of our deployed docker container: erkamkavak/group6-practice-app-container
 
 
 ## Lessons Learned...
---- TODO
+We've had some tough lessons during this semester of this class :)
+We learned the basics of group projects, the complexity of the organizations.
 
+We learned Git (at least we thought we did).
+
+Then, we moved to learn a basic application environment with our practice-app. By picking Flask, we've combined the knowledge of HTML, CSS, Python, Flask. Additionally, dockerization taught us the basics of containers.
+
+We then learned Git, by breaking our main branch. Luckily, we managed to fix it.
+
+We've learned the difficulties of developments, especially under deadlines. Working so hard to complete the project, and helping each other as much as we can without any hesitation - this class provided us so many opportunities to have a grasp of some culture.
+
+Hopefully, it will be easier next year...
 
 # Individual Contribution Reports
    * [Ömer Talip Akalın](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-2-%7C-Omer-Talip-Akalin)
