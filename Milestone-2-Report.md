@@ -153,7 +153,7 @@ Hopefully, it will be easier next year...
    * [Beyzanur Bektan](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-2-%7C-Beyzanur-Bektan)
    * [Hüseyin Çivi](https://github.com/bounswe/bounswe2023group6/wiki/Member-Contribution-Report-(H%C3%BCseyin-%C3%87ivi))
    * [Umut Demir](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-2-%7C-Umut-Demir)
-   * [Halis Ayberk Erdem](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-Halis-Ayberk-Erdem)
+   * [Halis Ayberk Erdem](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-for-Practice-App-Halis-Ayberk-Erdem)
    * [Erkam Kavak](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-2(Erkam-Kavak))
    * [Ahmet Kudu](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-2-%7C-Ahmet-Kudu)
    * [Sena Özpınar](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-of-Sena-%C3%96zp%C4%B1nar-for-Milestone-1)
