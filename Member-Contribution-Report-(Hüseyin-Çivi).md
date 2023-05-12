@@ -4,7 +4,6 @@
 * Researching about to Google Maps API [#163](https://github.com/bounswe/bounswe2023group6/issues/163)
 * Implementing Google Maps API [#163](https://github.com/bounswe/bounswe2023group6/issues/163)
 * Creating unit tests on Google Maps API [#202](https://github.com/bounswe/bounswe2023group6/issues/202)
-* Forming individual contribution report [#207](https://github.com/bounswe/bounswe2023group6/issues/202)
 
 
 ### The name, route, and description of utilized third-party URIs
