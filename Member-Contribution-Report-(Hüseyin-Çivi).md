@@ -14,9 +14,9 @@ The API name used is [Google Maps API](https://console.cloud.google.com/google/m
 ### The name, route, and description of the created API functions
 
 I wrote 3 endpoints. Thanks to these endpoints, I was able to access my application, search for any address, save any address to favorites and access favorite addresses.
-* The first is the endpoint named "show_map". I can search any address with this endpoint. If there is an address I am looking for, it shows this address on the map, if it is an invalid address, it informs the user that there is no such address.
-* My second endpoint is the endpoint named "add_location_to_favorites". Thanks to this endpoint, I can save the address I am looking for in my favorites.
-* My third endpoint is the endpoint named "show_all_favorite_locations". Thanks to this endpoint, I can access the addresses I added to my favorites before.
+* The first is the endpoint named "/show_map". I can search any address with this endpoint. If there is an address I am looking for, it shows this address on the map, if it is an invalid address, it informs the user that there is no such address.
+* My second endpoint is the endpoint named "/add_location_to_favorites". Thanks to this endpoint, I can save the address I am looking for in my favorites.
+* My third endpoint is the endpoint named "/show_all_favorite_locations". Thanks to this endpoint, I can access the addresses I added to my favorites before.
 
 I will introduce my application with photos below.
 
@@ -46,9 +46,17 @@ These are the my application's codes.
 
 ### Description of the unit tests
 
-In test_location_api.py, the functions relating to login operation was prepared by Erkam. I used those codes because I need to use a user id when I want to CRUD operations on LocationTable in the database for unique users. Below images  are test codes for searching for correct and incorrect addresses, accessing favorite addresses, adding addresses to favorites.
+In test_location_api.py, the functions relating to login operation was prepared by Erkam. I used those codes because I need to use a user id when I want to CRUD operations on LocationTable in the database for unique users. Below images  are test codes for searching for correct and incorrect addresses, accessing favorite addresses, adding addresses to favorites. These tests make requests to the endpoints, respectively, and distinguish whether there is an error according to the status of the returned response.
 
 ![image](https://github.com/bounswe/bounswe2023group6/assets/113240964/b9dc75de-4db8-4339-a6c1-c39a260855e7)
+
+
+### Sample Calls
+I'm using Postman to display requests and responses.
+![image](https://github.com/bounswe/bounswe2023group6/assets/113240964/be6f77b0-2b86-4ffe-aaa9-80aa44c62170)
+![image](https://github.com/bounswe/bounswe2023group6/assets/113240964/85de46a1-61b4-4798-9bbb-dcb8b427d755)
+
+
 
 ### Describe any challenges you met during the implementation
 
