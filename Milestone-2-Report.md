@@ -83,7 +83,7 @@ Url of our deployed docker container: erkamkavak/group6-practice-app-container
 `cd tests/`
 6. Start all the tests
 `python -m pytest `
-
+7. You may encounter many bugs while trying to build on mac system. Be patient, good luck...
 
 ## Plans for Moving Forward
 
