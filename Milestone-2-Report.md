@@ -24,7 +24,11 @@
    1.2. [Plans for Moving Forward](#plans-for-moving-forward)  
    1.3. [The Description of the Basic Functionality of Practice-app](#the-description-of-the-basic-functionality-of-practice-app)  
    1.4. [URL of practice app code and the tag](#uRL-of-practice-app-code-and-the-tag)  
-   1.5. [URL of your application that was deployed with Docker](#uRL-of-your-application-that-was-deployed-with-Docker)
+   1.5. [URL of your application that was deployed with Docker](#uRL-of-your-application-that-was-deployed-with-Docker)  
+   1.6. [Instructions for building the application with Docker](#instructions-for-building-the-application-with-Docker)  
+   1.7. [Any information we may need to test your application](#any-information-we-may-need-to-test-your-application)  
+   1.8. [Links to meeting notes](#links-to-meeting-notes)  
+   1.9. [Lessons Learned](#lessons-learned)  
 2. [Individual Contribution Reports](#individual-contribution-reports)
 
 # Executive Summary
