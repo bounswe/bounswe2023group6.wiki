@@ -29,37 +29,184 @@ The response to this request will be recorded in the database with your account,
 ![Screenshot 2023-05-12 at 00 53 02](https://github.com/bounswe/bounswe2023group6/assets/74921213/06d548d9-be18-4d23-b8ec-67d8e7682427)
 
 Here are the main codes I wrote for world time API. 
-![Screenshot 2023-05-12 at 15 44 21](https://github.com/bounswe/bounswe2023group6/assets/74921213/a6b2be75-b55e-40e4-a514-3a06f672b3db)
-![Screenshot 2023-05-12 at 15 44 40](https://github.com/bounswe/bounswe2023group6/assets/74921213/8c5504c9-63d4-499e-b7b2-29fb1ff01320)
-![Screenshot 2023-05-12 at 15 51 44](https://github.com/bounswe/bounswe2023group6/assets/74921213/d900078e-ec01-4510-8f3f-6e5c2cd3f975)
-![Screenshot 2023-05-12 at 15 51 58](https://github.com/bounswe/bounswe2023group6/assets/74921213/9441663c-ad60-4917-8c75-6cda1e44730e)
+```python
+@app.route(
+    "/worldtime", methods=["GET", "POST"]
+)  # it is a decorator we have to put a function under of it
+@login_required
+def worldTime():
+    world_time = (
+        session.query(WorldTimeTable)
+        .filter(WorldTimeTable.user_id == current_user.id)
+        .order_by(WorldTimeTable.id.desc())
+        .first()
+    )
+    if request.method == "POST":
+        timezone = request.form.get("query")
+        if timezone == "":
+            return render_template("worldtime.html", error="Timezone cannot be empty!")
+        language_code = request.form.get("languageCode")
+        if language_code == "":
+            return render_template(
+                "worldtime.html", error="Language code cannot be empty!"
+            )
+        response = requests.get(
+            "https://timeapi.io/api/Time/current/zone?timeZone=" + timezone
+        )
+        response = response.json()
+        if response == "Invalid Timezone":
+            return render_template("worldtime.html", error="Timezone is not found!")
+        else:
+            if len(str(response["month"])) == 1:
+                month = "0" + str(response["month"])
+            else:
+                month = str(response["month"])
 
+            if len(str(response["day"])) == 1:
+                day = "0" + str(response["day"])
+            else:
+                day = str(response["day"])
+
+            if len(str(response["hour"])) == 1:
+                hour = "0" + str(response["hour"])
+            else:
+                hour = str(response["hour"])
+
+            if len(str(response["minute"])) == 1:
+                minute = "0" + str(response["minute"])
+            else:
+                minute = str(response["minute"])
+
+            if len(str(response["seconds"])) == 1:
+                seconds = "0" + str(response["seconds"])
+            else:
+                seconds = str(response["seconds"])
+
+            creating_json = {
+                "dateTime": str(response["year"])
+                + "-"
+                + month
+                + "-"
+                + day
+                + " "
+                + hour
+                + ":"
+                + minute
+                + ":"
+                + seconds,
+                "languageCode": request.form.get("languageCode"),
+            }
+            response = requests.post(
+                "https://timeapi.io/api/Conversion/Translate", json=creating_json
+            )
+            response = response.json()
+            if response == "Couldn't find a language with that code":
+                return render_template(
+                    "worldtime.html", error="Language code is not found!"
+                )
+            else:
+                new_world_time = WorldTimeTable(
+                    timezone=timezone,
+                    languageCode=language_code,
+                    user_id=current_user.id,
+                )
+                session.add(new_world_time)
+                session.commit()
+                return render_template("worldtime.html", response=response)
+    else:
+        if world_time:
+            return render_template(
+                "worldtime.html",
+                timezone=world_time.timezone,
+                languageCode=world_time.languageCode,
+            )
+        return render_template("worldtime.html")
+```
 
 # The description of unit tests
 
 In test_worldtime.py, the functions relating to login operation was prepared by Erkam. I used those codes because I need to use a user id when I want to CRUD operations on WorldTimeTable in the database for unique users. The below image represents creating a record relating world time response for a test user, named _practiceapp_, to the database. 
 
-![Screenshot 2023-05-12 at 16 44 45](https://github.com/bounswe/bounswe2023group6/assets/74921213/f48c39af-9322-4896-8387-cf9c5752ea2a)
 To delete this record in WorldTimeTable in the database, I applied this unit test. 
-![Screenshot 2023-05-12 at 16 27 08](https://github.com/bounswe/bounswe2023group6/assets/74921213/bcf25dd8-6989-4dd4-8e31-ae18e06bfad1)
+```python
+def test_worldtime_post(client):
+    client.post("/login", data=dict(
+        username=TEST_USER, password=TEST_USERPASS
+    ), follow_redirects=True)
+    user = User.query.filter_by(username=TEST_USER).first()
+    response = client.post("/worldtime", data=dict(
+        query="Europe/London", languageCode="en", user_id=user.id
+    ), follow_redirects=True)
+    assert response.status_code == 200
+```
 
 The below image has to do with testing edge cases relating to provided wrong parameters. 
-![Screenshot 2023-05-12 at 16 48 49](https://github.com/bounswe/bounswe2023group6/assets/74921213/02182c76-6843-4bff-a67b-cd4ddd222cf1)
+```python
+def test_worldtime_post_invalid(client):
+    client.post("/login", data=dict(
+        username=TEST_USER, password=TEST_USERPASS
+    ), follow_redirects=True)
+    response = client.post("/worldtime", data=dict(
+        query="Europe/London", languageCode=""
+    ), follow_redirects=True)
+    assert response.status_code == 200
+
+
+def test_worldtime_post_invalid_timezone(client):
+    client.post("/login", data=dict(
+        username=TEST_USER, password=TEST_USERPASS
+    ), follow_redirects=True)
+    response = client.post("/worldtime", data=dict(
+        query="", languageCode="en"
+    ), follow_redirects=True)
+    assert response.status_code == 200
+
+
+def test_worldtime_post_invalid_timezone_and_language(client):
+    client.post("/login", data=dict(
+        username=TEST_USER, password=TEST_USERPASS
+    ), follow_redirects=True)
+    response = client.post("/worldtime", data=dict(
+        timezone="", languageCode=""
+    ), follow_redirects=True)
+    assert response.status_code == 200
+```
 
 Lastly, while Erkam is preparing unit tests about login, he skipped the critical test, which is the logout test. If we don't add this test, the login session is ever alive on the web app. That's why I added this test below to other login tests prepared by Erkam.
-![Screenshot 2023-05-12 at 16 56 20](https://github.com/bounswe/bounswe2023group6/assets/74921213/bee9272f-9959-4c9b-8445-2179bf84aa5c)
+```python
+def test_logout(client):
+    client.post("/login", data=dict(
+        username=TEST_USER, password=TEST_USERPASS
+    ), follow_redirects=True)
+    client.get("/logout", follow_redirects=True)
+    response = client.get("/")
+    assert response.status_code == 302
+```
 
 #  Sample calls
 
 You can see two examples of detailed responses of the get method and post method using the DateTime parameter returning the above get method:
-![Screenshot 2023-05-12 at 17 44 43](https://github.com/bounswe/bounswe2023group6/assets/74921213/ddfa6143-6e39-4b43-81c3-0e6f18eebb71)
+![Screenshot 2023-05-12 at 17 44 43](https://github.com/bounswe/bounswe2023group6/assets/74921213/8b543b2b-cb4f-42b9-8aa9-ca4150d2bf4b)
 ![Screenshot 2023-05-12 at 17 46 55](https://github.com/bounswe/bounswe2023group6/assets/74921213/32ef6644-6c65-4f02-a698-6fbfcffbf516)
 
 # Significant work related to DB and Login Page
 
 I initialized the database by using the SqlAlchemy.ORM. This helps us eliminate SQL queries directly on the code; instead, you could write all SQL queries with the idea of object class relationship provided SqlAlchemy.ORM. You can see my studies about the database in the issues, namely [#168](https://github.com/bounswe/bounswe2023group6/issues/168) and [#179](https://github.com/bounswe/bounswe2023group6/issues/179). So, we could record some information responding from get methods we used by using login information. Such features are provided in the codes I wrote, shown below. 
-![Screenshot 2023-05-12 at 18 32 55](https://github.com/bounswe/bounswe2023group6/assets/74921213/087fc729-5b63-4190-9314-772b75ffff82)
-![Screenshot 2023-05-12 at 18 33 07](https://github.com/bounswe/bounswe2023group6/assets/74921213/6be1ad43-2484-4b39-b413-7d463ed775f3)
+```python
+class User(Base, UserMixin):
+    __tablename__ = "User"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    username = Column(String(15), unique=True)
+    password = Column(String(120))
+    world_time: Mapped[List["WorldTimeTable"]] = relationship()
+
+class WorldTimeTable(Base, UserMixin):
+    __tablename__ = "WorldTimeTable"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    timezone = Column(String(30))
+    languageCode = Column(String(15))
+    user_id: Mapped[int] = mapped_column(ForeignKey("User.id"))
+```
 The login page I prepared provides a nice feature to record some information based on user information according to login. For the excellent usage of login, I used the _wtform_ and _flask_login_ module, which controls the validation of input of username and password. To hide the password entered by a user in the case that this user signed up, I used hashed password mechanism provided _werkzeug.security_ module. 
 
 # Describe any challenges you met during the implementation
