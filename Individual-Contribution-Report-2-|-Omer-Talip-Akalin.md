@@ -70,9 +70,40 @@ def test_change_status_investigating(mock_post, mock_get_all_incidents, client):
 - Test whether fetching the current status works correctly
 
 
-## Sample Calls
+## Sample Calls to External Sources
+Here are the sample calls that I make to other APIs:
 
-TODO
+```HTTP
+GET https://api.instatus.com/v1/clhe4m8r51385441dmzneperc58/incidents
+User-Agent: python-requests/2.29.0
+Accept-Encoding: gzip, deflate
+Accept: */*
+Connection: keep-alive
+Authorization: Bearer <api_token_here>
+```
+Here's the response json with status - 200 (it's huge, so I'm putting the link): https://pastebin.ubuntu.com/p/nVgKVPXJ8V/
+
+```HTTP
+POST https://api.instatus.com/v2/clhe4m8r51385441dmzneperc58/incidents/clhkbihz64313239emzfrfreyw5/incident-updates/clhe63sdy1582381dmzszbs884p
+User-Agent: python-requests/2.29.0
+Accept-Encoding: gzip, deflate
+Accept: */*
+Connection: keep-alive
+Authorization: Bearer <api_token_here>
+Content-Length: 0
+```
+Here's the response json with status - 200 (it's huge, so I'm putting the link): https://pastebin.ubuntu.com/p/JQd8qKTrry/
+
+```HTTP
+POST https://api.instatus.com/v2/clhe4m8r51385441dmzneperc58/incidents/clhkbihz64313239emzfrfreyw5/incident-updates/clhe627g51571411dmzj73v5tyk
+User-Agent: python-requests/2.29.0
+Accept-Encoding: gzip, deflate
+Accept: */*
+Connection: keep-alive
+Authorization: Bearer <api_token_here>
+Content-Length: 0
+```
+Here's the response json with status - 200 (it's huge, so I'm putting the link): https://pastebin.ubuntu.com/p/wM8Wwz9ZnX/
 
 ## Any other significant work
 
