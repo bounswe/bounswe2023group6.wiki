@@ -31,7 +31,8 @@
 | Requesting API supporting the GET and POST methods to show world time | Ahmet Kudu | 01/05/2023 | [#157](https://github.com/bounswe/bounswe2023group6/issues/157) |
 | Adding Handler Functions | Beyzanur Bektan | 12/05/2023 | [Related Issue]() |
 | Adding Handler Functions | Emre Sin | 12/05/2023 | [Related Issue]() |
-| Adding Handler Functions | Emre Türker | 12/05/2023 | [Related Issue]() |
+| Integrating the Bored API and Implementing Related Funcionalities | Emre Türker | 12/05/2023 | [#194](https://github.com/bounswe/bounswe2023group6/issues/194) |
+| Implementing Unit Tests | Emre Türker | 12/05/2023 | [#200](https://github.com/bounswe/bounswe2023group6/issues/200) |
 | Adding Handler Functions | Erkam Kavak | 12/05/2023 | [Related Issue]() |
 | Adding Handler Functions | Halis Ayberk Erdem | 12/05/2023 | [Related Issue]() |
 | Adding Handler Functions | HÜseyin Çivi | 12/05/2023 | [Related Issue]() |
