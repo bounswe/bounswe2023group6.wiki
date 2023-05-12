@@ -1,0 +1,49 @@
+### Important Issues Related to the Practice Application
+
+* Learning Flask framework and Git [#154](https://github.com/bounswe/bounswe2023group6/issues/154)
+* Researching about to Google Maps API [#163](https://github.com/bounswe/bounswe2023group6/issues/163)
+* Implementing Google Maps API [#163](https://github.com/bounswe/bounswe2023group6/issues/163)
+* Creating unit tests on Google Maps API [#202](https://github.com/bounswe/bounswe2023group6/issues/202)
+* Forming individual contribution report [#207](https://github.com/bounswe/bounswe2023group6/issues/202)
+
+
+### The name, route, and description of utilized third-party URIs
+
+The API name used is [Google Maps API](https://console.cloud.google.com/google/maps-apis/), which provides location information about any address. Users of this API can quickly get location data with the help of this API and easily get all the information about the location of the relevant place.
+...
+
+### The name, route, and description of the created API functions
+
+After logging into the web application, please register if you do not have an account; If using the endpoint named "/show_map" the following page will appear. Here is a text box that needs to be filled.
+![image](https://github.com/bounswe/bounswe2023group6/assets/113240964/4585dde0-2b7d-4512-87ef-eebf22185470)
+
+ After typing the address you want to search in the relevant text box, you can access the map equivalent of the address you typed by clicking the "show map" button.
+![image](https://github.com/bounswe/bounswe2023group6/assets/113240964/b4de4822-14d8-4f99-b635-58ca187a47f7)
+
+If you want to add any address to your favorites and then access this address easily, you can save the relevant address to your favorites by clicking the "add to location to favorites" button. This button directs you to the "/add_location_to_favorites" endpoint and saves the relevant address in the database.
+![image](https://github.com/bounswe/bounswe2023group6/assets/113240964/46888b86-814d-4f9d-b8aa-2cb84f084391)
+
+Then, when you click on the "show all favorite locations" button to access your favorite addresses, you will be directed to the "/show_all_favorite_locations" endpoint and you can access your favorites quickly.
+![image](https://github.com/bounswe/bounswe2023group6/assets/113240964/a683b975-67af-43a5-9da4-0c8cec1463e3)
+
+
+### Here are the main codes I wrote for Google Maps API:
+
+This is my database table for recording favorite locations.
+
+![image](https://github.com/bounswe/bounswe2023group6/assets/113240964/91d6a6bb-7c28-41e3-aade-506ef123d65f)
+
+These are the my application's codes.
+
+![image](https://github.com/bounswe/bounswe2023group6/assets/113240964/16b4b792-38c2-46d1-ae5b-95cd697e47b8)
+![image](https://github.com/bounswe/bounswe2023group6/assets/113240964/0e6cc5ad-b92b-4fdb-9979-153e78a55b05)
+
+### Description of the unit tests
+
+In test_location_api.py, the functions relating to login operation was prepared by Erkam. I used those codes because I need to use a user id when I want to CRUD operations on LocationTable in the database for unique users. Below images  are test codes for searching for correct and incorrect addresses, accessing favorite addresses, adding addresses to favorites.
+
+![image](https://github.com/bounswe/bounswe2023group6/assets/113240964/b9dc75de-4db8-4339-a6c1-c39a260855e7)
+
+
+
+
