@@ -71,8 +71,7 @@ def save_pokemon():
 ```
 ___
 ### Unit Tests
-The below tests were implemented for the project:
-
+The below tests were implemented for the project. Functions with definitions are implemented by me. Other functions which you can only see declerations are implemented by other group members. Those are common functions among our <individual_test>.py files. You can check the comments above those functions to understand the what it is testing:
 ```python
 def test_signup(client):
     ...
@@ -83,14 +82,26 @@ def test_login(client):
 def test_invalid_login(client):
     ...
 
+# checks response status is 200 or not when we want to render pokemon page.
 def test_pokemon_page_get(client):
-    ...
+    response = client.get("/pokemon")
+    assert response.status_code == 200
 
+# checks response status is 200 or not and pikachu's informations retrieved from pokeapi are correct or not.
 def test_pokemon_page_post_pikachu(client):
-    ...
+    response = client.post('/pokemon', data=dict(poke_name='pikachu'), follow_redirects=True)
+    assert response.status_code == 200
+    assert b'pikachu' in response.data
+    assert b'4' in response.data  
+    assert b'60' in response.data  
 
+# checks response status is 200 or not and ditto's informations retrieved from pokeapi are correct or not.
 def test_pokemon_page_post_ditto(client):
-    ...
+    response = client.post('/pokemon', data=dict(poke_name='ditto'), follow_redirects=True)
+    assert response.status_code == 200
+    assert b'ditto' in response.data
+    assert b'3' in response.data
+    assert b'40' in response.data
 
 def test_logout(client):
     ...
@@ -119,7 +130,8 @@ requests.post('/pokemon', data={'poke_name': 'pikachu'})
 ```
 
 ### Other Work
-Additionally, I learned Flask and Git as part of my contribution to this project.
+
+I tried to attend to the meetings as much as I can. I also helped some of my group mates in their works.
 
 ### Challenges
 One of the major challenges was learning and understanding Flask and Git. The initial setup was a bit of a hurdle but once I got the hang of it, things got smoother. Implementing the Pokemon API also had its challenges due to the need for accurate parsing of the returned JSON data.
