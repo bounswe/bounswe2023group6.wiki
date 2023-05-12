@@ -15,7 +15,7 @@
 ### API Functions
 - **Name:** pokemon_page
 - **Route:** `/pokemon`
-- **Description:** This endpoint serves a Pokemon page and fetches Pokemon data from the PokeAPI. In the GET method, it simply renders the 'pokemon.html' page. However, in the POST method, it accepts a 'poke_name' from the form data, which it uses to request data from the PokeAPI. If the response from the PokeAPI is successful (HTTP status code 200), it processes the JSON response to create a Pokemon instance and render the 'pokemon.html' page with the Pokemon data. If the response from the PokeAPI is not successful, it renders the 'pokemon.html' page with an error message..
+- **Description:** This endpoint serves a Pokemon page and fetches Pokemon data from the PokeAPI. In the GET method, it simply renders the 'pokemon.html' page. However, in the POST method, it accepts a 'poke_name' from the form data, which it uses to request data from the PokeAPI. If the response from the PokeAPI is successful (HTTP status code 200), it processes the JSON response to create a Pokemon instance and render the 'pokemon.html' page with the Pokemon data. If the response from the PokeAPI is not successful, it renders the 'pokemon.html' page with an error message.
 - **Code**
 ```python
 @app.route("/pokemon", methods=["GET", "POST"])
@@ -39,6 +39,7 @@ def pokemon_page():
                 "pokemon.html", error="Something went wrong. (Maybe wrong poke name) "
             )
 ```
+___
 - **Name:** save_pokemon
 - **Route:** `/pokesave`
 - **Description:** This endpoint allows users to save a Pokemon's data to their account. It accepts 'name', 'weight', and 'height' from the form data. If the Pokemon already exists in the user's account, it renders the 'pokemon.html' page with an error message. Otherwise, it creates a new Pokemon instance with the provided data and the current user's id, adds it to the session, commits the session, and renders the 'pokemon.html' page with a success message and the Pokemon data.
@@ -68,6 +69,7 @@ def save_pokemon():
         succeed_message="Congrats! This pokemon is now yours.",
     )
 ```
+___
 ### Unit Tests
 The below tests were implemented for the project:
 
