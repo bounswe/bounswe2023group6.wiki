@@ -3,8 +3,8 @@ Name: Omer Talip Akalin
 
 ## Main git issues (significant ones only)
 
-* TODO---[#4](https://github.com/bounswe/bounswe2023group6/issues/4) 
-
+* We were storing passwords without hash :) [#179](https://github.com/bounswe/bounswe2023group6/issues/179) 
+* Implementing the task (with unit tests, in a single issue) [#195](https://github.com/bounswe/bounswe2023group6/issues/195) 
 
 ## The name, route, description of utilized third party URIs
 For this practice app, I've used the [Instatus API](https://instatus.com/help/api). 
