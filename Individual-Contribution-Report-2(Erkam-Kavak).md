@@ -1,9 +1,10 @@
 ### Links to essential issues (git issues)
 
 * [#152](https://github.com/bounswe/bounswe2023group6/issues/152) Learning Flask API and Git
+* [#160](https://github.com/bounswe/bounswe2023group6/issues/160) Researching and implementing Steam API
 * [#169](https://github.com/bounswe/bounswe2023group6/issues/169) Dockerizing and publishing to AWS EC2
 * [#179](https://github.com/bounswe/bounswe2023group6/issues/179) Change database structure
-* 
+* [#197](https://github.com/bounswe/bounswe2023group6/issues/197) Adding tests for get game information API
 
 
 ### The name, route, and description of utilized third-party URIs
@@ -38,6 +39,8 @@ I created 8 different tests. 3 for signing and logging on the website, 2 for get
 
 * `Adding game to favorites and showing added favorite games tests:` 
 ![image](https://github.com/bounswe/bounswe2023group6/assets/70749779/b995554b-3424-4ee1-a842-aa2fdbb14505)
+
+You can test these unittest by cloning our repository and running `pytest` command in the `tests` folder. 
 
 
 ### Sample Calls
