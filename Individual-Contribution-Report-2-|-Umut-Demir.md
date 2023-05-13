@@ -30,6 +30,7 @@ This function adds the weather information to the database using with using user
 ## Unit Test
 
 ## Example API Calls
+this link show sample calls for openweathermap api for [current weather data](https://openweathermap.org/current) 
 
 ## Others
 I  have reviewed my team's work and merge some of the api implementations to the practice app.
