@@ -21,13 +21,13 @@ This week, our team expanded with the addition of new members, ensuring their se
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Refactor the requirements | [#](#) | Team | 05.10.2023 | 5hr |
-| Update the use case diagram w.r.t. the changes in the requirements | [#](#) | Team | 06.10.2023 | 2hr |
-| Update the class diagram w.r.t. the changes in the requirements | [#](#) | Team | 06.10.2023 | 2hr |
-| Update the sequence diagram w.r.t. the changes in the requirements | [#](#) | Team | 06.10.2023 | 2hr |
-| Decide on what technologies are going to be used for the front-end | [#](#) | Front-Team | 06.10.2023 |1hr |
-| Decide on what technologies are going to be used for the mobile | [#](#) | Mobile-Team | 06.10.2023 |1hr |
-| Decide on what technologies are going to be used for the back-end | [#](#) | Back-Team | 06.10.2023 |1hr |
+| Refactor the requirements | [#238](https://github.com/bounswe/bounswe2023group6/issues/238) | Team | 05.10.2023 | 5hr |
+| Update the use case diagram w.r.t. the changes in the requirements | [#239](https://github.com/bounswe/bounswe2023group6/issues/239) | Team | 06.10.2023 | 2hr |
+| Update the class diagram w.r.t. the changes in the requirements | [#240](https://github.com/bounswe/bounswe2023group6/issues/240) | Team | 06.10.2023 | 2hr |
+| Update the sequence diagram w.r.t. the changes in the requirements | [#241](https://github.com/bounswe/bounswe2023group6/issues/241) | Team | 06.10.2023 | 2hr |
+| Decide on what technologies are going to be used for the front-end | [#242](https://github.com/bounswe/bounswe2023group6/issues/242) | Front-Team | 06.10.2023 |1hr |
+| Decide on what technologies are going to be used for the mobile | [#243](https://github.com/bounswe/bounswe2023group6/issues/243) | Mobile-Team | 06.10.2023 |1hr |
+| Decide on what technologies are going to be used for the back-end | [#244](https://github.com/bounswe/bounswe2023group6/issues/244) | Back-Team | 06.10.2023 |1hr |
 
 ## Risks
 - Meeting the expectations on the game page might be challenging 
