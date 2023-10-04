@@ -21,13 +21,13 @@ This week, our team expanded with the addition of new members, ensuring their se
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Refactor the requirements | [#](#) | Team | 27.09.2023 | 5hr |
-| Update the use case diagram w.r.t. the changes in the requirements | [#](#) | Team | 29.09.2023 | 2hr |
-| Update the class diagram w.r.t. the changes in the requirements | [#](#) | Team | 29.09.2023 | 2hr |
-| Update the sequence diagram w.r.t. the changes in the requirements | [#](#) | Team | 29.09.2023 | 2hr |
-| Decide on what technologies are going to be used for the front-end | [#](#) | Front-Team | 02.10.2023 |1hr |
-| Decide on what technologies are going to be used for the mobile | [#](#) | Mobile-Team | 02.10.2023 |1hr |
-| Decide on what technologies are going to be used for the back-end | [#](#) | Back-Team | 02.10.2023 |1hr |
+| Refactor the requirements | [#](#) | Team | 05.10.2023 | 5hr |
+| Update the use case diagram w.r.t. the changes in the requirements | [#](#) | Team | 06.10.2023 | 2hr |
+| Update the class diagram w.r.t. the changes in the requirements | [#](#) | Team | 06.10.2023 | 2hr |
+| Update the sequence diagram w.r.t. the changes in the requirements | [#](#) | Team | 06.10.2023 | 2hr |
+| Decide on what technologies are going to be used for the front-end | [#](#) | Front-Team | 06.10.2023 |1hr |
+| Decide on what technologies are going to be used for the mobile | [#](#) | Mobile-Team | 06.10.2023 |1hr |
+| Decide on what technologies are going to be used for the back-end | [#](#) | Back-Team | 06.10.2023 |1hr |
 
 ## Risks
 - Meeting the expectations on the game page might be challenging 
