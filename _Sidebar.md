@@ -79,7 +79,7 @@
 
 
 ## 📃  Reports
-  * [Report #1 - 03.10.2023]()
+  * [Report #1 - 03.10.2023](https://github.com/bounswe/bounswe2023group6/wiki/Project-Development-Weekly-Progress-Report-%231)
 
 
 
