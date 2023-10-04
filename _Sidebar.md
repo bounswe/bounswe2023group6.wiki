@@ -78,7 +78,8 @@
 * [Issue Template](https://github.com/bounswe/bounswe2023group6/wiki/Issue-Template)
 
 
-
+## 📃  Reports
+  * [Report #1 - 03.10.2023]()
 
 
 
