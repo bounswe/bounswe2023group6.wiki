@@ -6,18 +6,6 @@
 ## Progress Summary
 This week, our team expanded with the addition of new members, ensuring their seamless integration into our core communication platforms such as Discord, Whatsapp. Additionally, we organized sub-teams for backend, frontend, and mobile development, while deliberating on potential technologies to drive our project forward. As we look ahead to the upcoming week, our objective is to conduct a comprehensive review of our work from the previous semester, ensuring that we are well-equipped to initiate the implementation phase effectively.
 
-## What was planned for the week? How did it go?
-
-| Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration | 
-| -------- | ----- | -------- | --- | --- | --- | --- |
-
-## Completed tasks that were not planned for the week
-
-| Description  | Issue | Assignee | Due | PR |
-| -------- | ----- | -------- | --- | --- |
-
-## Planned vs. Actual
-
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
@@ -33,10 +21,17 @@ This week, our team expanded with the addition of new members, ensuring their se
 - Meeting the expectations on the game page might be challenging 
 
 ## Participants
-- Emre Türker
+
 - Ahmet Kudu
-- Melih Portakal
-- Halis Ayberk Erdem
 - Beyzanur Bektan
+- Emre Sin
+- Emre Türker
+- Erkam Kavak
+- Halis Ayberk Erdem
 - Hüseyin Çivi
 - Muhammet Mustafa Küçük
+- Ömer Bahadıroğlu
+- Ömer Talip Akalın
+- Süleyman Melih Portakal
+- Umut Demir
+
