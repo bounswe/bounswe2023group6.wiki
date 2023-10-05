@@ -16,3 +16,4 @@ We are a group students who are taking this course.
 * [Beyzanur Bektan](https://github.com/bounswe/bounswe2023group6/wiki/Beyzanur-Bektan)
 * [Ömer Talip Akalın](https://github.com/bounswe/bounswe2023group6/wiki/%C3%96mer-Talip-Akal%C4%B1n)
 * [Emre Sin](https://github.com/bounswe/bounswe2023group6/wiki/Emre-Sin)
+* [Muhammet Mustafa Küçük](https://github.com/bounswe/bounswe2023group6/wiki/Muhammet-Mustafa-K%C3%BC%C3%A7%C3%BCk)
