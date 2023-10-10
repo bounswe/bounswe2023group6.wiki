@@ -10,14 +10,14 @@
 
 | Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration | 
 | -------- | ----- | -------- | --- | --- | --- | --- |
-| Re-verify the requirements | [#1](#) | Team | 27.09.2023 | [#21](#)|  1hr | 1.5hr |
+|  |  |  |  |  |  |  |
 
 
 ## Completed tasks that were not planned for the week
 
 | Description  | Issue | Assignee | Due | PR |
 | -------- | ----- | -------- | --- | --- |
-| Set up the initial codebase for the back-end | [#9](#) | Alice | 05.10.2023 | [#29](#) |
+|  |  |  |  |  |
 
 ## Planned vs. Actual
 - We planned to decide on the front-end technologies by this week ([#5](#)). Even though we made a very fruitful discussion on the technologies that will be used for the front-end, we did not finalize the decision. Options are reduced to React and Vue. We will finalize the decision next week.
@@ -25,7 +25,7 @@
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Decide on what technologies are going to be used for the front-end | [#5](#) | Front-Team | 02.10.2023 | 1hr |
+| |  |  | |  |
 
 
 ## Risks
@@ -33,6 +33,16 @@
 ...
 
 ## Participants
-- Alice
-- Ayse
-- Ali
+- Ahmet Kudu
+- Beyzanur Bektan
+- Emre Sin
+- Emre Türker
+- Erkam Kavak
+- Halis Ayberk Erdem
+- Hüseyin Çivi
+- Muhammet Mustafa Küçük
+- Ömer Bahadıroğlu
+- Ömer Talip Akalın
+- Süleyman Melih Portakal
+- Umut Demir
+
