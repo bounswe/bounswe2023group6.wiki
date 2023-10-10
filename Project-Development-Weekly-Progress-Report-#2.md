@@ -38,9 +38,9 @@
 | Update the use case diagram w.r.t. the changes in the requirements | [#239](https://github.com/bounswe/bounswe2023group6/issues/239) | Team | 24.10.2023 | 2hr/week |
 | Update the class diagram w.r.t. the changes in the requirements | [#240](https://github.com/bounswe/bounswe2023group6/issues/240) | Team | 24.10.2023 | 2hr/week |
 | Update the sequence diagram w.r.t. the changes in the requirements | [#241](https://github.com/bounswe/bounswe2023group6/issues/241) | Team | 24.10.2023 | 2hr/week |
-| Learn React framework for the front-end | [#242](https://github.com/bounswe/bounswe2023group6/issues/242) | Front-Team | 31.10.2023 |2hr/week | 
+| Learn React framework for the front-end | [#242](https://github.com/bounswe/bounswe2023group6/issues/242) | Frontend-Team | 31.10.2023 |2hr/week | 
 | Learn Flutter framework to be used for the mobile | [#243](https://github.com/bounswe/bounswe2023group6/issues/243) | Mobile-Team | 31.10.2023 |2hr/week | 
-| Learn Spring Boot framework for the back-end | [#244](https://github.com/bounswe/bounswe2023group6/issues/244) | Back-Team | 31.10.2023 |2hr/week | 
+| Learn Spring Boot framework for the back-end | [#244](https://github.com/bounswe/bounswe2023group6/issues/244) | Backend-Team | 31.10.2023 |2hr/week | 
 
 ## Risks
 - 
