@@ -78,7 +78,7 @@
 
 * [Meeting Notes Template](https://github.com/bounswe/bounswe2023group6/wiki/Meeting-Notes-Template)
 * [Issue Template](https://github.com/bounswe/bounswe2023group6/wiki/Issue-Template)
-
+* [Lab Report Template](https://github.com/bounswe/bounswe2023group6/wiki/Lab-Report-Template)
 
 ## 📃  Reports
   * [Report #1 - 03.10.2023](https://github.com/bounswe/bounswe2023group6/wiki/Project-Development-Weekly-Progress-Report-%231)
