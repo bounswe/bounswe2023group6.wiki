@@ -6,7 +6,7 @@
 - **Creator of the LFG**: User who wants to set up a group.
 - **Company**: Organizations in the system that have active roles in game industry.
 - **Downvote**: A negative user feedback that shows disagreement with a post or a comment.
-- **Event**: Planned organization in which the attendees are users of this platform.
+- ~**Event**: Planned organization in which the attendees are users of this platform.~
 - **Geolocation**: The actual location(latitude and longitude) of the user.
 - **Guest**: User that does not sign up to the system.
 - **Group**: Those who want to play games and the game development they want to make the community.
@@ -81,11 +81,9 @@
   * 1.1.2.7 Users shall be able to edit their profile status (visibility) to others on the profile page.
   * 1.1.2.8 Users shall be able to have tags on the profile page.
   * 1.1.2.9 Users shall be able to write titles that are members of company on the profile page.
-  * 1.1.2.10 Users shall be able to show their attended event history on the profile page.
-  * 1.1.2.11 Users shall be able to show their upcoming events they will be attending.
-  * 1.1.2.12 Users shall be able to show their like history on their profile page
-  * 1.1.2.13 Users shall be able to edit the tags on their profile
-  * 1.1.2.14 Users shall be able to show the posts, events, and LFGs that they own, on their profile.
+  * 1.1.2.10 Users shall be able to show their like history on their profile page
+  * 1.1.2.11 Users shall be able to edit the tags on their profile
+  * 1.1.2.12 Users shall be able to show the posts, game pages, and LFGs that they own, on their profile.
 
 </details>
 
@@ -120,17 +118,15 @@
    * 1.1.3.2.18 Users shall be able to view the names of the post owners in the forum.
 
 </details>
-<details><summary>1.1.3.3 User-Event Interaction</summary>
+<details><summary>1.1.3.3 User-Game Page Interaction [DRAFT] </summary>
 
-   * 1.1.3.3.1 Users shall be able to create events.
-   * 1.1.3.3.2 Users shall be able to update events.
-   * 1.1.3.3.3 Users shall be able to delete events
-   * 1.1.3.3.4 Users shall be able to participate in events.
-   * 1.1.3.3.5 Users shall be able to add details to the created events.
-   * 1.1.3.3.6 Users shall be able to create online or offline events.
-   * 1.1.3.3.7 Users shall be able to comment on the events.
-   * 1.1.3.2.8 Users shall be able to upvote comments on events.
-   * 1.1.3.2.9 Users shall be able to downvote comments on events. 
+   * 1.1.3.3.1 Users shall be able to request creating game pages.
+   * 1.1.3.3.2 Users shall be able to request updating game pages and adding/deleting details.
+   * 1.1.3.3.3 Users shall be able to display game pages.
+   * 1.1.3.3.4 Users shall be able to upvote game pages.
+   * 1.1.3.3.5 Users shall be able to downvote game pages.
+   * 1.1.3.3.6 Users shall be able to navigate through recommended topics.
+   * 1.1.3.3.7 Users shall be able to report game pages.
 
 </details>
 <details><summary>1.1.3.4 User-LFG Interaction</summary>
@@ -157,9 +153,13 @@
 </details>
 <details><summary>1.1.4 Admin</summary>
 
-  * 1.1.4.1 Admins shall be able to see reports with the related events.
-  * 1.1.4.2 Admins shall be able to see reports with the related forums.
-  * 1.1.4.3 Admins shall be able to ban users.
+  * 1.1.4.1 Admins shall be able to see reports with the related forums.
+  * 1.1.4.2 Admins shall be able to see reports with the related LFGs.
+  * 1.1.4.3 Admins shall be able to see reports with the related game pages.
+  * 1.1.4.4 Admins shall be able to ban users.
+  * 1.1.4.5 Admins shall be able to see approve/reject game page requests from users.
+  * 1.1.4.6 Admins shall be able to apply any kind of necessary create/update/delete operation to the contents of the system.
+
 </details>
 <details><summary>1.1.5 Guest</summary>
 <blockquote>
@@ -173,9 +173,9 @@
    * 1.1.5.2.2 Guests shall be able to filter post categories in the forum according to their types.
    * 1.1.5.2.3 Guests shall be able to view the names of the post owners in the forum.
 </details>
-<details><summary>1.1.5.3 Guest-Event Interaction</summary>
+<details><summary>1.1.5.3 Guest-Game Page Interaction</summary>
 
-   * 1.1.5.3.1 Guests shall be able to view events and their details(see 1.2.3).
+   * 1.1.5.3.1 Guests shall be able to view game pages and their details(see 1.2.3).
 </details>
 <details><summary>1.1.5.4 Guest-LFG Interaction</summary>
 
@@ -184,7 +184,7 @@
 <details><summary>1.1.5.5 Guest-Searchbar Interaction</summary>
 
    * 1.1.5.5.1 Guests shall be able to search for post titles according to the key provided.
-   * 1.1.5.5.2 Guests shall be able to search for event titles according to the key provided.
+   * 1.1.5.5.2 Guests shall be able to search for game page titles according to the key provided.
    * 1.1.5.5.3 Guests shall be able to search for LFG titles according to the key provided.
    * 1.1.5.5.4 Guests shall be able to search for other users according to the key provided.
 </details>
@@ -192,11 +192,10 @@
 
 ### 1.2 System Requirements
 
-<details><summary>1.2.1 Recommendation</summary>
+<details><summary>1.2.1 Recommendation [DRAFT] </summary>
 
-  * 1.2.1.1 The system shall provide recommendations according to tags.
-  * 1.2.1.2 The recommendations provided by the system shall be able to be visible on the home page.
-  * 1.2.1.3 The system shall order recommendations according to the closest date.
+  * 1.2.1.1 The system shall provide recommendations based on the recommendation logic.
+  * 1.2.1.2 The recommendations provided by the system shall be able to be visible on relevant places.
 </details>
 
 <details><summary>1.2.2 Forum</summary>
@@ -212,19 +211,12 @@
   * 1.2.2.9 The platform shall mark comments of the post owners as "Original Poster".
   * 1.2.2.10 The platform shall sort posts in the forum according to their creating dates. 
 </details>
-<details><summary>1.2.3 Events</summary>
+<details><summary>1.2.3 Game Pages [DRAFT]</summary>
 
-  * 1.2.3.1 Events shall be either online or offline.
-  * 1.2.3.2 Offline events shall contain geotag information.
-  * 1.2.3.3 Events shall contain the location information.
-  * 1.2.3.4 Events shall contain the date information.
-  * 1.2.3.5 Events shall contain the time information.
-  * 1.2.3.6 Events shall contain the quota information.
-  * 1.2.3.7 Events shall contain the number of people participating in it.
-  * 1.2.3.8 Events shall contain a brief description.
-  * 1.2.3.9 Events shall be searchable by the users. 
-  * 1.2.3.10 Events shall be able to contain tags.
-  * 1.2.3.11 Events shall contain additional information.
+  * 1.2.3.1 Admin-approved game pages that are created/updated by users shall be public.
+  * 1.2.3.2 Creating dates of the game pages shall be visible in the interface.
+  * 1.2.3.3 Game pages shall contain the name of the game, required platform(s), an ideal description, release year, genre(s), relevant fields, recommended relevant other content.
+  * 1.2.3.4 Games pages shall be searchable by the users.
 </details>
 
 <details><summary>1.2.4 LFGs</summary>
@@ -245,9 +237,9 @@
 
 <details><summary>1.2.5 Annotation</summary>
 
-  * 1.2.5.1 Texts shall be annotated in the forum.
-  * 1.2.5.2 URL shall be annotated in the forum.
-  * 1.2.5.3 Images shall be annotated in the forum.
+  * 1.2.5.1 Texts shall be annotated in the platform.
+  * 1.2.5.2 URL shall be annotated in the platform.
+  * 1.2.5.3 Images shall be annotated in the platform.
   * 1.2.5.4 Annotations should comply to the [W3 Web Annotation Data Model](https://www.w3.org/TR/annotation-model/#annotations).
 
 </details>
