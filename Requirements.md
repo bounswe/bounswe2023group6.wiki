@@ -43,7 +43,7 @@
   * 1.1.2.6 Users shall be able to show their own roles on the profile page.
   * 1.1.2.7 Users shall be able to edit their profile status (visibility) to others on the profile page.
   * 1.1.2.8 Users shall be able to have tags on the profile page.
-  * 1.1.2.9 Users shall be able to write titles that are members of company on the profile page. ========================================DRAFT
+  * 1.1.2.9 Users shall be able to write titles that are members of company on the profile page.
   * 1.1.2.10 Users shall be able to show their like history on their profile page.
   * 1.1.2.11 Users shall be able to edit the tags on their profile.
   * 1.1.2.12 Users shall be able to show the posts, game pages, and LFGs that they own, on their profile.
@@ -76,7 +76,7 @@
    * 1.1.3.2.13 Users shall be able to add tags to their posts.
    * 1.1.3.2.14 Users shall be able to reply to posts.
    * 1.1.3.2.15 Users shall be able to reply to comments.
-   * 1.1.3.2.16 DRAFT=================== Users shall be able to select the type of their post categories. review-post(experience tips) dolayi demistik
+   * 1.1.3.2.16 Users shall be able to select the type of their post categories. (açıkla)
    * 1.1.3.2.17 Users shall be able to filter post categories in the forum according to their types.
    * 1.1.3.2.18 Users shall be able to view the names of the post owners in the forum.
    * 1.1.3.2.19 Users shall be able to add related game page to posts.
@@ -179,7 +179,7 @@
   * 1.2.2.9 The platform shall mark comments of the post owners as "Original Poster".
   * 1.2.2.10 The platform shall sort posts in the forum according to their creating dates. 
 </details>
-<details><summary>1.2.3 Game Pages [DRAFT]</summary>
+<details><summary>1.2.3 Game Pages</summary>
 
   * 1.2.3.1 Admin-approved game pages that are created/updated by users shall be public.
   * 1.2.3.2 Creating dates of the game pages shall be visible in the interface.
@@ -231,7 +231,7 @@
 
   * 2.2.1 The platform shall strictly adhere to the regulations of GDPR and KVKK.
   * 2.2.2 The data usage of the users shall be clearly stated in platform’s policies.
-  * 2.2.3 Users shall be notified when the data policies change. DRAFT UCURULABILIR===================================================
+  * 2.2.3 Users shall be notified when the data policies change.
   * 2.2.4 The privacy policy and user agreement shall be made available for users to read, accept, or decline.
   * 2.2.5 Users should have the ability to get their personal data as allowed by the regulations.
 
