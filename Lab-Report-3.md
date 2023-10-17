@@ -13,24 +13,26 @@
 
 | Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration | 
 | -------- | ----- | -------- | --- | --- | --- | --- |
-| Refactor the requirements | [#238](https://github.com/bounswe/bounswe2023group6/issues/238) | Team | 24.10.2023 | | 5hr | 2hr| 
-| Update the use case diagram w.r.t. the changes in the requirements | [#239](https://github.com/bounswe/bounswe2023group6/issues/239) | Team  | 24.10.2023 | | 2hr | 3hr | 
+| Deciding the design of the game page | [#249](https://github.com/bounswe/bounswe2023group6/issues/249) | Team | 17.10.2023 | | 2hr | 2hr |
+| Refactor the requirements | [#238](https://github.com/bounswe/bounswe2023group6/issues/238) | Team | 24.10.2023 | | 2hr | 4hr| 
+| Update the use case diagram w.r.t. the changes in the requirements | [#239](https://github.com/bounswe/bounswe2023group6/issues/239) | Team  | 24.10.2023 | | 2hr | 0.5hr | 
 | Update the class diagram w.r.t. the changes in the requirements | [#240](https://github.com/bounswe/bounswe2023group6/issues/240) | Team  | 24.10.2023 |  | 2hr | 0.5hr| 
 | Update the sequence diagram w.r.t. the changes in the requirements | [#241](https://github.com/bounswe/bounswe2023group6/issues/241) | Team | 24.10.2023 | | 2hr | 0.5hr| 
-| Learn React framework for the front-end | [#256](https://github.com/bounswe/bounswe2023group6/issues/256) | Front-Team | 24.10.2023 | | 1hr | 0.5hr | |
-| Learn Flutter framework for the mobile | [#258](https://github.com/bounswe/bounswe2023group6/issues/258) | Mobile-Team | 24.10.2023 | |1hr | 0.5hr| |
-| Learn Kotlin & Spring Boot framework for the back-end | [#259](https://github.com/bounswe/bounswe2023group6/issues/259) | Back-Team | 24.10.2023 | |1hr | 0.5hr| |
+| Learn React framework for the front-end | [#256](https://github.com/bounswe/bounswe2023group6/issues/256) | Front-Team | 24.10.2023 | | 2hr | 1hr | |
+| Learn Flutter framework for the mobile | [#258](https://github.com/bounswe/bounswe2023group6/issues/258) | Mobile-Team | 24.10.2023 | |2hr | 1hr| |
+| Learn Kotlin & Spring Boot framework for the back-end | [#259](https://github.com/bounswe/bounswe2023group6/issues/259) | Back-Team | 24.10.2023 | |2hr | 1hr| |
 
 ## Completed tasks that were not planned for the week
 
 | Description  | Issue | Assignee | Due | PR |
 | -------- | ----- | -------- | --- | --- |
 |  |  |  |  |  |
-| Determine Backend Structure and Initialize the backend| [#254](https://github.com/bounswe/bounswe2023group6/issues/254) | Backend-Team | 17.10.2023 | 
-| Create folder structure template for mobile | [#252](https://github.com/bounswe/bounswe2023group6/issues/252) | Mobile-Team | 24.10.2023 | |1hr | 0.5hr| |
+| Determine Backend Structure and Initialize the backend| [#254](https://github.com/bounswe/bounswe2023group6/issues/254) | Backend-Team | 17.10.2023 |[#273](https://github.com/bounswe/bounswe2023group6/pull/273)  |
+| Create folder structure template for mobile | [#252](https://github.com/bounswe/bounswe2023group6/issues/252) | Mobile-Team | 17.10.2023 | [#253](https://github.com/bounswe/bounswe2023group6/pull/253) |
+| Edit Issue Labels| [#257](https://github.com/bounswe/bounswe2023group6/issues/257) | Ömer Talip Akalin | 17.10.2023 | 
 
+## Decisions Related to the Tech-Stack and Conventions of the Project
 
-## Decisions Related to the Tech-Stack and Conventions of the Project [Draft]
 - As we talked previously, we decided on our tech stack for the project. 
     - Backend: Kotlin, Spring Boot, PostgreSQL
     - Mobile: Flutter
@@ -73,17 +75,25 @@
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Deciding the design of the game page | [#249](https://github.com/bounswe/bounswe2023group6/issues/249) | Team | 17.10.2023 (Revised as 24.10.2023) | 1hr |
 | Refactor the requirements | [#238](https://github.com/bounswe/bounswe2023group6/issues/238) | Team | 24.10.2023 | 2hr/week|
 | Update the use case diagram w.r.t. the changes in the requirements | [#239](https://github.com/bounswe/bounswe2023group6/issues/239) | Team | 24.10.2023 | 2hr/week |
 | Update the class diagram w.r.t. the changes in the requirements | [#240](https://github.com/bounswe/bounswe2023group6/issues/240) | Team | 24.10.2023 | 2hr/week |
 | Update the sequence diagram w.r.t. the changes in the requirements | [#241](https://github.com/bounswe/bounswe2023group6/issues/241) | Team | 24.10.2023 | 2hr/week |
 | Learn React framework for the front-end | [#256](https://github.com/bounswe/bounswe2023group6/issues/256) | Frontend-Team | 24.10.2023 |2hr/week | 
-| Edit Issue Labels| [#257](https://github.com/bounswe/bounswe2023group6/issues/257) | Omer Talip Akalin | 20.10.2023 |1hr/week | 
 | Learn Flutter framework to be used for the mobile | [#258](https://github.com/bounswe/bounswe2023group6/issues/258) | Mobile-Team | 24.10.2023 |2hr/week | 
 | Learn Spring Boot framework for the back-end | [#259](https://github.com/bounswe/bounswe2023group6/issues/259) | Backend-Team | 24.10.2023 |2hr/week | 
-| Add use case diagrams for the game page | [#260](https://github.com/bounswe/bounswe2023group6/issues/260) | Melih Portakal | 24.10.2023 |2hr/week | 
-
+| Add use case diagrams for the game page | [#260](https://github.com/bounswe/bounswe2023group6/issues/260) | Melih Portakal | 24.10.2023 | 1hr | 
+| Decide the design of the Character Page| [#261](https://github.com/bounswe/bounswe2023group6/issues/261)| Team | 24.10.2023  | 1hr |
+| Writing the determined Game Page fields into the requirements.| [#262](https://github.com/bounswe/bounswe2023group6/issues/262) | Ahmet Kudu | 24.10.2023  | 1hr |
+| Implement the Forgot Password Endpoint | [#265](https://github.com/bounswe/bounswe2023group6/issues/265) | Emre Sin| 31.10.2023 | 1hr/this week |
+| Implement the Change Password Endpoint | [#266](https://github.com/bounswe/bounswe2023group6/issues/266) | Ahmet Kudu | 31.10.2023 | 1hr/this week |
+|User Login/Logout Endpoints | [#267](https://github.com/bounswe/bounswe2023group6/issues/267) | Emre Türker - Ömer Bahadıroğlu | 31.10.2023 | 1hr/this week |
+| Implement Mobile Login Page| [#268](https://github.com/bounswe/bounswe2023group6/issues/267)| Melih Portakal - Erkam Kavak| 31.10.2023 | 1hr/this week |
+| Implement Mobile Register Page| [#269](https://github.com/bounswe/bounswe2023group6/issues/268)| Mustafa Küçük - Umut Demir| 31.10.2023 | 1hr/this week |
+| Setup Frontend | [#270](https://github.com/bounswe/bounswe2023group6/issues/270)|Talip Akalın - Ayberk Erdem| 24.10.2023 | 2hr |
+| Implement Frontend Login Page| [#271](https://github.com/bounswe/bounswe2023group6/issues/271)| Talip Akalın - Beyzanur Bektan| 31.10.2023 | 1hr/this week |
+| Implement Frontend Register Page| [#272](https://github.com/bounswe/bounswe2023group6/issues/272)| Hüseyin Çivi - Ayberk Erdem| 31.10.2023 | 1hr/this week |
+| Branching and CI/CD configuration| [#273](https://github.com/bounswe/bounswe2023group6/issues/273) | Talip Akalın - Erkam Kavak - Mustafa Küçük| 31.10.2023 | 2hr |
 ## Participants
 - Ahmet Kudu
 - Beyzanur Bektan
