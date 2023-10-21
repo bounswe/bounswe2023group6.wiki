@@ -6,21 +6,19 @@
 - **Creator of the LFG**: User who wants to set up a group.
 - **Company**: Organizations in the platform that have active roles in game industry.
 - **Downvote**: A negative user feedback that shows disagreement with a post or a comment.
-- ~**Event**: Planned organization in which the attendees are users of this platform.~
-- **Field DRAFT**: **Numerous data that can take on predefined values. Some of the fields are: "gptdeki seylerden seceriz labda"**.
+- **Field**: An attribute of a game object.
 - **Geolocation**: The actual location(latitude and longitude) of the user.
 - **Guest**: User that does not sign up to the platform .
 - **Group**: Those who want to play games and the game development they want to make the community.
-- **Filter**: Finding event, post, LFG titles or user name according to the entered key.
+- **Filter**: Finding post, LFG titles or user name according to the entered key.
 - **User**: People that use the platform .
 - **Upvote**: A positive user feedback that shows agreement with a post or a comment.
 - **LFG**: Special contents for users looking for group to play games.
 - **Post Owner**: Creator user of a particular post.
 - **Post**: A particular content that enables user to share their thoughts, feelings, feedbacks with a particular content for example a game review, discussion, guide etc.
 - **Report**: Action to inform admins that a particular user's unwanted behavior such as hate speech.
-- **Tag**: Identification labels of posts, events, groups, and users.
-- **Searchbar**: Type of an input that enables searching events, profiles, LFGs, etc.
-- **Quota**: Maximum amount of user for a particular event, that is capacity of an event.
+- **Tag**: Identification labels of posts, groups, and users.
+- **Searchbar**: Type of an input that enables searching profiles, LFGs, etc.
 
 # Requirements
 ## 1. Functional Requirements
@@ -84,7 +82,7 @@
 
 
 </details>
-<details><summary>1.1.3.3 User-Game Page Interaction [DRAFT] </summary>
+<details><summary>1.1.3.3 User-Game Page Interaction</summary>
 
    * 1.1.3.3.1 Users shall be able to request creating game pages.
    * 1.1.3.3.2 Users shall be able to request updating game pages and adding/deleting details.
@@ -112,10 +110,9 @@
 <details><summary>1.1.3.5 User-Searchbar Interaction</summary> 
 
    * 1.1.3.5.1 Users shall be able to search for post titles according to the key provided.
-   * 1.1.3.5.2 Users shall be able to search for event titles according to the key provided.
-   * 1.1.3.5.3 Users shall be able to search for LFG titles according to the key provided.
-   * 1.1.3.5.4 Users shall be able to search for other users according to the key provided.
-   * 1.1.3.5.5 Users shall be able to see their search history.
+   * 1.1.3.5.2 Users shall be able to search for LFG titles according to the key provided.
+   * 1.1.3.5.3 Users shall be able to search for other users according to the key provided.
+   * 1.1.3.5.4 Users shall be able to see their search history.
 </details>
 </blockquote>
 </details>
