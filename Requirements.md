@@ -180,8 +180,17 @@
 
   * 1.2.3.1 Admin-approved game pages that are created/updated by users shall be public.
   * 1.2.3.2 Creating dates of the game pages shall be visible in the interface.
-  * 1.2.3.3 Game pages shall contain the name of the game, required platform(s), an ideal description, release year, genre(s), relevant fields, recommended relevant other content.
-  * 1.2.3.4 Games pages shall be searchable by the users.
+  * 1.2.3.3 Games pages shall be searchable by the users.
+  * 1.2.3.4 Game pages shall include the game genre chosen from the options - Role-Playing Games (RPG), Strategy, Shooter, Sports and Racing, Fighting, and MOBA (Multiplayer Online Battle Arena).
+  * 1.2.3.5 Game pages shall include the platform(s) on which the game is available, selected from Xbox, Computer, PS (PlayStation), and OnBoard.
+  * 1.2.3.6 Game pages shall include information about the in-game avatar, including the GameID, Name, and Description.
+  * 1.2.3.7 Game pages shall include the number of players indicating the supported number of players, which can be Single, Multiple, or MMO (Massively Multiplayer Online).
+  * 1.2.3.8 Game pages shall include the release year in which the game was released.
+  * 1.2.3.9 Game pages shall include universe information, which is the setting or theme of the game, similar to "Medieval" for example.
+  * 1.2.3.10 Game pages shall include mechanics information describing the gameplay mechanics used in the game, which can include Turn-Based, Chance-Based, etc.
+  * 1.2.3.11 Game pages shall include playtime specifying the estimated duration of a game session or how long a game typically lasts.
+  * 1.2.3.12 Game pages shall include the official title of the game.
+  * 1.2.3.13 Game pages shall include map information.
 </details>
 
 <details><summary>1.2.4 LFGs</summary>
