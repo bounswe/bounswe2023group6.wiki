@@ -5,9 +5,11 @@
 **Date:** 24.10.2023
 
 ## Progress Summary
-**This week** we focused on making decisions on two major topics:
-- Finalizing conventions & technologies that are going to be used in the project.
-- Discussing our updates on the requirements, diagrams, and recommendation details (based on the feedbacks from instructors).
+**This week** we focused on initial implementation of project:
+- Implementing endpoints for login and register.
+- Implementing initial login and register pages.
+
+**Our objective for the following week** deployment of project. Finalizing requirements, uml diagrams.
 
 ## What was planned for the week? How did it go?
 
@@ -43,47 +45,6 @@
 | Implement Registration Endpoint | [#275](https://github.com/bounswe/bounswe2023group6/issues/275) | Emre Türker | 24.10.2023 | [#278](https://github.com/bounswe/bounswe2023group6/pull/278) |
 | Example Endpoint Implementation for Test Purposes | [#277](https://github.com/bounswe/bounswe2023group6/issues/277) | Ömer Bahadıroğlu | 24.10.2023 | 
 
-## Decisions Related to the Tech-Stack and Conventions of the Project
-
-- As we talked previously, we decided on our tech stack for the project. 
-    - Backend: Kotlin, Spring Boot, PostgreSQL
-    - Mobile: Flutter
-    - Frontend: HTML, CSS, ReactJS
-    - CI/CD: Docker, Github Actions, AWS
-
-- Tests & Coverage: 
-    - There will be unit tests implemented for major functions.
-    - Test should check all of the assumptions that are observable in the code.
-    - As tests gets complex, they should be splitted into smaller components.
-    - Coverage should be taken into account in terms of the success of the tests & codebase.
-- CI/CD: 
-    - CI/CD system should run on the dev and main branches for tests, lints, audits, and deployments.
-    - Successful passes on dev and main branches should result in deployments to the relevant machines.
-    - Other branches should run the formats & lints after each commit.
-- Branching: 
-    - Branches should have the following format:
-        - \<team>/\<type>/\<task>-\<issue-number>
-    - An example is the following: 
-        - frontend/enhancement/login-page-#134
-    - The "main" branch should be used for main deployments and codebase. This branch should only accept pull requests from "dev" branch, unless there's a hotfix situation.
-    - The "dev" branch should be used for test deployments and codebase. It should be extensively used to test the combinations of the features.
-    - PR's and commits should be rejected on the main and dev branches by the CI/CD system automatically, if they fail formatting and linter systems.
-    - Force pushes should be avoided mainly, especially if it's going to be on top of other people's work.
-- PR Details: 
-    - Each PR should be reviewed by at least one person.
-    - PR's should be extensively detailed in terms of the issues it closes, the people assigned, the people reviewed, the milestones.
-    - PR's should be **objective**, meaning there should not be any sort of tolerance at the end product that will live in the main branch. Code quality must be prioritized.
-    - PR's should be extensively tested and reviewed by the reviewers. No PR's should go by checking the code for a short time without testing.
-    - Merge conflicts should be fixed in communication between team members.
-    - Merges should be done in the form of "squash and merge".
-- Module structure: 
-    - As decided, the main files of the teams (i.e. mobile, frontend, backend) should live under the application folder of the repository.
-    - Lab reports and other stuff are allowed outside of application folder in the repository.
-    - The teams will decide the rest on their meetings. Examples can be seen here: 
-        - [#252](https://github.com/bounswe/bounswe2023group6/issues/252)
-        - [#254](https://github.com/bounswe/bounswe2023group6/issues/254)
-
-
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
@@ -106,6 +67,7 @@
 | Implement Frontend Login Page| [#271](https://github.com/bounswe/bounswe2023group6/issues/271)| Talip Akalın - Beyzanur Bektan| 31.10.2023 | 1hr/this week |
 | Implement Frontend Register Page| [#272](https://github.com/bounswe/bounswe2023group6/issues/272)| Hüseyin Çivi - Ayberk Erdem| 31.10.2023 | 1hr/this week |
 | Branching and CI/CD configuration| [#273](https://github.com/bounswe/bounswe2023group6/issues/273) | Talip Akalın - Erkam Kavak - Mustafa Küçük| 31.10.2023 | 2hr |
+
 ## Participants
 - Ahmet Kudu
 - Beyzanur Bektan
