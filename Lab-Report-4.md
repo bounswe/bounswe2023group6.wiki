@@ -6,6 +6,7 @@
 
 ## Progress Summary
 **This week** we focused on initial implementation of project:
+- Creating infrastructure of backend, mobile and frontend projects.  
 - Implementing endpoints for login and register.
 - Implementing initial login and register pages.
 
@@ -15,24 +16,24 @@
 
 | Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration | 
 | -------- | ----- | -------- | --- | --- | --- | --- |
-| Refactor the requirements | [#238](https://github.com/bounswe/bounswe2023group6/issues/238) | Team | 24.10.2023 | | 2hr/week| |
-| Update the use case diagram w.r.t. the changes in the requirements | [#239](https://github.com/bounswe/bounswe2023group6/issues/239) | Team | 24.10.2023 | | 2hr/week | |
-| Update the class diagram w.r.t. the changes in the requirements | [#240](https://github.com/bounswe/bounswe2023group6/issues/240) | Team | 24.10.2023 | |2hr/week ||
-| Update the sequence diagram w.r.t. the changes in the requirements | [#241](https://github.com/bounswe/bounswe2023group6/issues/241) | Team | 24.10.2023 | |2hr/week | |
+| Refactor the requirements | [#238](https://github.com/bounswe/bounswe2023group6/issues/238) | Team | 24.10.2023 | | 2hr/week| 1hr |
+| Update the use case diagram w.r.t. the changes in the requirements | [#239](https://github.com/bounswe/bounswe2023group6/issues/239) | Team | 24.10.2023 | | 2hr/week | 1hr |
+| Update the class diagram w.r.t. the changes in the requirements | [#240](https://github.com/bounswe/bounswe2023group6/issues/240) | Backend-Team | 24.10.2023 | |2hr/week | 3hr |
+| Update the sequence diagram w.r.t. the changes in the requirements | [#241](https://github.com/bounswe/bounswe2023group6/issues/241) | Team | 24.10.2023 | |2hr/week | - |
 | Learn React framework for the front-end | [#256](https://github.com/bounswe/bounswe2023group6/issues/256) | Frontend-Team | 24.10.2023 | |2hr/week | 3hr|
 | Learn Flutter framework to be used for the mobile | [#258](https://github.com/bounswe/bounswe2023group6/issues/258) | Mobile-Team | 24.10.2023 | |2hr/week | 3hr |
 | Learn Spring Boot framework for the back-end | [#259](https://github.com/bounswe/bounswe2023group6/issues/259) | Backend-Team | 24.10.2023 | |2hr/week | 3hr|
 | Add use case diagrams for the game page | [#260](https://github.com/bounswe/bounswe2023group6/issues/260) | Melih Portakal | 24.10.2023 | |1hr | 1hr |
-| Decide the design of the Character Page| [#261](https://github.com/bounswe/bounswe2023group6/issues/261)| Team | 24.10.2023  | | 1hr | |
+| Decide the design of the Character Page| [#261](https://github.com/bounswe/bounswe2023group6/issues/261)| Team | 24.10.2023  | | 1hr | 0.5hr |
 | Writing the determined Game Page fields into the requirements.| [#262](https://github.com/bounswe/bounswe2023group6/issues/262) | Ahmet Kudu | 24.10.2023  | | 1hr | 1hr|
-| Implement the Forgot Password Endpoint | [#265](https://github.com/bounswe/bounswe2023group6/issues/265) | Emre Sin| 31.10.2023 | | 1hr/this week | |
-| Implement the Change Password Endpoint | [#266](https://github.com/bounswe/bounswe2023group6/issues/266) | Ahmet Kudu | 31.10.2023 | | 1hr/this week | |
+| Implement the Forgot Password Endpoint | [#265](https://github.com/bounswe/bounswe2023group6/issues/265) | Emre Sin| 31.10.2023 | | 1hr/this week | - |
+| Implement the Change Password Endpoint | [#266](https://github.com/bounswe/bounswe2023group6/issues/266) | Ahmet Kudu | 31.10.2023 | | 1hr/this week | - |
 |User Login/Logout Endpoints | [#267](https://github.com/bounswe/bounswe2023group6/issues/267) | Emre Türker - Ömer Bahadıroğlu | 31.10.2023 | [#288](https://github.com/bounswe/bounswe2023group6/pull/288) | 1hr/this week | 3hr |
 | Implement Mobile Login Page| [#268](https://github.com/bounswe/bounswe2023group6/issues/267)| Mustafa Küçük| 31.10.2023 | |1hr/this week | 3hr |
 | Implement Mobile Register Page| [#269](https://github.com/bounswe/bounswe2023group6/issues/268)| Mustafa Küçük| 31.10.2023 | |1hr/this week | 3hr |
 | Setup Frontend | [#270](https://github.com/bounswe/bounswe2023group6/issues/270)|Talip Akalın - Ayberk Erdem| 24.10.2023 | [#286](https://github.com/bounswe/bounswe2023group6/pull/286) |2hr | 2hr |
-| Implement Frontend Login Page| [#271](https://github.com/bounswe/bounswe2023group6/issues/271)| Talip Akalın - Beyzanur Bektan| 31.10.2023 || 1hr/this week | |
-| Implement Frontend Register Page| [#272](https://github.com/bounswe/bounswe2023group6/issues/272)| Hüseyin Çivi - Ayberk Erdem| 31.10.2023 || 1hr/this week | |
+| Implement Frontend Login Page| [#271](https://github.com/bounswe/bounswe2023group6/issues/271)| Talip Akalın - Beyzanur Bektan| 31.10.2023 || 1hr/this week | - |
+| Implement Frontend Register Page| [#272](https://github.com/bounswe/bounswe2023group6/issues/272)| Hüseyin Çivi - Ayberk Erdem| 31.10.2023 || 1hr/this week | - |
 | Branching and CI/CD configuration| [#273](https://github.com/bounswe/bounswe2023group6/issues/273) | Talip Akalın - Erkam Kavak - Mustafa Küçük| 31.10.2023 | |2hr | 1hr |
 
 
