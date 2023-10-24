@@ -14,7 +14,7 @@
 
 
 # Discussion Notes
-- We've decided to use Tailwind CSS for our frontend. This will allow us to build a customizable and responsive interface efficiently.
+- We've decided to use React and Tailwind CSS for our frontend. This will allow us to build a customizable and responsive interface efficiently.
 - We will integrate ESLint for linting and identifying problematic patterns in the code.
 - We will use Prettier to automatically format our code, ensuring consistent code style.
 - Talip Akalın established a basic project setup with a basic "Hello World" feature and some button as a starting point.
