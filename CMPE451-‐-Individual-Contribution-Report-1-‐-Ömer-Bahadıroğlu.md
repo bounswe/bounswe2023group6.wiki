@@ -28,15 +28,23 @@ Member: [Ömer Bahadıroğlu]
 
 
 - Management-related significant issues:
-  - [#345](https://github.com/your-repo/issues/345): Preparing a part of Milestone 1 Review: Summary of Project Status and Planned Changes.
-  - [#346](https://github.com/your-repo/issues/346): Preparing a part of Milestone 1 Review: Evaluation of Tools and Processes - Backend.
-  - [#261](https://github.com/your-repo/issues/261): Decide the Backend Implementation of the Character Page.
-  - [#240](https://github.com/your-repo/issues/240): Update the class diagram w.r.t. the changes in the requirements.
+  - [#345](https://github.com/bounswe/bounswe2023group6/issues/345): Preparing a part of Milestone 1 Review: Summary of Project Status and Planned Changes.
+  - [#346](https://github.com/bounswe/bounswe2023group6/issues/346): Preparing a part of Milestone 1 Review: Evaluation of Tools and Processes - Backend.
+  - [#261](https://github.com/bounswe/bounswe2023group6/issues/261): Decide the Backend Implementation of the Character Page.
+  - [#240](https://github.com/bounswe/bounswe2023group6/issues/240): Update the class diagram w.r.t. the changes in the requirements.
 
 - Pull requests:
-  - Created and merged pull requests for the implementation of test cases and endpoints.
+  - Created and merged pull requests for the implementation of backend generally.
   - Reviewed pull requests related to the backend structure and user authentication features.
-  - Resolved merge conflicts by prioritizing the project's coding standards and ensuring consistency across the codebase.
+  - There was no conflict in any of them
+  - My pull Requests:
+    - [273](https://github.com/bounswe/bounswe2023group6/pull/273): Backend folder structure initialized
+    - [288](https://github.com/bounswe/bounswe2023group6/pull/288): Backend/enhancement/login logout endpoints
+    - [290](https://github.com/bounswe/bounswe2023group6/pull/290): Example endpoints with all crud functionalities implemented
+  - Reviewed and merged pull requests:
+    - [278](https://github.com/bounswe/bounswe2023group6/pull/278): Backend/enhancement/registration endpoint
+    - [299](https://github.com/bounswe/bounswe2023group6/pull/299): Implemented the change password feature
+
 
 - Additional information:
   - I was the one to get the backend folder structure and layers started, which then became the base for all the backend development that followed.
