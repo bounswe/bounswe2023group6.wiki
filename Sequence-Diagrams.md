@@ -63,3 +63,7 @@ Sequence diagrams page is also avaliable [here](https://miro.com/app/board/uXjVM
 
 ## Create Tag
 <img width="442" alt="creatingTag" src="https://user-images.githubusercontent.com/59342830/230795481-a2ca79c9-4921-454a-b566-ff107833e169.png">
+
+## Game Page
+<img width="841" alt="Screenshot 2023-11-02 at 20 48 10" src="https://github.com/bounswe/bounswe2023group6/assets/17512057/394c2cae-8f9c-4e57-91c4-38460778fc38">
+
