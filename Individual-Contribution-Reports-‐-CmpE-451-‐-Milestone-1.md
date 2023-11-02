@@ -1,6 +1,6 @@
 ### Links to the Individual Contribution Reports
 
-* [Ahmet Kudu]
+* [Ahmet Kudu](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-Ahmet-Kudu)
 * [Beyzanur Bektan]
 * [Emre Sin]
 * [Emre Türker](https://github.com/bounswe/bounswe2023group6/wiki/Emre-T%C3%BCrker-%7C-Individual-Contribution-Page-%E2%80%90-Milestone-1)
