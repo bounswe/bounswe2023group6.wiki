@@ -6,6 +6,7 @@
 - Implement the Change Password Endpoint [#266](https://github.com/bounswe/bounswe2023group6/issues/266)
 
 **Management-related significant issues:**
+- Refactor the Requirements [#238](https://github.com/bounswe/bounswe2023group6/issues/238)
 - Update the class diagram w.r.t. the changes in the requirements [#240](https://github.com/bounswe/bounswe2023group6/issues/240)
 - Creating Meeting Notes #21 [#245](https://github.com/bounswe/bounswe2023group6/issues/245)
 - Five ideas for the gaming domain-specific [#246](https://github.com/bounswe/bounswe2023group6/issues/246)
