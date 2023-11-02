@@ -20,11 +20,11 @@ Member: [Ömer Bahadıroğlu]
 
 - Code-related significant issues:
 
-  - [#259](https://github.com/your-repo/issues/259): Learn Kotlin & Spring Boot framework for the back-end.
-  - [#254](https://github.com/your-repo/issues/254): Determine Backend Structure and Initialize the backend.
-  - [#277](https://github.com/your-repo/issues/277): Example Endpoint Implementation for Test Purposes.
-  - [#267](https://github.com/your-repo/issues/267): User Login/Logout Endpoints.
-  - [#317](https://github.com/your-repo/issues/317): Implement Test Cases for Access Service.
+  - [#259](https://github.com/bounswe/bounswe2023group6/issues/259): Learn Kotlin & Spring Boot framework for the back-end.
+  - [#254](https://github.com/bounswe/bounswe2023group6/issues/254): Determine Backend Structure and Initialize the backend.
+  - [#277](https://github.com/bounswe/bounswe2023group6/issues/277): Example Endpoint Implementation for Test Purposes.
+  - [#267](https://github.com/bounswe/bounswe2023group6/issues/267): User Login/Logout Endpoints.
+  - [#317](https://github.com/bounswe/bounswe2023group6/issues/317): Implement Test Cases for Access Service.
 
 
 - Management-related significant issues:
