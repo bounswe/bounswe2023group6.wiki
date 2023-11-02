@@ -1,11 +1,11 @@
-- Member: Ömer Huzeyfe Bahadıroğlu
-- Responsibilities:
+- **Member**: Ömer Huzeyfe Bahadıroğlu
+- **Responsibilities:**
   - Contributing to the initial setup and architectural decisions of the backend structure.
   - Implementing and testing backend services, with a focus on the access and authentication features.
   - Preparing a part of the Milestone 1 Review to ensure the project's progress and future plans are clearly documented and communicated.
   - Evaluating tools and processes to enhance backend development efficiency and maintainability.
   - Reviewing and giving feedbacks to the other team member for their works.
-- Main contributions:
+- **Main contributions:**
   - Dedicated time to learn Kotlin & Spring Boot framework to contribute effectively to the back-end development.
   - Contributed to the initial determination of the backend structure and participated in initializing the backend code repository.
   - Played a role in deciding the backend implementation details of the Character Page feature.
@@ -18,7 +18,7 @@
 
 
 
-- Code-related significant issues:
+- **Code-related significant issues:**
 
   - [#259](https://github.com/bounswe/bounswe2023group6/issues/259): Learn Kotlin & Spring Boot framework for the back-end.
   - [#254](https://github.com/bounswe/bounswe2023group6/issues/254): Determine Backend Structure and Initialize the backend.
@@ -27,13 +27,13 @@
   - [#317](https://github.com/bounswe/bounswe2023group6/issues/317): Implement Test Cases for Access Service.
 
 
-- Management-related significant issues:
+- **Management-related significant issues:**
   - [#345](https://github.com/bounswe/bounswe2023group6/issues/345): Preparing a part of Milestone 1 Review: Summary of Project Status and Planned Changes.
   - [#346](https://github.com/bounswe/bounswe2023group6/issues/346): Preparing a part of Milestone 1 Review: Evaluation of Tools and Processes - Backend.
   - [#261](https://github.com/bounswe/bounswe2023group6/issues/261): Decide the Backend Implementation of the Character Page.
   - [#240](https://github.com/bounswe/bounswe2023group6/issues/240): Update the class diagram w.r.t. the changes in the requirements.
 
-- Pull requests:
+- **Pull requests:**
   - Created and merged pull requests for the implementation of backend generally.
   - Reviewed pull requests related to the backend structure and user authentication features.
   - There was no conflict in any of them
@@ -46,7 +46,7 @@
     - [299](https://github.com/bounswe/bounswe2023group6/pull/299): Implemented the change password feature
 
 
-- Additional information:
+- **Additional information:**
   - I was the one to get the backend folder structure and layers started, which then became the base for all the backend development that followed.
   - Worked hand in hand with the rest of the team, helping them with their parts of the project and making sure everything worked together well.
   - Whenever I ran into problems with my work, I didn't hesitate to ask for help from my teammates. This not only helped me move forward but also helped us all work better together.
