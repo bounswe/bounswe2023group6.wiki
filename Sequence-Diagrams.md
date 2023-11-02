@@ -34,20 +34,11 @@ Sequence diagrams page is also avaliable [here](https://miro.com/app/board/uXjVM
 ## Edit LFG
 <img width="820" alt="updateLFG" src="https://user-images.githubusercontent.com/59342830/230795159-e66b3b4e-de18-40a6-a223-7619b46f8bda.png">
 
-## Create Event
-<img width="672" alt="createEvent" src="https://user-images.githubusercontent.com/59342830/230795092-f5b7b5e7-429d-486c-a261-f2cdcd3cb62b.png">
-
-## Edit Event
-<img width="991" alt="editEvent" src="https://user-images.githubusercontent.com/59342830/230795101-43bc6314-174f-446e-859f-bb2046860459.png">
-
 ## Upvote/Downvote Post
 <img width="548" alt="votePost" src="https://user-images.githubusercontent.com/59342830/230795116-d9359c53-e203-4d43-a98c-d298a306e2a4.png">
 
 ## Upvote/Downvote Comment
 <img width="547" alt="voteComment" src="https://user-images.githubusercontent.com/59342830/230795126-8026e751-2b8f-4e1a-a2d3-112fb0616866.png">
-
-## Participate Event
-<img width="537" alt="participatingEvent" src="https://user-images.githubusercontent.com/59342830/230795137-f8cc8c93-de2b-45fc-8050-30cdefae0b10.png">
 
 ## Join Group
 <img width="258" alt="Screen Shot 2023-04-09 at 23 38 26" src="https://user-images.githubusercontent.com/59342830/230795413-84396bca-ad9e-43e4-b6f6-de1c2e4d329c.png">
