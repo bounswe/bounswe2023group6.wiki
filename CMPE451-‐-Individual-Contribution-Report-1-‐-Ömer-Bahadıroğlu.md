@@ -1,4 +1,4 @@
-Member: [Ömer Bahadıroğlu]
+- Member: Ömer Huzeyfe Bahadıroğlu
 - Responsibilities:
   - Contributing to the initial setup and architectural decisions of the backend structure.
   - Implementing and testing backend services, with a focus on the access and authentication features.
