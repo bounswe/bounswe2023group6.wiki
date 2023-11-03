@@ -36,7 +36,11 @@
   - Reviewed pull requests related to the backend structure and user authentication features.
   - I have not come across with any conflicts since everyone worked on different parts of the project.
   - My pull Requests:
-    - [278](https://github.com/bounswe/bounswe2023group6/pull/278): Implementation of the Registration endpoint
-    - [296](https://github.com/bounswe/bounswe2023group6/pull/296): Implementation of the Swagger documentation
-    - [340](https://github.com/bounswe/bounswe2023group6/pull/340): Implementation of the User Controller and User Service
+    - [#278](https://github.com/bounswe/bounswe2023group6/pull/278): Implementation of the Registration endpoint
+    - [#296](https://github.com/bounswe/bounswe2023group6/pull/296): Implementation of the Swagger documentation
+    - [#340](https://github.com/bounswe/bounswe2023group6/pull/340): Implementation of the User Controller and User Service
+    - [#302](https://github.com/bounswe/bounswe2023group6/pull/302): Fix the request model
   - Reviewed and merged pull requests:
+    - [#273](https://github.com/bounswe/bounswe2023group6/pull/273): Review the initial backend structure
+    - [#290](https://github.com/bounswe/bounswe2023group6/pull/290): Review the example endpoints
+    - [#307](https://github.com/bounswe/bounswe2023group6/pull/307): Review the registration page created by the frontend team
