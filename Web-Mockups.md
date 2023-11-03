@@ -1,18 +1,18 @@
 ## Homepage
-![1](https://user-images.githubusercontent.com/123978913/230794785-2d383bf6-1887-43cc-b57a-480b6de149f7.jpg)
 
+<img width="665" alt="Screenshot 2023-11-03 at 16 52 12" src="https://github.com/bounswe/bounswe2023group6/assets/72529706/82ac98fe-ae66-47e8-ac65-438df6132359">
 
 
 ***
 
 ## Profile
 
-![2](https://user-images.githubusercontent.com/123978913/230794800-e026204b-68a2-4a3a-827d-8c8ef101168e.jpg)
+<img width="655" alt="Screenshot 2023-11-03 at 16 52 39" src="https://github.com/bounswe/bounswe2023group6/assets/72529706/5cae7245-54b7-41aa-8c9f-6bd781dac2b6">
 
 ***
 
 ## Edit Profile
-![3](https://user-images.githubusercontent.com/123978913/230794806-4c0b0c73-21ff-4004-ace8-50896d47f05b.jpg)
+<img width="652" alt="Screenshot 2023-11-03 at 16 53 01" src="https://github.com/bounswe/bounswe2023group6/assets/72529706/fb83d85b-811b-4795-83ee-a2e8cc66cf49">
 
 
 ***
@@ -20,39 +20,39 @@
 
 ## Forum Page
 
-![4](https://user-images.githubusercontent.com/123978913/230794809-e961179c-d924-47db-976b-9d665a1baecb.jpg)
+<img width="653" alt="Screenshot 2023-11-03 at 16 53 16" src="https://github.com/bounswe/bounswe2023group6/assets/72529706/39b4194e-28bf-4d3e-9e3f-bca3890606dc">
 
 ***
 
 ## Create Post
-![5](https://user-images.githubusercontent.com/123978913/230794813-1dfb9667-b397-491b-84ce-e18faf6923fb.jpg)
+<img width="654" alt="Screenshot 2023-11-03 at 16 53 34" src="https://github.com/bounswe/bounswe2023group6/assets/72529706/7a3d35b7-99b8-4cba-865b-a548443b2d81">
 
 
 ***
 
 
 ## View Post
-
-![6](https://user-images.githubusercontent.com/123978913/230794818-01def561-a518-48f3-bd35-f1b66fe854fc.jpg)
-
-***
-
-
-## Events Page
-![7](https://user-images.githubusercontent.com/123978913/230794820-4775841e-536b-456f-a07b-67e884f4dbce.jpg)
+<img width="650" alt="Screenshot 2023-11-03 at 16 53 56" src="https://github.com/bounswe/bounswe2023group6/assets/72529706/080c9f0f-522b-40ef-b933-7c4254c63b11">
 
 
 ***
 
 
-## Create Event
+## Game Page
+<img width="650" alt="Screenshot 2023-11-03 at 16 54 33" src="https://github.com/bounswe/bounswe2023group6/assets/72529706/868835a0-0eb3-4b89-8d3d-c9a9cff09d0d">
 
-![8](https://user-images.githubusercontent.com/123978913/230794826-8c9d273c-1db6-4cbf-93f9-a1f5c2d41ec3.jpg)
 
 ***
 
-## View Event
+
+## Create Game
+<img width="651" alt="Screenshot 2023-11-03 at 16 58 27" src="https://github.com/bounswe/bounswe2023group6/assets/72529706/181987de-42d5-4166-bacb-4849bc6a9bdd">
+
+***
+
+## View Game
 ![Group Finding (1)](https://user-images.githubusercontent.com/123978913/230974277-411d84fa-cfdb-4f5a-b3a8-4542cbe31c3d.png)
+<img width="649" alt="Screenshot 2023-11-03 at 16 58 55" src="https://github.com/bounswe/bounswe2023group6/assets/72529706/ec04e37c-8d27-4513-944a-b35ac3624fd1">
 
 ***
 
