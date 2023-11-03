@@ -51,7 +51,6 @@
 ***
 
 ## View Game
-![Group Finding (1)](https://user-images.githubusercontent.com/123978913/230974277-411d84fa-cfdb-4f5a-b3a8-4542cbe31c3d.png)
 <img width="649" alt="Screenshot 2023-11-03 at 16 58 55" src="https://github.com/bounswe/bounswe2023group6/assets/72529706/ec04e37c-8d27-4513-944a-b35ac3624fd1">
 
 ***
