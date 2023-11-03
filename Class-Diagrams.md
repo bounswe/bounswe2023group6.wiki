@@ -1,2 +1,4 @@
 The diagram can also be accessed [here](https://miro.com/app/board/uXjVMVwkHtM=/)
-![Class-Diagram](https://user-images.githubusercontent.com/70749779/230793436-91fcbda5-4cac-4100-a39f-bfda8cd09ee7.jpg)
+
+![Class Diagram (1)](https://github.com/bounswe/bounswe2023group6/assets/74266381/a7f093c1-6a15-482d-8693-a569caa4b35f)
+
