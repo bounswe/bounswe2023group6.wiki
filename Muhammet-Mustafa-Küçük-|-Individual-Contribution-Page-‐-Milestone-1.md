@@ -31,7 +31,7 @@
 
 - **Pull requests:**
   - Created and merged pull requests for the implementation of continous development.
-  - Reviewed pull requests related to the backend structure and user authentication features.
+  - Reviewed pull requests related to the github actions.
   - I haven't encountered any conflicts as each team member focused on distinct aspects of the project.
   - My pull Requests:
     - [#318](https://github.com/bounswe/bounswe2023group6/pull/318): Github Actions added
