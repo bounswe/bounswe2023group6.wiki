@@ -13,15 +13,27 @@ Starting from the beginning of this semester, we've worked on to initiate the de
 #### Code-related Significant Issues
 (Significant ones only.)
 
-- [Setup Frontend](https://github.com/bounswe/bounswe2023group6/issues/270) - Upon picking ReactJS + Tailwind combination for the frontend, I set it up.
-- TODO.
+- **Implement Logout Template** [[#330](https://github.com/bounswe/bounswe2023group6/issues/330)]
+  - Our logout flow was weak and it had to be improved.
+- **Endpoint Configuration in Frontend** [[#319](https://github.com/bounswe/bounswe2023group6/issues/319)]
+  - We initially used some mocks for our authentication process. These mocks had to be replaced by actual endpoints that are provided by our backend.
+- **Improve Styling** [[#308](https://github.com/bounswe/bounswe2023group6/issues/308)]
+  - There had to be some changes on our homepage as its color design showed some opportunities to improve.
+- **Update Frontend Readme** [[#287](https://github.com/bounswe/bounswe2023group6/issues/287)]
+  - Initiated, tracked, and closed the issue related to our readme.
+- **Setup Frontend** [[#270](https://github.com/bounswe/bounswe2023group6/issues/270)]
+  - Upon picking ReactJS + Tailwind combination for the frontend, I set it up.
+
 
 #### Management-related Significant Issues
 (Significant ones only.)
 
-- [Forming the project plan](https://github.com/bounswe/bounswe2023group6/issues/264) - In one of our meetings, I've built the templates for navigating through the project plan on Github.
-- [Edit issue labels for teaming](https://github.com/bounswe/bounswe2023group6/issues/257) - Edited issue labels for better teaming & management.
-- [Learn React for the front-end](https://github.com/bounswe/bounswe2023group6/issues/256) - Along with providing resources for the team, I also held a session to understand the details of frontend development better with my team.
+- **Forming the Project Plan** [[#264](https://github.com/bounswe/bounswe2023group6/issues/264)]
+  - In one of our meetings, I've built the templates for navigating through the project plan on Github.
+- **Edit Issue Labels for Teaming** [[#257](https://github.com/bounswe/bounswe2023group6/issues/257)]
+  - Edited issue labels for better teaming & management.
+- **Learn React Framework for the Front-End** [[#256](https://github.com/bounswe/bounswe2023group6/issues/256)]
+  - Along with providing resources for the team, I also held a session to understand the details of frontend development better with my team.
 
 
 ## Pull Requests
