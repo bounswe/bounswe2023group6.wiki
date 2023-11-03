@@ -1,25 +1,25 @@
 [Edited MockUps](https://www.canva.com/design/DAFdqmB816E/r1846X4h0OgaGwsCK54EsQ/edit)
 
 ## Homepage
-![1](https://user-images.githubusercontent.com/123978913/230794301-b72f4a81-38be-4ae6-a47c-11ea49af3559.jpg)
+![1](https://github.com/bounswe/bounswe2023group6/assets/56885279/3cde122d-707c-4fe9-b2be-77f40a8b949d)
 
 ***
 
 
 ## Profile
-![2](https://user-images.githubusercontent.com/123978913/230794315-8a2ef39d-defc-43dc-9424-b6afb29ff43d.jpg)
+![Create Post (1)](https://github.com/bounswe/bounswe2023group6/assets/56885279/bd2f9537-af46-4f9c-98e9-44a1eb0b006a)
 
 ***
 
 
 ## Edit Profile
-![3](https://user-images.githubusercontent.com/123978913/230794332-359c3d0d-84bc-4321-96c0-7f13947d2823.jpg)
+![Create Post (2)](https://github.com/bounswe/bounswe2023group6/assets/56885279/dc5d76d2-09ad-4d72-89f0-272c4fe0c28c)
 
 ***
 
 
 ## Forum Page
-![4](https://user-images.githubusercontent.com/123978913/230794344-f04cf5d0-da32-4859-bbdb-eab86792ab65.jpg)
+![4](https://github.com/bounswe/bounswe2023group6/assets/56885279/f00f55bd-40cd-4bf4-b3b7-44c566a0068e)
 
 ***
 
@@ -31,28 +31,30 @@
 
 
 ## View Post
-![6](https://user-images.githubusercontent.com/123978913/230794367-a2c4a072-3ab3-4458-ac19-3c6d70c32a5d.jpg)
+![Create Post (4)](https://github.com/bounswe/bounswe2023group6/assets/56885279/db391518-caf6-4dcd-adbc-d8052aab4ab6)
 
-***
-
-
-## Events Page
-![7](https://user-images.githubusercontent.com/123978913/230794374-4a76623d-bcee-42df-9548-b92e3ed29d3a.jpg)
 
 
 ***
 
 
-## Create Event
-![8](https://user-images.githubusercontent.com/123978913/230794376-a3811cff-b5c1-4e42-b198-cabdbc03d886.jpg)
+## Games Page
+
+![8](https://github.com/bounswe/bounswe2023group6/assets/56885279/0b338129-7dd7-49e1-b149-28bb6e848e43)
+
+
+***
+
+
+## Create Game Page
+![9](https://github.com/bounswe/bounswe2023group6/assets/56885279/2143d755-315e-485b-8695-0810daf9707f)
 
 ***
 
 
 
-## View Event
-![10 Orta](https://user-images.githubusercontent.com/123978913/230973879-45f73e0e-3c10-4c6b-9c74-f590029f12c8.png)
-![11 Orta](https://user-images.githubusercontent.com/123978913/230973885-67e57369-7565-43c5-ae1d-6f957d732687.png)
+## View Game page
+![10](https://github.com/bounswe/bounswe2023group6/assets/56885279/524c5e35-88b1-4135-bb42-1af7f5ce842c)
 
 
 
