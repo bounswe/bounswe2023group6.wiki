@@ -2,6 +2,16 @@
 
 **Responsibilities:** While attending in-person lessons, I actively support my teammates in project contributions. I leverage my experience as a software developer to provide valuable insights during our meetings. Moreover, I take a proactive role in task planning and allocation to ensure the successful project delivery. 
 
+**Main contributions:**
+  - Learning React framework to contribute and develop for the front-end of the project.
+  - Implemented HomePage functionality allowing users to interact the project.
+  - Implemented sidebar and topbar for all project pages.
+  - Researching different types of flows and methodologies to implement HomePage.
+  - Informing my teammates about the flow and helping other team members in the project.
+  - Writing ReadMe for front-end.
+  - Updated and refined the Project Plan.
+  - Attended meetings and took a part in task distribution.
+
 **Code-related significant issues:**
 - Implement home page template  [#284](https://github.com/bounswe/bounswe2023group6/issues/284)
 
