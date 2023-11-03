@@ -11,11 +11,7 @@
 - Create folder structure template for mobile [#252](https://github.com/bounswe/bounswe2023group6/issues/252)
 - Learn Flutter framework for the mobile [#258](https://github.com/bounswe/bounswe2023group6/issues/258)
 - [Mobile] Implementing base classes (1) [#276](https://github.com/bounswe/bounswe2023group6/issues/276)
-- Learn Kotlin & Spring Boot framework for the back-end [#259](https://github.com/bounswe/bounswe2023group6/issues/259)
-- Writing the determined Game Page fields into the requirements [#262](https://github.com/bounswe/bounswe2023group6/issues/262)
-- Preparing a Milestone Presentation to the Customer [#297](https://github.com/bounswe/bounswe2023group6/issues/297)
-- Preparing a part of Milestone 1 Review: Summary of the Customer Feedback and Reflections [#347](https://github.com/bounswe/bounswe2023group6/issues/347)
-- Preparing a part of Milestone 1 Review: The Requirements Addressed in Milestone [#349](https://github.com/bounswe/bounswe2023group6/issues/349)
+- [Mobile] Implementing base classes (2) [#280](https://github.com/bounswe/bounswe2023group6/issues/280)
 
 **Pull requests:**
 - (Created) Implement login forgot page [#310](https://github.com/bounswe/bounswe2023group6/pull/310)
