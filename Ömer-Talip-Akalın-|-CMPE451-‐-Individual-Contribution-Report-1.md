@@ -41,4 +41,4 @@ Starting from the beginning of this semester, we've worked on to initiate the de
 
 
 ## Additional Information
-I made the presentation for the frontend during for the customer.
+I made the presentation for the frontend to the customer.
