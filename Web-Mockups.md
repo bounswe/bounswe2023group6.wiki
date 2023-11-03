@@ -57,20 +57,20 @@
 
 
 ## Groups Page
-![10](https://user-images.githubusercontent.com/123978913/230794854-e1e3778b-e413-49e5-a0eb-c2b6742447d2.jpg)
+<img width="650" alt="Screenshot 2023-11-03 at 17 04 44" src="https://github.com/bounswe/bounswe2023group6/assets/72529706/4b40cdc3-4c6c-4034-87bf-9d38d9bfcc2a">
 
 
 ***
 
 
 ## Create Group Finding Post
-![11](https://user-images.githubusercontent.com/123978913/230794861-b1fa1113-07fe-44a3-b8a1-fecc7b46c372.jpg)
+<img width="649" alt="Screenshot 2023-11-03 at 17 04 59" src="https://github.com/bounswe/bounswe2023group6/assets/72529706/35d0e52e-4fb2-4f6c-b0e3-bb0643d2d1af">
 
 
 ***
 
 ## View Group Finding Post
-![12](https://user-images.githubusercontent.com/123978913/230794867-b82c3d35-8a13-4936-872c-68641332d50d.jpg)
+<img width="657" alt="Screenshot 2023-11-03 at 17 06 04" src="https://github.com/bounswe/bounswe2023group6/assets/72529706/1c3d2c9b-5610-4e59-a1ca-483df8f918ce">
 
 
 ***
