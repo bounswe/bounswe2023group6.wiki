@@ -30,8 +30,8 @@
 ## 📲 Scenarios and Mockups
 
 * Scenarios
-   - [Create Game Mobile](https://github.com/bounswe/bounswe2023group6/wiki/Scenario-about-Creating-Event-on-Mobile)
-   - [Create Game Web](https://github.com/bounswe/bounswe2023group6/wiki/Create-Event-Scenario)
+   - [Create Game Mobile](https://github.com/bounswe/bounswe2023group6/wiki/Scenario-about-Creating-Game-on-Mobile)
+   - [Create Game Web](https://github.com/bounswe/bounswe2023group6/wiki/Create-Game-Scenario)
    - [Create Post Mobile](https://github.com/bounswe/bounswe2023group6/wiki/Create-Forum-Post-Scenario)
    - [Join Group Web](https://github.com/bounswe/bounswe2023group6/wiki/Scenario-About-Joining-a-Group)
 * Mockups
