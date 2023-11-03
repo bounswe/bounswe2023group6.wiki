@@ -10,7 +10,7 @@ Starting from the beginning of this semester, we've worked on to initiate the de
 - Setting up the frontend stack.
 - Writing/reviewing codes and suggesting bug fixes for each team (along with dockerization).
 
-#### Code-related Significant Issues
+### Code-related Significant Issues
 (Significant ones only.)
 
 - **Implement Logout Template** [[#330](https://github.com/bounswe/bounswe2023group6/issues/330)]
@@ -25,7 +25,7 @@ Starting from the beginning of this semester, we've worked on to initiate the de
   - Upon picking ReactJS + Tailwind combination for the frontend, I set it up.
 
 
-#### Management-related Significant Issues
+### Management-related Significant Issues
 (Significant ones only.)
 
 - **Forming the Project Plan** [[#264](https://github.com/bounswe/bounswe2023group6/issues/264)]
@@ -37,8 +37,44 @@ Starting from the beginning of this semester, we've worked on to initiate the de
 
 
 ## Pull Requests
-- TODO.
 
+### Opened
+- 0.1.0 pre-release alpha [[#343](https://github.com/bounswe/bounswe2023group6/issues/343)]
+  - Milestone for the initial pre-release of the application.
+- Fix picture bug [[#341](https://github.com/bounswe/bounswe2023group6/issues/341)]
+  - Addressed a bug related to displaying pictures in the application.
+- Frontend/enhancement/game page template [[#338](https://github.com/bounswe/bounswe2023group6/issues/338)]
+  - Introduced a template for game pages.
+- Frontend/enhancement/refactor [[#337](https://github.com/bounswe/bounswe2023group6/issues/337)]
+  - Refactoring done for frontend improvements.
+- Fix reset password [[#336](https://github.com/bounswe/bounswe2023group6/issues/336)]
+  - Resolved issues related to the password reset functionality.
+- Refactor pages [[#335](https://github.com/bounswe/bounswe2023group6/issues/335)]
+  - Refactoring of various pages for better user experience.
+- Implement logout + refactor change password [[#333](https://github.com/bounswe/bounswe2023group6/issues/333)]
+  - Implemented the logout feature and refactored the change password functionality.
+- Frontend/enhancement/config 319 [[#329](https://github.com/bounswe/bounswe2023group6/issues/329)]
+  - Configuration enhancements for frontend.
+- Implement signup/register page [[#307](https://github.com/bounswe/bounswe2023group6/issues/307)]
+  - Implemented the signup and registration page for new users.
+- Setup Frontend [[#286](https://github.com/bounswe/bounswe2023group6/issues/286)]
+  - Initial setup for the frontend using ReactJS and Tailwind.
+
+
+### Reviewed 
+- [BE] docker build and run instructions [[#344](https://github.com/bounswe/bounswe2023group6/issues/344)]
+  - Provided instructions for building and running the backend using Docker.
+- Readme is added [[#332](https://github.com/bounswe/bounswe2023group6/issues/332)]
+  - Introduced a comprehensive README for the project.
+- Manuel trigger enabled for backend/frontend [[#328](https://github.com/bounswe/bounswe2023group6/issues/328)]
+  - Enabled manual triggering capabilities for both backend and frontend deployments.
+- Frontend home page [[#311](https://github.com/bounswe/bounswe2023group6/issues/311)]
+  - Designed and implemented the homepage for the frontend.
+- Login first template [[#305](https://github.com/bounswe/bounswe2023group6/issues/305)]
+  - Developed the initial template for the login page.
+- Frontend forgot password page #283 [[#304](https://github.com/bounswe/bounswe2023group6/issues/304)]
+  - Implemented the forgot password functionality and associated page for the frontend.
 
 ## Additional Information
 I made the presentation for the frontend to the customer.
+I also occasionally helped my teammates to fix their git-related issues such as removing commits, fixing merge conflicts, and etc.
