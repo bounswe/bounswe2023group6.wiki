@@ -37,7 +37,7 @@
 | Separating validation and convertion into different layers in services | [#293](https://github.com/bounswe/bounswe2023group6/issues/293) | Erkam Kavak | 31.10.2023 | 2hr |
 | Implement forgot and reset password page | [#294](https://github.com/bounswe/bounswe2023group6/issues/294) | Umut Demir | 31.10.2023 | 2hr |
 | Preparing a Milestone Presentation to the Customer | [#297](https://github.com/bounswe/bounswe2023group6/issues/297) | Team | 31.10.2023 | 2hr |
-| Determining proper components for the UI | [#356](https://github.com/bounswe/bounswe2023group6/issues/356) | Frontend Team | 08.11.2023 | 2hr |
+| Determining proper components for the UI | [#356](https://github.com/bounswe/bounswe2023group6/issues/356) | All Frontend Team | 08.11.2023 | 2hr |
 | Modifying sidebar logic & editing headers and footers | [#357](https://github.com/bounswe/bounswe2023group6/issues/357) | Halis Ayberk Erdem | 21.11.2023 | 2hr |
 | Creating profile page for front-end  | [#358](https://github.com/bounswe/bounswe2023group6/issues/358) | Hüseyin Çivi | 21.11.2023 | 3hr |
 | Editing Game Page | [#359](https://github.com/bounswe/bounswe2023group6/issues/359) | Beyzanur Bektan | 28.11.2023 | 3hr |
