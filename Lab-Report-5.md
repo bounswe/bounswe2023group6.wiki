@@ -70,7 +70,7 @@
 | Creating profile page for front-end  | [#358](https://github.com/bounswe/bounswe2023group6/issues/358) | Hüseyin Çivi | 21.11.2023 | 3hr |
 | Editing Game Page | [#359](https://github.com/bounswe/bounswe2023group6/issues/359) | Beyzanur Bektan | 28.11.2023 | 3hr |
 | Home Page Styling | [#360](https://github.com/bounswe/bounswe2023group6/issues/360) | Ömer Talip Akalın | 21.11.2023 | 3hr |
-| Modifying Login/Register Pages | [#361](https://github.com/bounswe/bounswe2023group6/issues/361) | All Frontend Team | 14.11.2023 | 3hr |
+| Modifying Login/Register Pages | [#361](https://github.com/bounswe/bounswe2023group6/issues/361) | Melih Portakal | 14.11.2023 | 3hr |
 | Editing Images on the Homepage | [#362](https://github.com/bounswe/bounswe2023group6/issues/362) | Beyza Bektan | 14.11.2023 | 3hr |
 | [Mobile] Profile Page initial implementation | [#363](https://github.com/bounswe/bounswe2023group6/issues/363) | Erkam Kavak | 14.11.2023 | 4hr |
 | [Backend] Changing in the registration - Milestone 1 Feedback | [#364](https://github.com/bounswe/bounswe2023group6/issues/364) | Emre Türker | 14.11.2023 | 2hr |
