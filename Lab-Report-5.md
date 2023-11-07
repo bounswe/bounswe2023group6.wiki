@@ -75,7 +75,8 @@
 | [Mobile] Profile Page initial implementation | [#363](https://github.com/bounswe/bounswe2023group6/issues/363) | Erkam Kavak | 14.11.2023 | 4hr |
 | [Backend] Changing in the registration - Milestone 1 Feedback | [#364](https://github.com/bounswe/bounswe2023group6/issues/364) | Emre Türker | 14.11.2023 | 2hr |
 | [Backend] Changing the location of uploading an image - Milestone 1 Feedback | [#365](https://github.com/bounswe/bounswe2023group6/issues/365) | Emre Türker | 14.11.2023 | 2hr |
-| [Backend] Doing a task sharing for implementing the profile page | [#366](https://github.com/bounswe/bounswe2023group6/issues/366) | All Backend Team | 12.11.2023 | 2hr |
+| [Mobile] Profile Photo Update Page implementation | [#366](https://github.com/bounswe/bounswe2023group6/issues/366) | Mustafa Küçük | 14.11.2023 | 2hr |
+| [Backend] Doing a task sharing for implementing the profile page | [#367](https://github.com/bounswe/bounswe2023group6/issues/367) | All Backend Team | 12.11.2023 | 2hr |
 | [Backend] Adding the Flyway package | [#368](https://github.com/bounswe/bounswe2023group6/issues/368) | Ahmet Kudu | 14.11.2023 | 4hr |
 | [Backend] Adding the CORS package | [#369](https://github.com/bounswe/bounswe2023group6/issues/369) | Ahmet Kudu | 14.11.2023 | 4hr |
 
