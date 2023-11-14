@@ -5,19 +5,35 @@
 **Date:** 14.11.2023
 
 ## Progress Summary
-**This week** focused on making decisions to make our project domain-specific. We divided our teams for the back-end, the front-end, and the mobile. We decided on the main technologies that will be used. We couldn't make updates to the class diagram and the use case diagram. **Our objective for the following week** will be to updating requirements, use case, class and sequence diagrams. Also, learning technologies that we will use.
+**This week** focused on developing user interfaces about our project. In mobile and frontend, we implemented profile page and update our home page with respect to our mockups. In addition, we improved our UIs in order to make them similar to mockups:
+- Update profile page.
+- Update wiki page.
+- Start to implement gamepage on frontend and backend.
+- Start to implement cors and database migration configurations.
+- Update the logic about saving pages on database.
+
+**Our objective for the following week** will be to developing gamepage, forum page and post page. In addition implementing profile and gamepage-related endpoints.
 
 ## What was planned for the week? How did it go?
 
 | Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration | 
 | -------- | ----- | -------- | --- | --- | --- | --- |
-| Refactor the requirements | [#238](https://github.com/bounswe/bounswe2023group6/issues/238) | Team | 05.10.2023 | | 5hr | 2hr| 
-| Update the use case diagram w.r.t. the changes in the requirements | [#239](https://github.com/bounswe/bounswe2023group6/issues/239) | Team  | 06.10.2023 | | 2hr | | 
-| Update the class diagram w.r.t. the changes in the requirements | [#240](https://github.com/bounswe/bounswe2023group6/issues/240) | Team  | 06.10.2023 |  | 2hr | | 
-| Update the sequence diagram w.r.t. the changes in the requirements | [#241](https://github.com/bounswe/bounswe2023group6/issues/241) | Team | 06.10.2023 | | 2hr | | 
-| Decide on what technologies are going to be used for the front-end | [#242](https://github.com/bounswe/bounswe2023group6/issues/242) | Front-Team | 06.10.2023 | | 1hr | 0.5hr | |
-| Decide on what technologies are going to be used for the mobile | [#243](https://github.com/bounswe/bounswe2023group6/issues/243) | Mobile-Team | 06.10.2023 | |1hr | 0.5hr| |
-| Decide on what technologies are going to be used for the back-end | [#244](https://github.com/bounswe/bounswe2023group6/issues/244) | Back-Team | 06.10.2023 | |1hr | 0.5hr| |
+| Determining proper components for the UI | [#356](https://github.com/bounswe/bounswe2023group6/issues/356) | All Frontend Team | 08.11.2023 | | 2hr | 1hr |
+| Modifying sidebar logic & editing headers and footers | [#357](https://github.com/bounswe/bounswe2023group6/issues/357) | Halis Ayberk Erdem | 21.11.2023 | | 2hr | 2hr |
+| Creating profile page for front-end  | [#358](https://github.com/bounswe/bounswe2023group6/issues/358) | Hüseyin Çivi | 21.11.2023 | | 3hr | 3hr|
+| Editing Game Page | [#359](https://github.com/bounswe/bounswe2023group6/issues/359) | Beyzanur Bektan | 28.11.2023 | | 3hr | 3hr|
+| Home Page Styling | [#360](https://github.com/bounswe/bounswe2023group6/issues/360) | Ömer Talip Akalın | 21.11.2023 | | 3hr |  |
+| Modifying Login/Register Pages | [#361](https://github.com/bounswe/bounswe2023group6/issues/361) | Melih Portakal | 14.11.2023 | | 3hr | 3hr |
+| Editing Images on the Homepage | [#362](https://github.com/bounswe/bounswe2023group6/issues/362) | Beyza Bektan | 14.11.2023 | | 3hr | 2hr |
+| [Mobile] Profile Page initial implementation | [#363](https://github.com/bounswe/bounswe2023group6/issues/363) | Erkam Kavak | 14.11.2023 | | 4hr | 5hr  |
+| [Backend] Changing in the registration - Milestone 1 Feedback | [#364](https://github.com/bounswe/bounswe2023group6/issues/364) | Emre Türker | 14.11.2023 | | 2hr |
+| [Backend] Changing the location of uploading an image - Milestone 1 Feedback | [#365](https://github.com/bounswe/bounswe2023group6/issues/365) | Emre Türker | 14.11.2023 | | 2hr |
+| [Mobile] Profile Photo Update Page implementation | [#366](https://github.com/bounswe/bounswe2023group6/issues/366) | Mustafa Küçük | 14.11.2023 | | 2hr | 3hr |
+| [Backend] Doing a task sharing for implementing the profile page | [#367](https://github.com/bounswe/bounswe2023group6/issues/367) | All Backend Team | 12.11.2023 | | 2hr |
+| [Backend] Adding the Flyway package | [#368](https://github.com/bounswe/bounswe2023group6/issues/368) | Ahmet Kudu | 14.11.2023 | | 4hr |
+| [Backend] Adding the CORS package | [#369](https://github.com/bounswe/bounswe2023group6/issues/369) | Ahmet Kudu | 14.11.2023 | | 4hr |
+| [Mobile] Update Wiki Page | [#377](https://github.com/bounswe/bounswe2023group6/issues/377) | Umut Demir | 14.11.2023 |[#380](https://github.com/bounswe/bounswe2023group6/pull/380)|  4hr | 3hr |
+| [Mobile] Update Navigation Bar  | [#374](https://github.com/bounswe/bounswe2023group6/issues/374) | Umut Demir | 14.11.2023 | [#381](https://github.com/bounswe/bounswe2023group6/pull/381) | 4hr | 2hr|
 
 
 ## Completed tasks that were not planned for the week
@@ -33,14 +49,7 @@
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Deciding the design of the game page | [#249](https://github.com/bounswe/bounswe2023group6/issues/249) | Team | 17.10.2023 | 2hr |
-| Refactor the requirements | [#238](https://github.com/bounswe/bounswe2023group6/issues/238) | Team | 24.10.2023 | 2hr/week|
-| Update the use case diagram w.r.t. the changes in the requirements | [#239](https://github.com/bounswe/bounswe2023group6/issues/239) | Team | 24.10.2023 | 2hr/week |
-| Update the class diagram w.r.t. the changes in the requirements | [#240](https://github.com/bounswe/bounswe2023group6/issues/240) | Team | 24.10.2023 | 2hr/week |
-| Update the sequence diagram w.r.t. the changes in the requirements | [#241](https://github.com/bounswe/bounswe2023group6/issues/241) | Team | 24.10.2023 | 2hr/week |
-| Learn React framework for the front-end | [#242](https://github.com/bounswe/bounswe2023group6/issues/242) | Frontend-Team | 31.10.2023 |2hr/week | 
-| Learn Flutter framework to be used for the mobile | [#243](https://github.com/bounswe/bounswe2023group6/issues/243) | Mobile-Team | 31.10.2023 |2hr/week | 
-| Learn Spring Boot framework for the back-end | [#244](https://github.com/bounswe/bounswe2023group6/issues/244) | Backend-Team | 31.10.2023 |2hr/week | 
+
 
 
 ## Participants
@@ -52,7 +61,7 @@
 - Hüseyin Çivi
 - Muhammet Mustafa Küçük
 - Ömer Bahadıroğlu
-- Ömer Talip Akalın
+- Emre Sin
 - Süleyman Melih Portakal
 - Umut Demir
 
