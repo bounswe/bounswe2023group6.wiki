@@ -29,6 +29,11 @@
 | [Mobile] Profile Photo Update Page implementation | [#366](https://github.com/bounswe/bounswe2023group6/issues/366) | Mustafa Küçük | 14.11.2023 | | 2hr | 3hr |
 | [Mobile] Update Wiki Page | [#377](https://github.com/bounswe/bounswe2023group6/issues/377) | Umut Demir | 14.11.2023 |[#380](https://github.com/bounswe/bounswe2023group6/pull/380)|  4hr | 3hr |
 | [Mobile] Update Navigation Bar  | [#374](https://github.com/bounswe/bounswe2023group6/issues/374) | Umut Demir | 14.11.2023 | [#381](https://github.com/bounswe/bounswe2023group6/pull/381) | 4hr | 2hr|
+| [Backend] Changing in the registration - Milestone 1 Feedback | [#364](https://github.com/bounswe/bounswe2023group6/issues/364) | Emre Türker | 14.11.2023 |  | 2hr | - |
+| [Backend] Changing the location of uploading an image - Milestone 1 Feedback | [#365](https://github.com/bounswe/bounswe2023group6/issues/365) | Emre Türker | 14.11.2023 |  | 2hr | - |
+| [Backend] Doing a task sharing for implementing the profile page | [#367](https://github.com/bounswe/bounswe2023group6/issues/367) | All Backend Team | 12.11.2023 |  | 2hr | - |
+| [Backend] Adding the Flyway package | [#368](https://github.com/bounswe/bounswe2023group6/issues/368) | Ahmet Kudu | 14.11.2023 |  | 4hr | - |
+| [Backend] Adding the CORS package | [#369](https://github.com/bounswe/bounswe2023group6/issues/369) | Ahmet Kudu | 14.11.2023 |  | 4hr | - |
 
 
 ## Completed tasks that were not planned for the week
@@ -40,6 +45,24 @@
 ## Planned vs. Actual
 
 ## Important UI/UX Features For Our Project
+
+### Two features that would be nice to have 
+
+**Feature 1: Dark Mode**
+
+  - **Description:** Introduce a dark mode option for the platform's interface, allowing users to switch between a light and dark color scheme.
+
+  - **UI Component:** Include a toggle switch in the user settings or as a quick-access button on the platform's main interface to enable/disable dark mode.
+
+  - **UX Benefit:** Dark mode provides users with an alternative visual style that can be less straining on the eyes, especially in low-light environments. It enhances user comfort and accessibility, catering to a diverse user base with different preferences.
+
+**Feature 2: Real-time Notifications**
+
+  - **Description:** Implement real-time notifications to keep users informed about activities related to their profile, posts, or interactions within the platform.
+
+  - **UI Component:** Integrate a notification icon or panel that displays the number of new notifications. Include a dropdown or modal to show detailed information about each notification.
+
+  - **UX Benefit:** Real-time notifications improve user engagement by instantly notifying users about relevant activities, such as new followers, comments on their posts, or group invitations. This feature enhances the sense of community and ensures that users stay up-to-date with their platform interactions.
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
