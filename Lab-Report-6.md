@@ -21,10 +21,10 @@
 | Determining proper components for the UI | [#356](https://github.com/bounswe/bounswe2023group6/issues/356) | All Frontend Team | 08.11.2023 | | 2hr | 1hr |
 | Modifying sidebar logic & editing headers and footers | [#357](https://github.com/bounswe/bounswe2023group6/issues/357) | Halis Ayberk Erdem | 21.11.2023 | | 2hr | 2hr |
 | Creating profile page for front-end  | [#358](https://github.com/bounswe/bounswe2023group6/issues/358) | Hüseyin Çivi | 21.11.2023 | | 3hr | 3hr|
-| Editing Game Page | [#359](https://github.com/bounswe/bounswe2023group6/issues/359) | Beyzanur Bektan | 28.11.2023 | | 3hr | 3hr|
+| Editing Game Page | [#359](https://github.com/bounswe/bounswe2023group6/issues/359) | Beyzanur Bektan | 28.11.2023 | [#378](https://github.com/bounswe/bounswe2023group6/pull/378) | 3hr | 3hr|
 | Home Page Styling | [#360](https://github.com/bounswe/bounswe2023group6/issues/360) | Ömer Talip Akalın | 21.11.2023 | | 3hr |  |
 | Modifying Login/Register Pages | [#361](https://github.com/bounswe/bounswe2023group6/issues/361) | Melih Portakal | 14.11.2023 | | 3hr | 3hr |
-| Editing Images on the Homepage | [#362](https://github.com/bounswe/bounswe2023group6/issues/362) | Beyza Bektan | 14.11.2023 | | 3hr | 2hr |
+| Editing Images on the Homepage | [#362](https://github.com/bounswe/bounswe2023group6/issues/362) | Beyzanur Bektan | 14.11.2023 | [#372](https://github.com/bounswe/bounswe2023group6/pull/372) | 3hr | 2hr |
 | [Mobile] Profile Page initial implementation | [#363](https://github.com/bounswe/bounswe2023group6/issues/363) | Erkam Kavak | 14.11.2023 | [#371](https://github.com/bounswe/bounswe2023group6/pull/371) [#373](https://github.com/bounswe/bounswe2023group6/pull/373) | 4hr | 5hr  |
 | [Mobile] Profile Photo Update Page implementation | [#366](https://github.com/bounswe/bounswe2023group6/issues/366) | Mustafa Küçük | 14.11.2023 | | 2hr | 3hr |
 | [Mobile] Update Wiki Page | [#377](https://github.com/bounswe/bounswe2023group6/issues/377) | Umut Demir | 14.11.2023 |[#380](https://github.com/bounswe/bounswe2023group6/pull/380)|  4hr | 3hr |
