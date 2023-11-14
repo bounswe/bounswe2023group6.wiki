@@ -25,7 +25,7 @@
 | Home Page Styling | [#360](https://github.com/bounswe/bounswe2023group6/issues/360) | Ömer Talip Akalın | 21.11.2023 | | 3hr |  |
 | Modifying Login/Register Pages | [#361](https://github.com/bounswe/bounswe2023group6/issues/361) | Melih Portakal | 14.11.2023 | | 3hr | 3hr |
 | Editing Images on the Homepage | [#362](https://github.com/bounswe/bounswe2023group6/issues/362) | Beyza Bektan | 14.11.2023 | | 3hr | 2hr |
-| [Mobile] Profile Page initial implementation | [#363](https://github.com/bounswe/bounswe2023group6/issues/363) | Erkam Kavak | 14.11.2023 | | 4hr | 5hr  |
+| [Mobile] Profile Page initial implementation | [#363](https://github.com/bounswe/bounswe2023group6/issues/363) | Erkam Kavak | 14.11.2023 | [#371](https://github.com/bounswe/bounswe2023group6/pull/371) [#373](https://github.com/bounswe/bounswe2023group6/pull/373) | 4hr | 5hr  |
 | [Mobile] Profile Photo Update Page implementation | [#366](https://github.com/bounswe/bounswe2023group6/issues/366) | Mustafa Küçük | 14.11.2023 | | 2hr | 3hr |
 | [Mobile] Update Wiki Page | [#377](https://github.com/bounswe/bounswe2023group6/issues/377) | Umut Demir | 14.11.2023 |[#380](https://github.com/bounswe/bounswe2023group6/pull/380)|  4hr | 3hr |
 | [Mobile] Update Navigation Bar  | [#374](https://github.com/bounswe/bounswe2023group6/issues/374) | Umut Demir | 14.11.2023 | [#381](https://github.com/bounswe/bounswe2023group6/pull/381) | 4hr | 2hr|
@@ -45,6 +45,8 @@
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
 |[Mobile] Create/Update GamePage|[#386](https://github.com/bounswe/bounswe2023group6/issues/386)| Umut Demir | 21.11.2023 | 4hr|
+|[Mobile] Forum Post Page Initial Implementation |[#387](https://github.com/bounswe/bounswe2023group6/issues/387)| Erkam Kavak | 21.11.2023 | 4hr|
+|[Mobile] Profile page fix missing |[#388](https://github.com/bounswe/bounswe2023group6/issues/388)| Erkam Kavak | 21.11.2023 | 1-1.5hr|
 
 
 ## Participants
