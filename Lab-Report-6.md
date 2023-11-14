@@ -74,6 +74,7 @@
 |[Backend] Gamepage related backend layers |[#393](https://github.com/bounswe/bounswe2023group6/issues/393)| Ahmet Kudu | 19.11.2023 | 3hr|
 |[Backend] Researching AWS S3 for Image Storage |[#392](https://github.com/bounswe/bounswe2023group6/issues/392)| Emre Türker | 19.11.2023 | 3hr|
 |[Backend] Entity classes implementation |[#391](https://github.com/bounswe/bounswe2023group6/issues/391)| Ömer Bahadıroğlu | 17.11.2023 | 3hr|
+|[Frontend] Post Creation Section |[#389](https://github.com/bounswe/bounswe2023group6/issues/389)| Hüseyin Çivi | 21.11.2023 | 4hr|
 
 
 ## Participants
