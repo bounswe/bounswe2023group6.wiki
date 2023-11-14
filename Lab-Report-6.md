@@ -47,6 +47,7 @@
 |[Mobile] Create/Update GamePage|[#386](https://github.com/bounswe/bounswe2023group6/issues/386)| Umut Demir | 21.11.2023 | 4hr|
 |[Mobile] Forum Post Page Initial Implementation |[#387](https://github.com/bounswe/bounswe2023group6/issues/387)| Erkam Kavak | 21.11.2023 | 4hr|
 |[Mobile] Profile page fix missing |[#388](https://github.com/bounswe/bounswe2023group6/issues/388)| Erkam Kavak | 21.11.2023 | 1-1.5hr|
+|[Frontend] Forum Page Implementation |[#390](https://github.com/bounswe/bounswe2023group6/issues/390)| Beyzanur Bektan | 21.11.2023 | 4hr|
 
 
 ## Participants
