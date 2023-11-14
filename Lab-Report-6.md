@@ -38,13 +38,13 @@
 |  |  |  |  |  |
 
 ## Planned vs. Actual
-- We decided due date of refactoring requirements too short. However this task can take a few weeks more. We could't finished the task but we decided some requirements.
-- We planned update the use case, class and sequence diagram. However, we spent so much time to make our project domain-specific. Therefore, we couldn't start updating.
+
+## Important UI/UX Features For Our Project
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-
+|[Mobile] Create/Update GamePage|[#386](https://github.com/bounswe/bounswe2023group6/issues/386)| Umut Demir | 21.11.2023 | 4hr|
 
 
 ## Participants
