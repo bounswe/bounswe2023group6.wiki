@@ -75,7 +75,7 @@
 |[Backend] Researching AWS S3 for Image Storage |[#392](https://github.com/bounswe/bounswe2023group6/issues/392)| Emre Türker | 19.11.2023 | 3hr|
 |[Backend] Entity classes implementation |[#391](https://github.com/bounswe/bounswe2023group6/issues/391)| Ömer Bahadıroğlu | 17.11.2023 | 3hr|
 |[Frontend] Post Creation Section |[#389](https://github.com/bounswe/bounswe2023group6/issues/389)| Hüseyin Çivi | 21.11.2023 | 4hr|
-
+|[Frontend] Implementation of create game page |[#394](https://github.com/bounswe/bounswe2023group6/issues/394)| Halis Ayberk Erdem | 20.11.2023 | 4hr|
 
 ## Participants
 - Ahmet Kudu
