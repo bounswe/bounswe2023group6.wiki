@@ -79,6 +79,10 @@
 | [Backend] Doing a task sharing for implementing the profile page | [#367](https://github.com/bounswe/bounswe2023group6/issues/367) | All Backend Team | 12.11.2023 | 2hr |
 | [Backend] Adding the Flyway package | [#368](https://github.com/bounswe/bounswe2023group6/issues/368) | Ahmet Kudu | 14.11.2023 | 4hr |
 | [Backend] Adding the CORS package | [#369](https://github.com/bounswe/bounswe2023group6/issues/369) | Ahmet Kudu | 14.11.2023 | 4hr |
+| [Mobile] Folder nanimg | [#376](https://github.com/bounswe/bounswe2023group6/issues/376) | Umut Demir | 14.11.2023 | 4hr |
+| [Mobile] Update homepage | [#375](https://github.com/bounswe/bounswe2023group6/issues/375) | Umut Demir | 14.11.2023 | 4hr |
+| [Mobile] Update Wiki Page | [#377](https://github.com/bounswe/bounswe2023group6/issues/377) | Umut Demir | 14.11.2023 | 4hr |
+| [Mobile] Update Navigation Bar  | [#374](https://github.com/bounswe/bounswe2023group6/issues/374) | Umut Demir | 14.11.2023 | 4hr |
 
 
 ## Participants
