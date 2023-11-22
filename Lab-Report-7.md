@@ -73,7 +73,7 @@
 - **1.2.2.4**: Number of upvotes given to the posts shall be visible in the forum.
 - **1.2.2.6**: Number of upvotes given to the comments shall be visible in the forum.
 
-### Scenario 3: Game Page Management and Update (Revised)
+### Scenario 3: Game Page Management and Update
 
 **Description:** John, a game developer, creates a page for his new RPG-Strategy game on the gaming platform. He enters details such as the game's genre (Role-Playing Games and Strategy), available platforms (PC and PlayStation), a detailed description of the futuristic universe, and its unique turn-based and real-time strategy mechanics. He also specifies that the game supports multiple players. John uploads a cover image for the game page. He carefully adds the game's release year, includes map information, and tags relevant to the game's theme and mechanics for better searchability. Over time, John updates the page with new content based on user feedback and keeps track of the upvotes and downvotes to gauge community reception and make further improvements.
 
