@@ -5,14 +5,13 @@
 **Date:** 21.11.2023
 
 ## Progress Summary
-**This week** focused on developing user interfaces about our project. In mobile and frontend, we implemented profile page and update our home page with respect to our mockups. In addition, we improved our UIs in order to make them similar to mockups:
-- Update profile page.
-- Update wiki page.
-- Start to implement gamepage on frontend and backend.
-- Start to implement cors and database migration configurations.
-- Update the logic about saving pages on database.
+**This week** focused on developing user interfaces and creating related backend endpoints. In mobile and frontend, we implemented forum page and update our forum page with respect to our mockups. In addition, we improved our UIs in order to make them similar to mockups:
+- Creation and updating of game page.
+- Initial implementation of forum post page.
+- Profile Page enhancements.
+- Game Page related endpoints.
 
-**Our objective for the following week** will be to developing gamepage, forum page and post page. In addition implementing profile and gamepage-related endpoints.
+**Our objective for the following week** will be to integrate game, forum and post pages.
 
 ## What was planned for the week? How did it go?
 
