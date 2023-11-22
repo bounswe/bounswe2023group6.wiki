@@ -86,7 +86,10 @@
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-|[Mobile] SessionId Storage in Shared Preferences |[#428](https://github.com/bounswe/bounswe2023group6/issues/428)| Süleyman Melih Portakal | 28.11.2023 | 3hr|
+|[Mobile] Persistence Navigation Bar |[#431](https://github.com/bounswe/bounswe2023group6/issues/431)| Süleyman Melih Portakal | 28.11.2023 | 3hr|
+|[Mobile] Game Page Get Service Integration |[#430](https://github.com/bounswe/bounswe2023group6/issues/430)| Süleyman Melih Portakal | 28.11.2023 | 3hr|
+|[Mobile] Display Related Posts on Game Page Description |[#429](https://github.com/bounswe/bounswe2023group6/issues/429)| Süleyman Melih Portakal | 28.11.2023 | 3hr|
+|[Mobile] SessionId Storage in Shared Preferences |[#428](https://github.com/bounswe/bounswe2023group6/issues/428)| Erkam Kavak | 28.11.2023 | 3hr|
 |[Mobile] Update Game List Page |[#427](https://github.com/bounswe/bounswe2023group6/issues/427)| Umut Demir | 28.11.2023 | 3hr|
 |[Mobile] Implement create/update gamepage service |[#426](https://github.com/bounswe/bounswe2023group6/issues/426)| Umut Demir | 28.11.2023 | 3hr|
 |[Mobile] Profile Edit Page |[#425](https://github.com/bounswe/bounswe2023group6/issues/425)| Muhammet Mustafa Küçük | 28.11.2023 | 3hr|
