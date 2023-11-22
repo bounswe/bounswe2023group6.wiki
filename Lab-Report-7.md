@@ -89,6 +89,38 @@
 - **1.2.3.13**: Game pages shall include map information.
 - **1.2.3.14**: Game pages shall include a game poster.
 
+## An User Test 
+
+Preconditions:
+User is registered and logged into the gaming platform.
+Test Steps:
+1. Log in to the gaming platform.
+2. Navigate to the user's profile page.
+3. Click on the "Edit Profile Picture" option.
+4. Upload a new profile picture.
+5. Save the changes.
+6. Click on the "Edit About" option.
+7. Update the about section with new gaming interests and achievements.
+8. Save the changes.
+9. Click on the "Edit Tags" option.
+10. Add new tags and remove irrelevant ones.
+11. Save the changes.
+12. Click on the "Like History" section to view liked posts.
+13. Click on the "Edit Tags" option on the profile page.
+14. Edit tags associated with the user's profile.
+15. Save the changes.
+16. Explore and review owned posts, game pages, and LFGs on the profile page.
+
+Expected Outputs:
+The profile picture is updated successfully.
+The about section reflects the latest gaming interests and achievements.
+Tags are added or removed as per the user's selection.
+Like history is visible and can be edited.
+Tags associated with the profile are successfully edited.
+Owned posts, game pages, and LFGs are displayed on the profile page.
+Conclusion:
+The user test is successful if all the expected outputs are achieved.
+
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
