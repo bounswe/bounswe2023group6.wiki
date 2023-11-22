@@ -38,7 +38,7 @@
 
 ## Planned vs. Actual
 
-## Important UI/UX Features For Our Project
+## Scenarios For The Demo Day
 
 ### Scenario 1: Enhanced Profile Management
 
