@@ -191,6 +191,7 @@
   * 1.2.3.11 Game pages shall include playtime specifying the estimated duration of a game session or how long a game typically lasts.
   * 1.2.3.12 Game pages shall include the official title of the game.
   * 1.2.3.13 Game pages shall include map information.
+  * 1.2.3.14 Game pages shall include a game poster.
 </details>
 
 <details><summary>1.2.4 LFGs</summary>
