@@ -40,48 +40,54 @@
 
 ## Important UI/UX Features For Our Project
 
-### Three features for our project 
-**Feature 1: List and Grip Mode**
+### Scenario 1: Enhanced Profile Management
 
-  - **Description:**  This feature introduces a versatile List and Grid mode, allowing users to seamlessly switch between a list-based and grid-based view for improved content exploration and organization.
+**Description:** Alex, a passionate gamer, decides to revamp their profile on the gaming platform for greater engagement. After logging in, Alex heads to their profile page and begins by updating their profile picture with a recent one. Next, they refine the 'About' section, highlighting their latest gaming interests and achievements. To further tailor their profile, Alex adds new tags that align with their favorite game genres and removes any that are no longer relevant. They spend some time reviewing their like history and examining the list of posts and LFGs (Looking for Group) they've created, contemplating updates that could boost their interaction with the community and enhance their social footprint on the platform.
 
-  - **UI Component:** The UI component for this feature includes a toggle button or an option in the user interface that enables users to switch between List and Grid modes.
+**Satisfied Requirements:**
+- **1.1.1.3**: Users shall be able to login and logout to the platform.
+- **1.1.2.1**: Users shall be able to show their own profile pages.
+- **1.1.2.4**: Users shall be able to edit their profile pictures on the profile page.
+- **1.1.2.5**: Users shall be able to edit their about sections on the profile page.
+- **1.1.2.8**: Users shall be able to have tags on the profile page.
+- **1.1.2.10**: Users shall be able to show their like history on their profile page.
+- **1.1.2.11**: Users shall be able to edit the tags on their profile.
+- **1.1.2.12**: Users shall be able to show the posts, game pages, and LFGs that they own, on their profile.
 
-  - **UX Benefit:** Users gain flexibility in how they view and interact with content. List mode offers a detailed and sequential presentation, while Grid mode provides a visual overview, catering to different user preferences and improving the overall user experience.
+### Scenario 2: Active Participation in the Forum
+**Description:** Maria, an active member of the gaming community, engages deeply with the forum. After logging in, she reads through various posts and finds one that particularly interests her. She contributes a thoughtful comment and upvotes the post to acknowledge its quality. Inspired by this interaction, Maria decides to share her own gaming experiences in a new post, carefully adding relevant tags to ensure it reaches the right audience. Her post attracts several comments from other users. Maria actively responds to these comments, providing additional insights and updating her post based on the discussions. She also comes across a few comments that breach the community guidelines and takes the responsibility to report them.
 
-**Feature 2: Bottom Navigation Bar**
+**Satisfied Requirements:**
+- **1.1.3.2.1**: Users shall be able to create posts.
+- **1.1.3.2.2**: Users shall be able to update their posts.
+- **1.1.3.2.4**: Users shall be able to create comments.
+- **1.1.3.2.5**: Users shall be able to update their comments.
+- **1.1.3.2.7**: Users shall be able to report posts.
+- **1.1.3.2.8**: Users shall be able to report comments.
+- **1.1.3.2.9**: Users shall be able to upvote posts.
+- **1.1.3.2.13**: Users shall be able to add tags to their posts.
+- **1.1.3.2.14**: Users shall be able to reply to posts.
+- **1.1.3.2.15**: Users shall be able to reply to comments.
+- **1.2.2.1**: Posts that are created by users shall be visible in the forum.
+- **1.2.2.3**: Related tags of the posts shall be visible in the forum.
+- **1.2.2.4**: Number of upvotes given to the posts shall be visible in the forum.
+- **1.2.2.6**: Number of upvotes given to the comments shall be visible in the forum.
+- **1.2.3.14**: Game pages shall include a game poster.
 
-  - **Description:** The Bottom Navigation Bar is a persistent UI element located at the bottom of the screen, offering quick access to primary app sections or features.
+### Scenario 3: Game Page Management and Update (Revised)
 
-  - **UI Component:** The Bottom Navigation Bar is a visual element typically composed of icons or labels representing different app sections. Users can tap on these icons or labels to navigate directly to the corresponding section.
+**Description:** John, a game developer, creates a page for his new RPG-Strategy game on the gaming platform. He enters details such as the game's genre (Role-Playing Games and Strategy), available platforms (PC and PlayStation), a detailed description of the futuristic universe, and its unique turn-based and real-time strategy mechanics. He also specifies that the game supports multiple players. John uploads a cover image for the game page. He carefully adds the game's release year, includes map information, and tags relevant to the game's theme and mechanics for better searchability. Over time, John updates the page with new content based on user feedback and keeps track of the upvotes and downvotes to gauge community reception and make further improvements.
 
-  - **UX Benefit:** Users benefit from improved navigation efficiency, as critical app functionalities are easily accessible with a single tap. This feature enhances overall user experience by reducing the effort required for navigation.
-
-**Feature 3: Side Bar**
-
-  - **Description:** The Side Bar is a slide-in menu or panel located at the side of the screen, providing access to secondary actions, settings, or additional content.
-
-  - **UI Component:** The UI component for the Side Bar is a visually distinct panel that can be triggered by gestures or buttons, revealing additional options or information.
-
-  - **UX Benefit:** The Side Bar optimizes screen space by offering a space-efficient way to access less frequently used features or settings. Users experience improved navigation and discoverability of app functionalities, contributing to a more user-friendly interface.
-
-### Two features that would be nice to have 
-
-**Feature 1: Dark Mode**
-
-  - **Description:** Introduce a dark mode option for the platform's interface, allowing users to switch between a light and dark color scheme.
-
-  - **UI Component:** Include a toggle switch in the user settings or as a quick-access button on the platform's main interface to enable/disable dark mode.
-
-  - **UX Benefit:** Dark mode provides users with an alternative visual style that can be less straining on the eyes, especially in low-light environments. It enhances user comfort and accessibility, catering to a diverse user base with different preferences.
-
-**Feature 2: Real-time Notifications**
-
-  - **Description:** Implement real-time notifications to keep users informed about activities related to their profile, posts, or interactions within the platform.
-
-  - **UI Component:** Integrate a notification icon or panel that displays the number of new notifications. Include a dropdown or modal to show detailed information about each notification.
-
-  - **UX Benefit:** Real-time notifications improve user engagement by instantly notifying users about relevant activities, such as new followers, comments on their posts, or group invitations. This feature enhances the sense of community and ensures that users stay up-to-date with their platform interactions.
+**Satisfied Requirements:**
+- **1.2.3.4**: Game pages shall include the game genre.
+- **1.2.3.5**: Game pages shall include the platform(s) on which the game is available.
+- **1.2.3.6**: Game pages shall include information about the in-game avatar.
+- **1.2.3.7**: Game pages shall include the number of players indicating the supported number of players.
+- **1.2.3.8**: Game pages shall include the release year.
+- **1.2.3.9**: Game pages shall include universe information.
+- **1.2.3.10**: Game pages shall include mechanics information.
+- **1.2.3.12**: Game pages shall include the official title of the game.
+- **1.2.3.13**: Game pages shall include map information.
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
