@@ -20,12 +20,12 @@
 |[Mobile] Create/Update GamePage|[#386](https://github.com/bounswe/bounswe2023group6/issues/386)| Umut Demir | 21.11.2023 | | 4hr|
 |[Mobile] Forum Post Page Initial Implementation |[#387](https://github.com/bounswe/bounswe2023group6/issues/387)| Erkam Kavak | 21.11.2023 | [#408](https://github.com/bounswe/bounswe2023group6/pull/408) | 4hr| 4hr
 |[Mobile] Profile page fix missing |[#388](https://github.com/bounswe/bounswe2023group6/issues/388)| Erkam Kavak | 21.11.2023 | | 1-1.5hr| 1hr|
-|[Frontend] Forum Page Implementation |[#390](https://github.com/bounswe/bounswe2023group6/issues/390)| Beyzanur Bektan | 21.11.2023 | [#410](https://github.com/bounswe/bounswe2023group6/pull/410) | 4hr | 4hr
 |[Backend] Gamepage related backend layers |[#393](https://github.com/bounswe/bounswe2023group6/issues/393)| Ahmet Kudu | 19.11.2023 | | 3hr|
 |[Backend] Researching AWS S3 for Image Storage |[#392](https://github.com/bounswe/bounswe2023group6/issues/392)| Emre Türker | 19.11.2023 | | 3hr|
 |[Backend] Entity classes implementation |[#391](https://github.com/bounswe/bounswe2023group6/issues/391)| Ömer Bahadıroğlu | 17.11.2023 | | 3hr|
 |[Frontend] Post Creation Section |[#389](https://github.com/bounswe/bounswe2023group6/issues/389)| Hüseyin Çivi | 21.11.2023 | | 4hr|
 |[Frontend] Implementation of create game page |[#394](https://github.com/bounswe/bounswe2023group6/issues/394)| Halis Ayberk Erdem | 20.11.2023 | [#378](https://github.com/bounswe/bounswe2023group6/pull/378) | 4hr| 5hr
+|[Frontend] Forum Page Implementation |[#390](https://github.com/bounswe/bounswe2023group6/issues/390)| Beyzanur Bektan | 21.11.2023 | [#410](https://github.com/bounswe/bounswe2023group6/pull/410) | 4hr | 4hr
 
 
 
