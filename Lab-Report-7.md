@@ -72,7 +72,6 @@
 - **1.2.2.3**: Related tags of the posts shall be visible in the forum.
 - **1.2.2.4**: Number of upvotes given to the posts shall be visible in the forum.
 - **1.2.2.6**: Number of upvotes given to the comments shall be visible in the forum.
-- **1.2.3.14**: Game pages shall include a game poster.
 
 ### Scenario 3: Game Page Management and Update (Revised)
 
@@ -88,6 +87,7 @@
 - **1.2.3.10**: Game pages shall include mechanics information.
 - **1.2.3.12**: Game pages shall include the official title of the game.
 - **1.2.3.13**: Game pages shall include map information.
+- **1.2.3.14**: Game pages shall include a game poster.
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
