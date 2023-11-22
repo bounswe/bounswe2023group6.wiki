@@ -19,7 +19,7 @@
 | -------- | ----- | -------- | --- | --- | --- | --- |
 |[Mobile] Create/Update GamePage|[#386](https://github.com/bounswe/bounswe2023group6/issues/386)| Umut Demir | 21.11.2023 | | 4hr|
 |[Mobile] Forum Post Page Initial Implementation |[#387](https://github.com/bounswe/bounswe2023group6/issues/387)| Erkam Kavak | 21.11.2023 | [#408](https://github.com/bounswe/bounswe2023group6/pull/408) | 4hr| 4hr
-|[Mobile] Profile page fix missing |[#388](https://github.com/bounswe/bounswe2023group6/issues/388)| Erkam Kavak | 21.11.2023 | | 1-1.5hr|
+|[Mobile] Profile page fix missing |[#388](https://github.com/bounswe/bounswe2023group6/issues/388)| Erkam Kavak | 21.11.2023 | | 1-1.5hr| 1hr|
 |[Frontend] Forum Page Implementation |[#390](https://github.com/bounswe/bounswe2023group6/issues/390)| Beyzanur Bektan | 21.11.2023 | [#410](https://github.com/bounswe/bounswe2023group6/pull/410) | 4hr | 4hr
 |[Backend] Gamepage related backend layers |[#393](https://github.com/bounswe/bounswe2023group6/issues/393)| Ahmet Kudu | 19.11.2023 | | 3hr|
 |[Backend] Researching AWS S3 for Image Storage |[#392](https://github.com/bounswe/bounswe2023group6/issues/392)| Emre Türker | 19.11.2023 | | 3hr|
@@ -88,8 +88,8 @@
 | --- | --- | --- | --- | --- |
 |[Mobile] Profile Edit Page |[#425](https://github.com/bounswe/bounswe2023group6/issues/425)| Muhammet Mustafa Küçük | 28.11.2023 | 3hr|
 |[Mobile] Post Page Reply Section |[#424](https://github.com/bounswe/bounswe2023group6/issues/424)| Erkam Kavak | 28.11.2023 | 3hr|
-|[Mobile] Post Page Missing Parts: Tag, Related Game, Original Poster, User Information |[#423](https://github.com/bounswe/bounswe2023group6/issues/423)| Erkam Kavak | 28.11.2023 | 5hr|
-|[Mobile] Post Page CRUD Operations and Service Connections |[#422](https://github.com/bounswe/bounswe2023group6/issues/422)| Erkam Kavak | 28.11.2023 | 5hr|
+|[Mobile] Post Page Missing Parts: Tag, Related Game, Original Poster, User Information |[#423](https://github.com/bounswe/bounswe2023group6/issues/423)| Erkam Kavak | 28.11.2023 | 2hr|
+|[Mobile] Post Page CRUD Operations and Service Connections |[#422](https://github.com/bounswe/bounswe2023group6/issues/422)| Erkam Kavak | 28.11.2023 | 3hr|
 |[Frontend] Rate the game |[#421](https://github.com/bounswe/bounswe2023group6/issues/421)| Ömer Talip Akalın | 28.11.2023 | 4hr|
 |[Frontend] Edit Game Page |[#420](https://github.com/bounswe/bounswe2023group6/issues/420)| Halis Ayberk Erdem | 28.11.2023 | 4hr|
 |[Frontend] Add game page |[#419](https://github.com/bounswe/bounswe2023group6/issues/419)| Beyzanur Bektan | 28.11.2023 | 4hr|
