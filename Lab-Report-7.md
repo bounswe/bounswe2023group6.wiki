@@ -86,6 +86,7 @@
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
+|[Mobile] Implement create/update gamepage service |[#426](https://github.com/bounswe/bounswe2023group6/issues/426)| Umut Demir | 28.11.2023 | 3hr|
 |[Mobile] Profile Edit Page |[#425](https://github.com/bounswe/bounswe2023group6/issues/425)| Muhammet Mustafa Küçük | 28.11.2023 | 3hr|
 |[Mobile] Post Page Reply Section |[#424](https://github.com/bounswe/bounswe2023group6/issues/424)| Erkam Kavak | 28.11.2023 | 3hr|
 |[Mobile] Post Page Missing Parts: Tag, Related Game, Original Poster, User Information |[#423](https://github.com/bounswe/bounswe2023group6/issues/423)| Erkam Kavak | 28.11.2023 | 2hr|
