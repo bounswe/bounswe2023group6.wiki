@@ -5,7 +5,7 @@
 **Date:** 21.11.2023
 
 ## Progress Summary
-**This week** focused on developing user interfaces and creating related backend endpoints. In mobile and frontend, we implemented forum page and update our forum page with respect to our mockups. In addition, we improved our UIs in order to make them similar to mockups:
+**This week** focused on developing user interfaces and creating related backend endpoints. In mobile and frontend, we implemented forum page and update our post page with respect to our mockups. In addition, we improved our UIs in order to make them similar to mockups:
 - Creation and updating of game page.
 - Initial implementation of forum post page.
 - Profile Page enhancements.
