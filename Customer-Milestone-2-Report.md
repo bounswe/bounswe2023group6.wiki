@@ -3,6 +3,12 @@
 ### 1.1 A Summary of the project status:
 
 ### 1.2 A summary of the customer feedback and reflections:
+- Games/Posts/Groups titles on the homepage should be Recommend Games/Recommend Posts/Recommend Groups.
+- The customer is a little lost in the forum screen because she wants to see the comments for the same game.
+- There was a problem with the post images appearing.
+- The search layout should be more noticeable.
+- Enlarge the category of the player number by adding the Team-Based category.
+- There should be liked games section on the profile page. 
 
 ### 1.3 Describe any changes your team has made since Milestone 1 or planned for the future to improve the development process. Explain how these changes impacted or will impact your process:
 
