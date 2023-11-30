@@ -1,8 +1,8 @@
-## 1. MILESTONE REVIEW
+# 1. Milestone Review
 
-### 1.1 A Summary of the project status:
+## 1.1 A Summary of the project status:
 
-### 1.2 A summary of the customer feedback and reflections:
+## 1.2 A summary of the customer feedback and reflections:
 - Games/Posts/Groups titles on the homepage should be Recommend Games/Recommend Posts/Recommend Groups.
 - The customer is a little lost in the forum screen because she wants to see the comments for the same game.
 - There was a problem with the post images appearing.
@@ -10,9 +10,9 @@
 - Enlarge the category of the player number by adding the Team-Based category.
 - There should be liked games section on the profile page. 
 
-### 1.3 Describe any changes your team has made since Milestone 1 or planned for the future to improve the development process. Explain how these changes impacted or will impact your process:
+## 1.3 Describe any changes your team has made since Milestone 1 or planned for the future to improve the development process. Explain how these changes impacted or will impact your process:
 
-### 1.4 List and status of deliverables:
+## 1.4 List and status of deliverables:
 
 |**Deliverable**|**Status**|
 |---|---|
@@ -20,9 +20,9 @@ Milestone Review||
 Individual Contributions||
 The Software||
 
-### 1.5 Provide progress according to requirements: being either not started, in progress, or completed (completed = implemented, tested, documented, and deployed): 
+## 1.5 Provide progress according to requirements: being either not started, in progress, or completed (completed = implemented, tested, documented, and deployed): 
 
-### 1.6 API endpoints (both public or private access):
+## 1.6 API endpoints (both public or private access):
 
 - The API documentation:
 
@@ -30,15 +30,15 @@ The Software||
 
 - One or more example API calls for each API function, showcasing how they would be utilized in an expected use- case scenario. (You may skip this if you already have such examples within your API documentation.):
 
-### 1.7 Generated unit test reports (for backend, frontend, and mobile): 
+## 1.7 Generated unit test reports (for backend, frontend, and mobile): 
 
-### 1.8 The general test plan for the project, which describes your product's testing strategy (e.g., unit testing, integration testing, mock data, etc.):
+## 1.8 The general test plan for the project, which describes your product's testing strategy (e.g., unit testing, integration testing, mock data, etc.):
 
-### 1.9 The status of the features in your software making use of the annotation technology:
+## 1.9 The status of the features in your software making use of the annotation technology:
 
-### 1.10 Your plans for implementing functionalities associated with annotations:
+## 1.10 Your plans for implementing functionalities associated with annotations:
 
-### 2. INDIVIDUAL CONTRIBUTIONS
+# 2. Individual Contributions
 
 - Ahmet Kudu
 - Beyzanur Bektan
@@ -53,7 +53,7 @@ The Software||
 - Umut Demir
 - Muhammet Mustafa Küçük
 
-### 3. THE SOFTWARE
+# 3. The Software
  
 
 
