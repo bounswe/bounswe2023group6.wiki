@@ -29,7 +29,16 @@
     - [#445](https://github.com/bounswe/bounswe2023group6/pull/445): Backend/enhancement/refactor-post-comment-relateds#441
     - [#451](https://github.com/bounswe/bounswe2023group6/pull/451): backend/enhancement/forum-tag-feature
   - Reviewed following pull requests:
-    - asdasd
+    - [#457](https://github.com/bounswe/bounswe2023group6/pull/457)
+    - [#447](https://github.com/bounswe/bounswe2023group6/pull/447)
+    - [#443](https://github.com/bounswe/bounswe2023group6/pull/443)
+    - [#442](https://github.com/bounswe/bounswe2023group6/pull/442)
+    - [#438](https://github.com/bounswe/bounswe2023group6/pull/438)
+    - [#434](https://github.com/bounswe/bounswe2023group6/pull/434)
+    - [#432](https://github.com/bounswe/bounswe2023group6/pull/432)
+    - [#412](https://github.com/bounswe/bounswe2023group6/pull/412)
+    - [#399](https://github.com/bounswe/bounswe2023group6/pull/399)
+    - [#398](https://github.com/bounswe/bounswe2023group6/pull/398)
 
 
 - **Additional information:**
