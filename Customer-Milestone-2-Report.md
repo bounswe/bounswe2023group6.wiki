@@ -22,6 +22,8 @@ The Software||
 
 ## 1.5 Provide progress according to requirements: being either not started, in progress, or completed (completed = implemented, tested, documented, and deployed): 
 
+You can see the [progress](https://github.com/bounswe/bounswe2023group6/wiki/Progress-according-to-requirements-for-Milestone-2-%E2%80%90-(not-started)-(in-progress)-(completed)) in the requirements with their status one by one by saying those statuses within the parenthesis at the end of each requirement provided the link. 
+
 ## 1.6 API endpoints (both public or private access):
 
 - The API documentation:
