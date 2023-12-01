@@ -74,7 +74,7 @@ We hope to provide a high-quality product that satisfies functional and non-func
 - Emre Sin
 - Emre Türker
 - Erkam Kavak
-- Halis Ayberk Erdem
+- [Halis Ayberk Erdem] (https://github.com/bounswe/bounswe2023group6/wiki/Halis-Ayberk-Erdem-%7C-Individual-Contribution-Page-%E2%80%90-Milestone-2)
 - Hüseyin Çivi
 - Ömer Huzeyfe Bahadıroğlu
 - Ömer Talip Akalın
