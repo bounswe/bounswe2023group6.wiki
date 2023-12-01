@@ -84,7 +84,7 @@ The primary source for annotation data will be our internal database. The platfo
 - Emre Türker
 - Erkam Kavak
 - [Halis Ayberk Erdem](https://github.com/bounswe/bounswe2023group6/wiki/Halis-Ayberk-Erdem-%7C-Individual-Contribution-Page-%E2%80%90-Milestone-2)
-- Hüseyin Çivi
+- [Hüseyin Çivi](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-for-451-Milestone-2-Report-%E2%80%90-Hüseyin-Çivi)
 - Ömer Huzeyfe Bahadıroğlu
 - [Ömer Talip Akalın](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-2-%7C-Omer-Talip-Akalin-%7C-CMPE451)
 - [Süleyman Melih Portakal](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-for-451-Milestone-2-Report-%E2%80%90-S%C3%BCleyman-Melih-Portakal)
