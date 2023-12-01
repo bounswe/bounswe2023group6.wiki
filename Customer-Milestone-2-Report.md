@@ -47,6 +47,16 @@ You can see the [progress](https://github.com/bounswe/bounswe2023group6/wiki/Pro
 - One or more example API calls for each API function, showcasing how they would be utilized in an expected use- case scenario. (You may skip this if you already have such examples within your API documentation.):
 
 ## 1.7 Generated unit test reports (for backend, frontend, and mobile): 
+**Backend:**
+- Here can be found the reports generated for the backend unit tests.
+<img width="1264" alt="Screenshot 2023-12-01 at 14 56 49" src="https://github.com/bounswe/bounswe2023group6/assets/17512057/fab97291-18c4-48ce-b953-7a30b381f2a2">
+<img width="1100" alt="Screenshot 2023-12-01 at 14 57 00" src="https://github.com/bounswe/bounswe2023group6/assets/17512057/fdeef616-2656-4aca-b5cc-c860cca029ed">
+<img width="775" alt="Screenshot 2023-12-01 at 14 57 09" src="https://github.com/bounswe/bounswe2023group6/assets/17512057/80807144-8a54-41ea-bb67-b36fd1e35bc8">
+<img width="989" alt="Screenshot 2023-12-01 at 14 57 17" src="https://github.com/bounswe/bounswe2023group6/assets/17512057/e4aff851-3b59-47ee-916d-4fe9821a218b">
+<img width="906" alt="Screenshot 2023-12-01 at 14 57 28" src="https://github.com/bounswe/bounswe2023group6/assets/17512057/477db6d6-c85d-4443-b782-a0c5513fc5c0">
+<img width="926" alt="Screenshot 2023-12-01 at 14 57 35" src="https://github.com/bounswe/bounswe2023group6/assets/17512057/27c57266-f796-434b-8041-fa6d4fc6cb8a">
+<img width="963" alt="Screenshot 2023-12-01 at 14 57 42" src="https://github.com/bounswe/bounswe2023group6/assets/17512057/e1ee08ae-5c74-440c-ad4f-91a0b0172295">
+<img width="1009" alt="Screenshot 2023-12-01 at 14 58 03" src="https://github.com/bounswe/bounswe2023group6/assets/17512057/0dd4ea6e-6392-4def-8341-f4553166d7ab">
 
 ## 1.8 The general test plan for the project, which describes your product's testing strategy (e.g., unit testing, integration testing, mock data, etc.):
 **Unit Testing:**
