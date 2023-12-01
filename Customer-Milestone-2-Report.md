@@ -40,9 +40,9 @@ You can see the [progress](https://github.com/bounswe/bounswe2023group6/wiki/Pro
 
 ## 1.6 API endpoints (both public or private access):
 
-- The API documentation:
+- The API documentation: http://167.99.242.175:8080/swagger-ui/index.html
 
-- The link to the API:
+- The link to the API: http://167.99.242.175:8080/swagger-ui/index.html
 
 - One or more example API calls for each API function, showcasing how they would be utilized in an expected use- case scenario. (You may skip this if you already have such examples within your API documentation.):
 
