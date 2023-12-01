@@ -17,8 +17,17 @@
 
 
 **Pull requests:**
-- (Created) Implement login forgot page [#310](https://github.com/bounswe/bounswe2023group6/pull/310)
-- (Created) Implement login register service [#326](https://github.com/bounswe/bounswe2023group6/pull/326)
-- (Reviewed) Initial Home Page, Drawer, BottomNavigatorBar, Theme, Mock Pages [#301](https://github.com/bounswe/bounswe2023group6/pull/301)
-- (Reviewed) GitHub action test1 [#324](https://github.com/bounswe/bounswe2023group6/pull/324)
-- (Reviewed) Update backend_build_push.yml  [#325](https://github.com/bounswe/bounswe2023group6/pull/325)
+- (Created) [Mobile] Add GridView option [#380](https://github.com/bounswe/bounswe2023group6/pull/380)
+- (Created) [Mobile]Refactor bottom navigation bar [#381](https://github.com/bounswe/bounswe2023group6/pull/381)
+- (Created) Create lab_report_6.md  [#395](https://github.com/bounswe/bounswe2023group6/pull/395)
+- (Created) Redesign the wiki page [#456](https://github.com/bounswe/bounswe2023group6/pull/456)
+- (Created) Mobile/enhancement/create game page [#465](https://github.com/bounswe/bounswe2023group6/pull/465)
+
+- (Reviewed) [Mobile] opening page implemented, reset app implemented [#466](https://github.com/bounswe/bounswe2023group6/pull/466)
+- (Reviewed) [Mobile] update homepage design [#472](https://github.com/bounswe/bounswe2023group6/pull/472)
+- (Reviewed) [Mobile] user image null fix [#382](https://github.com/bounswe/bounswe2023group6/pull/382)
+- (Reviewed) [Mobile] initial game service [#455](https://github.com/bounswe/bounswe2023group6/pull/455)
+- (Reviewed) [Mobile] profile page initial complete implementation [#455](https://github.com/bounswe/bounswe2023group6/pull/373)
+- (Reviewed) [Mobile] Register page improved [#379](https://github.com/bounswe/bounswe2023group6/pull/379)
+
+
