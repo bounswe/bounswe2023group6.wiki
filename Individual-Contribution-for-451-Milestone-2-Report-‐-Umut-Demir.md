@@ -1,6 +1,7 @@
 **Member:** Umut Demir
 
-**Responsibilities:** While attending face-to-face lessons, I am helping my teammates for contributing the project. I offer some valuable insights on online platform development during our meetings using my experiences as a software developer. Additionally, I take an active role in planning and distributing tasks to ensure the successful delivery of project outcomes. I also conduct thorough task reviews to identify and address any issues, thus making a meaningful contribution to the project's progress.
+**Responsibilities:** I took active role on mobile side. While attending lab sessions, we are planning our weekly tasks for that week. As an experienced software developer, I offer some valuable insights on lab sessions for both planning and implementing requirements, pages, services, etc. While doing my tasks and implement necessary components, I also conduct thorough task reviews to identify and address any issues, thus making a meaningful contribution to the project's progress.
+
 
 **Code-related significant issues:**
 - [Mobile] Update Navigation Bar  [#374](https://github.com/bounswe/bounswe2023group6/issues/374)
