@@ -16,7 +16,7 @@
   - [#402](https://github.com/bounswe/bounswe2023group6/issues/402) Refactoring Old Unit Tests and Writing New Unit Tests for the Project
   - [#497](https://github.com/bounswe/bounswe2023group6/issues/497) Preparing a part of Milestone 2 Report: Adding Generated Unit Test Reports
 - **Management-related significant issues:**
-- [#367](https://github.com/bounswe/bounswe2023group6/issues/367) [Backend] Doing a task sharing for implementing the profile page 
+  - [#367](https://github.com/bounswe/bounswe2023group6/issues/367) [Backend] Doing a task sharing for implementing the profile page 
 
 - **Pull requests:**
   - [#478](https://github.com/bounswe/bounswe2023group6/pull/478) Units tests added for every service.
