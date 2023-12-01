@@ -55,7 +55,7 @@ We hope to provide a high-quality product that satisfies functional and non-func
 
 # 2. Individual Contributions
 
-- Ahmet Kudu
+- [Ahmet Kudu](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-for-451-Milestone-2-Report-%E2%80%90-Ahmet-Kudu)
 - Beyzanur Bektan
 - Emre Sin
 - Emre Türker
