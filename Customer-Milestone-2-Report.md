@@ -99,38 +99,38 @@ We utilize GitHub Actions for building and pushing Docker images to DockerHub. T
 
 Backend:
 In the app/backend folder, backend can be built by the following command:
-docker build -t erkamkavak/gamelounge-backend:<version>
+* docker build -t erkamkavak/gamelounge-backend:<version>
 
 Frontend:
 In the app/frontend folder, frontend can be built by the following command:
-docker build -t erkamkavak/gamelounge-frontend:<version>
+* docker build -t erkamkavak/gamelounge-frontend:<version>
 
 
 ## 3.2 Docker Deployment
 
 Database(Postgresql):
-sudo docker run --detach -p 5432:5432 -e POSTGRES_USER="postgres" -e POSTGRES_PASSWORD="verysecurepassword" -e POSTGRES_DB="postgres" postgres
+* sudo docker run --detach -p 5432:5432 -e POSTGRES_USER="postgres" -e POSTGRES_PASSWORD="verysecurepassword" -e POSTGRES_DB="postgres" postgres
 
 Backend:
-sudo docker run --detach -p 8080:8080 -e SPRING_DATASOURCE_URL="jdbc:postgresql://167.99.242.175:5432/postgres" -e SPRING_DATASOURCE_USERNAME="postgres" -e SPRING_DATASOURCE_PASSWORD="verysecurepassword"  -e MAIL_URL="http://167.99.242.175:8080/" -e CLOUD_AWS_S3_BUCKET="game-lounge-storage" -e CLOUD_AWS_CREDENTIALS_ACCESSKEY=<aws_access_key> -e CLOUD_AWS_CREDENTIALS_SECRETKEY=<aws_secret_key> erkamkavak/gamelounge-backend:11
+* sudo docker run --detach -p 8080:8080 -e SPRING_DATASOURCE_URL="jdbc:postgresql://167.99.242.175:5432/postgres" -e SPRING_DATASOURCE_USERNAME="postgres" -e SPRING_DATASOURCE_PASSWORD="verysecurepassword"  -e MAIL_URL="http://167.99.242.175:8080/" -e CLOUD_AWS_S3_BUCKET="game-lounge-storage" -e CLOUD_AWS_CREDENTIALS_ACCESSKEY=<aws_access_key> -e CLOUD_AWS_CREDENTIALS_SECRETKEY=<aws_secret_key> erkamkavak/gamelounge-backend:11
 
 Frontend:
-docker run --detach -p 80:3000 -e REACT_APP_API_URL=http://167.99.242.175:8080 erkamkavak/gamelounge-frontend:17
+* docker run --detach -p 80:3000 -e REACT_APP_API_URL=http://167.99.242.175:8080 erkamkavak/gamelounge-frontend:17
 
 
 Note: The server at the address 167.99.242.175 hosts the database, backend, and frontend deployments. To operate this on your local machine, you need to change the address from 167.99.242.175 to 'localhost'.
 
-Note2: The deployment of the database, backend, and frontend should follow a sequential order. The frontend requires the backend for its initial setup, just as the backend depends on the database for its initial configuration.
+Additional Note: The deployment of the database, backend, and frontend should follow a sequential order. The frontend requires the backend for its initial setup, just as the backend depends on the database for its initial configuration.
 
 ## 3.3 Mobile Application
 In the app/mobile folder, application can be run via:
 
-flutter run
+* flutter run
 
 
 In order to create apk:
 
-flutter build apk
+* flutter build apk
 
 
 It creates a release apk in following folder:
