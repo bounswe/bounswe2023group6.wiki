@@ -2,6 +2,8 @@
 
 **Responsibilities:**
 
+I have taken on the responsibilities of creating and designing the game page, establishing and linking game-related services, updating the homepage, developing a cache manager to store user information and session IDs, fixing the bottom navigation bar, and creating a navigator to ensure page persistence and efficient routing across various pages. Moreover, I am actively identifying and fixing bugs, and reviewing pull requests to enhance overall functionality.
+
 
 **Code-related significant issues:**
 - Modifying Login/Register Pages [#361](https://github.com/bounswe/bounswe2023group6/issues/361)
