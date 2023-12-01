@@ -65,7 +65,16 @@ We hope to provide a high-quality product that satisfies functional and non-func
 
 ## 1.9 The status of the features in your software making use of the annotation technology:
 
+As of now, the implementation of annotations in Game-Lounge is in the planning stage, with the intention to be completed by Customer Milestone 3.
+
 ## 1.10 Your plans for implementing functionalities associated with annotations:
+We are planning to implement annotations in Game-Lounge by Customer Milestone 3. This implementation will include game name annotations, allowing users to add information such as game descriptions, release dates, ratings, and additional details when mentioning a game. Users will also be able to navigate directly to related game pages, explore more about the game, and discover other relevant posts and group finding posts.
+
+Similarly, users can mention characters, triggering the display of character details, backstories, and roles. Additionally, users will have the ability to annotate a game with images.
+
+The goal of these enhanced text annotations is to provide a seamless and informative user experience. Users will be able to quickly access information about games and characters directly within the annotation context, contributing to a more engaging and informed gaming community.
+
+The primary source for annotation data will be our internal database. The platform will communicate with internal databases to fetch and display relevant data, ensuring a smooth and efficient user experience. As part of our implementation strategy, we may also explore the use of external annotation libraries after conducting research.
 
 # 2. Individual Contributions
 
