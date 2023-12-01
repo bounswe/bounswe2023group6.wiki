@@ -1,8 +1,5 @@
 **Member:** Hüseyin Çivi
 
-**Responsibilities:** While attending in-person lessons, I actively support my teammates in project contributions. I leverage my experience as a software developer to provide valuable insights during our meetings. Moreover, I take a proactive role in task planning and allocation to ensure the successful project delivery. 
-
-
 **Individual Responsibilities:**
 
 During the recent phase of our project, I have undertaken several key responsibilities that have contributed to the development and enhancement of our application. My individual contributions are as follows:
