@@ -30,8 +30,8 @@ These changes are not just procedural but are part of a shift towards a more col
 
 |**Deliverable**|**Status**|
 |---|---|
-Milestone Review||
-Individual Contributions||
+[Milestone Review](https://github.com/bounswe/bounswe2023group6/wiki/Customer-Milestone-2-Report)|Completed|
+[Individual Contributions](https://github.com/bounswe/bounswe2023group6/wiki/Customer-Milestone-2-Report)|Completed|
 [The Software](https://github.com/bounswe/bounswe2023group6/releases/tag/0.2.0-alpha)|Completed|
 
 ## 1.5 Provide progress according to requirements: being either not started, in progress, or completed (completed = implemented, tested, documented, and deployed): 
