@@ -2,6 +2,9 @@
 
 ## 1.1 A Summary of the project status:
 
+Up until the first milestone we were dealing with the “what” question. We refactored the project plan, what to exclude and include in the project. We decided on the core concepts and elements of our application. Also implemented the basic interface that the users could interact with. After the first milestone, we moved forward with the implementation of aforementioned concepts and elements like games, posts and comments. And some other functionalities like editing the elements. We managed to implement the promised features. However, we had some problems related to CORS policies, which posed a threat to the progress of the application. During the time until the last milestone, we are not only planning to solve this problem but also provide our users with more features like recommending posts, games etc. Furthermore, we will be introducing the search mechanism and annotation feature. 
+
+
 ## 1.2 A summary of the customer feedback and reflections:
 - Games/Posts/Groups titles on the homepage should be Recommend Games/Recommend Posts/Recommend Groups.
 - The customer is a little lost in the forum screen because she wants to see the comments for the same game.
