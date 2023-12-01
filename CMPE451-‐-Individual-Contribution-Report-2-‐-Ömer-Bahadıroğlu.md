@@ -29,16 +29,16 @@
     - [#445](https://github.com/bounswe/bounswe2023group6/pull/445): Backend/enhancement/refactor-post-comment-relateds#441
     - [#451](https://github.com/bounswe/bounswe2023group6/pull/451): backend/enhancement/forum-tag-feature
   - Reviewed following pull requests:
-    - [#457](https://github.com/bounswe/bounswe2023group6/pull/457)
-    - [#447](https://github.com/bounswe/bounswe2023group6/pull/447)
-    - [#443](https://github.com/bounswe/bounswe2023group6/pull/443)
-    - [#442](https://github.com/bounswe/bounswe2023group6/pull/442)
-    - [#438](https://github.com/bounswe/bounswe2023group6/pull/438)
-    - [#434](https://github.com/bounswe/bounswe2023group6/pull/434)
-    - [#432](https://github.com/bounswe/bounswe2023group6/pull/432)
-    - [#412](https://github.com/bounswe/bounswe2023group6/pull/412)
-    - [#399](https://github.com/bounswe/bounswe2023group6/pull/399)
-    - [#398](https://github.com/bounswe/bounswe2023group6/pull/398)
+    - [#457](https://github.com/bounswe/bounswe2023group6/pull/457):backend/enhancement/implement-game-page-related-endpoint-#393
+    - [#447](https://github.com/bounswe/bounswe2023group6/pull/447):backend/enhancement/implement-tag-related-functions-#446
+    - [#443](https://github.com/bounswe/bounswe2023group6/pull/443):backend/enhancement/enhance-profile-related-endpoints-#403
+    - [#442](https://github.com/bounswe/bounswe2023group6/pull/442):backend/enhancement/integrating-aws-s3-#392
+    - [#438](https://github.com/bounswe/bounswe2023group6/pull/438):backend/enhancement/report-like-features-#437
+    - [#434](https://github.com/bounswe/bounswe2023group6/pull/434):backend/enhancement/implement-profile-page-related-endpoints-#403
+    - [#432](https://github.com/bounswe/bounswe2023group6/pull/432):backend/enhancement/adding-CORS-package-#369
+    - [#412](https://github.com/bounswe/bounswe2023group6/pull/412):backend/enhancement/adding-flyway-package-#368
+    - [#399](https://github.com/bounswe/bounswe2023group6/pull/399):backend/enhancement/HOTFIX-add-related-games
+    - [#398](https://github.com/bounswe/bounswe2023group6/pull/398):backend/enhancement/refactor-entities-#391
 
 
 - **Additional information:**
