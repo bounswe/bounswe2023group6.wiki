@@ -2,20 +2,19 @@
 - **Responsibilities:**
   - Researching, determining, and implementing the flows of backend services.
   - Determining architecture of the code base for backend.
-  - Preparing a part of the Milestone 1 Review related to describing the status of deliverables.
+  - Preparing a part of the Milestone 2 Review related to describing the status of deliverables.
   - Reviewing the works done by other team mates and giving respective feedbacks.
 
 - **Main contributions:**
-  - Researched the authentication flow and led the work of the backend team.
-  - Draw the necessary flow chart in detail for the login-logout-registration endpoints, and the effects of the authentication for future implementations  to make the teammates have a better understanding of the cookie-based authentication process.
+  - Built entity classes: Decided on the fields of individual classes and determined the relations among them.
+  - Developed the endpoints for accessing the necessary data that would be presented in profile pages.
   - Actively participated in the brainstorming activities related to determining the general ingredients for the character and games pages, also in the recommendation algorithm during labs.
-  - Implemented the registration related backend services: setting up the endpoint, implementing the hashing algorithm, deciding on how to store images on the DB.
-  - Implemented the Swagger documentation for enable better synchronization with other teams.
-  - Wrote the README file for the backend to eliminate the time spent on describing how to run the backend on their local to frontend and mobile teams.
-  - Wrote Unit tests for the services to ensure the business logic.
-  - Implemented controller and service for accessing the user information.
-  - Wrote a part in the milestone related to the status of deliverables.
-  - Helped teammates solve their problems related to the set up of the project and IDE related problems.
+  - Implemented the tag related endpoints, profile related endpoints.
+  - Fixed a bug related to CORS and cookies not being set by the frontend.
+  - Enhanced the controller and service for accessing the user information.
+  - Wrote a part in the milestone related to the executive summary.
+  - Integrated AWS S3 to the project. Which resulted in decreased response times, since it was taking long to send images as byte arrays from the backend to the frontend.
+  - Implemented the report entity in collaboration with Omer Bahadiroglu.
 
 - **Code-related significant issues:**
   - [#364](https://github.com/bounswe/bounswe2023group6/issues/364): Change in the registration.
