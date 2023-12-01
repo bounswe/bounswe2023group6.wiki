@@ -18,28 +18,28 @@
   - Helped teammates solve their problems related to the set up of the project and IDE related problems.
 
 - **Code-related significant issues:**
-
-  - [#254](https://github.com/bounswe/bounswe2023group6/issues/254): Determine Backend Structure and Initialize the backend.
-  - [#259](https://github.com/bounswe/bounswe2023group6/issues/259): Learn Kotlin & Spring Boot framework for the back-end.
-  - [#275](https://github.com/bounswe/bounswe2023group6/issues/275): Implement registration endpoint and set up database.
-  - [#289](https://github.com/bounswe/bounswe2023group6/issues/289): Implement Swagger documentation.
-  - [#317](https://github.com/bounswe/bounswe2023group6/issues/317): Implement Unit tests for Access Service.
-  - [#339](https://github.com/bounswe/bounswe2023group6/issues/339): Implement User Controller and User Service.
+  - [#364](https://github.com/bounswe/bounswe2023group6/issues/364): Change in the registration.
+  - [#391](https://github.com/bounswe/bounswe2023group6/issues/391): Entity classes implementation.
+  - [#392](https://github.com/bounswe/bounswe2023group6/issues/392): Researching AWS S3 for image storage.
+  - [#403](https://github.com/bounswe/bounswe2023group6/issues/403): Implementing Profile Page Related Endpoints.
+  - [#404](https://github.com/bounswe/bounswe2023group6/issues/404): Update Registration Endpoint.
+  - [#437](https://github.com/bounswe/bounswe2023group6/issues/437): Initialize report and like features, some refactors to backend.
+  - [#446](https://github.com/bounswe/bounswe2023group6/issues/446): Create tag related functions.
 
 - **Management-related significant issues:**
-  - [#353](https://github.com/bounswe/bounswe2023group6/issues/353): Preparing a part of Milestone 1 Review: Status of Deliverables
-  - [#261](https://github.com/bounswe/bounswe2023group6/issues/261): Decide the Backend Implementation of the Character Page.
-  - [#240](https://github.com/bounswe/bounswe2023group6/issues/240): Update the class diagram w.r.t. the changes in the requirements.
+  - [#367](https://github.com/bounswe/bounswe2023group6/issues/367): Doing a task sharing for implementing the profile page.
 
 - **Pull requests:**
   - Created and merged pull requests for the implementation of backend generally.
   - Reviewed pull requests related to the backend structure and user authentication features.
-  - I have not come across with any conflicts since everyone worked on different parts of the project.
+  - I have come across many conflicts. However, rather than trying to solve the conflicts via the merge request, I have talked to my team mate in person, or better, we solved the conflicts as a pair. That's why almost each merge request has a review in the "Seems fine, merging" format.
   - My pull Requests:
-    - [#278](https://github.com/bounswe/bounswe2023group6/pull/278): Implementation of the Registration endpoint
-    - [#296](https://github.com/bounswe/bounswe2023group6/pull/296): Implementation of the Swagger documentation
-    - [#340](https://github.com/bounswe/bounswe2023group6/pull/340): Implementation of the User Controller and User Service
-    - [#302](https://github.com/bounswe/bounswe2023group6/pull/302): Fix the request model
+    - [#398](https://github.com/bounswe/bounswe2023group6/pull/398): Refactor entites
+    - [#434](https://github.com/bounswe/bounswe2023group6/pull/434): Implement profile page related endpoints
+    - [#438](https://github.com/bounswe/bounswe2023group6/pull/438): Report and like features
+    - [#442](https://github.com/bounswe/bounswe2023group6/pull/442): Implement AWS S3 features
+    - [#443](https://github.com/bounswe/bounswe2023group6/pull/443): Enhance profile related endpoints
+    - [#447](https://github.com/bounswe/bounswe2023group6/pull/447): Implement tag related functions
   - Reviewed and merged pull requests:
     - [#273](https://github.com/bounswe/bounswe2023group6/pull/273): Review the initial backend structure
     - [#290](https://github.com/bounswe/bounswe2023group6/pull/290): Review the example endpoints
