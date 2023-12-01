@@ -93,7 +93,7 @@ The primary source for annotation data will be our internal database. The platfo
 
 # 3. The Software
 
-The project currently deployed on http://game-lounge.com and it can be visited.
+The project currently deployed on http://game-lounge.com.
 
 * http://167.99.242.175:5432 --> Postgresql Deployment
 * http://167.99.242.175:4000 --> Pgadmin Deployment
@@ -112,6 +112,8 @@ Frontend:
 In the app/frontend folder, frontend can be built by the following command:
 * docker build -t erkamkavak/gamelounge-frontend
 
+Builded docker images can be accessed by following DockerHub repository:
+* https://hub.docker.com/u/erkamkavak
 
 ## 3.2 Docker Deployment
 
