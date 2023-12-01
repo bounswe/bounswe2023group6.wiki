@@ -39,6 +39,7 @@ During the recent phase of our project, I have undertaken several key responsibi
 
 **Software-related significant issues:**
 - Update Application Name, Icon, and Description [#396](https://github.com/bounswe/bounswe2023group6/issues/396)
+- Improvements to Development Process Since Milestone 1 [#496](https://github.com/bounswe/bounswe2023group6/issues/496)
 
 **Pull requests:**
 - Frontend Profile page is initialized [#384](https://github.com/bounswe/bounswe2023group6/pull/384)
