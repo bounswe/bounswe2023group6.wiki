@@ -18,7 +18,7 @@
 |---|---|
 Milestone Review||
 Individual Contributions||
-The Software||
+[The Software](https://github.com/bounswe/bounswe2023group6/releases/tag/0.2.0-alpha)|Completed|
 
 ## 1.5 Provide progress according to requirements: being either not started, in progress, or completed (completed = implemented, tested, documented, and deployed): 
 
