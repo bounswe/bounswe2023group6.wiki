@@ -35,6 +35,19 @@ You can see the [progress](https://github.com/bounswe/bounswe2023group6/wiki/Pro
 ## 1.7 Generated unit test reports (for backend, frontend, and mobile): 
 
 ## 1.8 The general test plan for the project, which describes your product's testing strategy (e.g., unit testing, integration testing, mock data, etc.):
+**Unit Testing:**
+
+Backend: The backend development team focuses on writing extensive unit tests to validate the correctness of individual components and functions. These tests cover various scenarios and edge cases, providing a robust foundation for the backend logic.
+
+**Mock Data Testing:**
+
+Frontend and Mobile Development: During the initial phases of frontend and mobile development, mock data is utilized to simulate interactions with the backend before its completion. This enables frontend developers to work independently and refine the user interface while awaiting the availability of actual backend services.
+
+Backend Development: Simultaneously, the backend team leverages mock data for testing purposes, allowing them to validate the functionality of their services independently of the frontend. This parallel development approach facilitates quicker iterations and accelerates the overall development process.
+
+> 
+
+We hope to provide a high-quality product that satisfies functional and non-functional criteria while encouraging cooperation between development teams and stakeholders by implementing these testing procedures into our development workflow.
 
 ## 1.9 The status of the features in your software making use of the annotation technology:
 
