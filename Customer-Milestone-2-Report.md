@@ -92,7 +92,7 @@ The primary source for annotation data will be our internal database. The platfo
 - [Beyzanur Bektan](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-for-451-Milestone-2-Report-%E2%80%90-Beyzanur-Bektan)
 - [Emre Sin](https://github.com/bounswe/bounswe2023group6/wiki/Editing-Individual-Contribution-for-451-Milestone-2-Report-%E2%80%90-Emre-Sin)
 - [Emre Türker](https://github.com/bounswe/bounswe2023group6/wiki/Emre-T%C3%BCrker-%7C-Individual-Contribution-Report-%E2%80%90-Milestone-2)
-- Erkam Kavak
+- [Erkam Kavak](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-for-451-Milestone-2-Report-%E2%80%90-Erkam-Kavak)
 - [Halis Ayberk Erdem](https://github.com/bounswe/bounswe2023group6/wiki/Halis-Ayberk-Erdem-%7C-Individual-Contribution-Page-%E2%80%90-Milestone-2)
 - [Hüseyin Çivi](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-for-451-Milestone-2-Report-%E2%80%90-Hüseyin-Çivi)
 - [Ömer Huzeyfe Bahadıroğlu](https://github.com/bounswe/bounswe2023group6/wiki/CMPE451-%E2%80%90-Individual-Contribution-Report-2-%E2%80%90-%C3%96mer-Bahad%C4%B1ro%C4%9Flu)
