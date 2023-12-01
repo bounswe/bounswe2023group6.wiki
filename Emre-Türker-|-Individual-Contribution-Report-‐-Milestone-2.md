@@ -41,6 +41,7 @@
     - [#443](https://github.com/bounswe/bounswe2023group6/pull/443): Enhance profile related endpoints
     - [#447](https://github.com/bounswe/bounswe2023group6/pull/447): Implement tag related functions
   - Reviewed and merged pull requests:
-    - [#273](https://github.com/bounswe/bounswe2023group6/pull/273): Review the initial backend structure
-    - [#290](https://github.com/bounswe/bounswe2023group6/pull/290): Review the example endpoints
-    - [#307](https://github.com/bounswe/bounswe2023group6/pull/307): Review the registration page created by the frontend team
+    - [#435](https://github.com/bounswe/bounswe2023group6/pull/435): Forum post endpoints
+    - [#436](https://github.com/bounswe/bounswe2023group6/pull/436): Comments endpoints
+    - [#445](https://github.com/bounswe/bounswe2023group6/pull/445): Refactor post relateds
+    - [#451](https://github.com/bounswe/bounswe2023group6/pull/451): Forum tag feature and minor enhancements
