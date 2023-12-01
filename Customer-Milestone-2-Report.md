@@ -12,6 +12,17 @@
 
 ## 1.3 Describe any changes your team has made since Milestone 1 or planned for the future to improve the development process. Explain how these changes impacted or will impact your process:
 
+Since Milestone 1, our team has implemented several strategic changes to enhance our development process like a focus on issue management, pull request (PR) handling etc. These changes are designed to streamline our workflow, improve clarity, and ensure higher quality outcomes.
+
+1. **Refining Issue Descriptions:** We realized the importance of clear and detailed issue descriptions for effective team collaboration. Moving forward, we are committed to providing comprehensive details in our issue tracking system. This includes clearer titles, more descriptive texts, and relevant tagging. This change has already led to a reduction in misunderstandings and accelerated issue resolution times.
+
+2. **Enhancing PR Descriptions:** Acknowledging the role of well-documented PRs in code quality, we are now focusing on enhancing our PR descriptions. This includes providing context, summarizing changes, and linking related issues. Improved PR descriptions are aiding in better code reviews and reducing the time required for code integration.
+
+3. **Continual Feedback and Iterative Improvement:** We are instituting a process of continual feedback among team members. This iterative approach to process improvement is fostering a culture of continuous learning and adaptability.
+
+These changes are not just procedural but are part of a shift towards a more collaborative, transparent, and quality-focused development culture. We anticipate that these adjustments will significantly enhance our efficiency, reduce errors, and lead to a more streamlined development process, ultimately contributing to the success of our project.
+
+
 ## 1.4 List and status of deliverables:
 
 |**Deliverable**|**Status**|
