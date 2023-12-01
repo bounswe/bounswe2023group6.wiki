@@ -22,13 +22,17 @@
     - [#448](https://github.com/bounswe/bounswe2023group6/issues/448): Added tag feature usage for forum posts
 
 - **Pull requests:**
+
   - I created the following pull requests during this milestone, each reflecting my hands-on implementation work:
+
     - [#435](https://github.com/bounswe/bounswe2023group6/pull/435): Backend/enhancement/forum-post-endpoints#405 
     - [#436](https://github.com/bounswe/bounswe2023group6/pull/436): Backend/enhancement/comments-endpoints#406 
     - [#438](https://github.com/bounswe/bounswe2023group6/pull/438): Backend/enhancement/report-like-features#437
     - [#445](https://github.com/bounswe/bounswe2023group6/pull/445): Backend/enhancement/refactor-post-comment-relateds#441
     - [#451](https://github.com/bounswe/bounswe2023group6/pull/451): backend/enhancement/forum-tag-feature
+
   - Reviewed following pull requests:
+
     - [#457](https://github.com/bounswe/bounswe2023group6/pull/457):backend/enhancement/implement-game-page-related-endpoint-#393
     - [#447](https://github.com/bounswe/bounswe2023group6/pull/447):backend/enhancement/implement-tag-related-functions-#446
     - [#443](https://github.com/bounswe/bounswe2023group6/pull/443):backend/enhancement/enhance-profile-related-endpoints-#403
