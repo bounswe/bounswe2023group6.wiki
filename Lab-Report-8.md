@@ -1,0 +1,76 @@
+# Project Development Weekly Progress Report
+
+**Team Name:** Group 6 - Game Lounge
+
+**Date:** 05.12.2023
+
+## Progress Summary
+**This week** we focused on Milestone 2 presentation:
+- Added games to homepage
+- Integrate posts and games to backend
+- Added game and post creation pop-ups
+- Implemented comment, report and like features
+- Deployed our project
+
+**Our objective for the following week** is to make improvements according to feedbacks from Milestone 2 and handle the negative feedback. We will complete missing features especially in forum, game and profile pages. Also, we will start to implement admin and annotation features.
+
+## What was planned for the last two weeks? How did it go?
+
+| Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration | 
+| -------- | ----- | -------- | --- | --- | --- | --- |
+|[Mobile] Persistence Navigation Bar |[#431](https://github.com/bounswe/bounswe2023group6/issues/431)| Süleyman Melih Portakal | 28.11.2023 | [#409](https://github.com/bounswe/bounswe2023group6/pull/409) | 3hr| 3hr |
+|[Mobile] Game Page Get Service Integration |[#430](https://github.com/bounswe/bounswe2023group6/issues/430)| Süleyman Melih Portakal | 28.11.2023 | - | 3hr| 3hr |
+|[Mobile] Display Related Posts on Game Page Description |[#429](https://github.com/bounswe/bounswe2023group6/issues/429)| Süleyman Melih Portakal | 28.11.2023 | - | 3hr| 2hr |
+|[Mobile] SessionId Storage in Shared Preferences |[#428](https://github.com/bounswe/bounswe2023group6/issues/428)| Erkam Kavak | 28.11.2023 | - | 3hr| 4hr |
+|[Mobile] Update Game List Page |[#427](https://github.com/bounswe/bounswe2023group6/issues/427)| Umut Demir | 28.11.2023 | - | 3hr| 3hr |
+|[Mobile] Implement create/update gamepage service |[#426](https://github.com/bounswe/bounswe2023group6/issues/426)| Umut Demir | 28.11.2023 | - | 3hr| 4hr |
+|[Mobile] Profile Edit Page |[#425](https://github.com/bounswe/bounswe2023group6/issues/425)| Muhammet Mustafa Küçük | 28.11.2023 | - | 3hr| 3hr |
+|[Mobile] Post Page Reply Section |[#424](https://github.com/bounswe/bounswe2023group6/issues/424)| Erkam Kavak | 28.11.2023 | - | 3hr| 2hr |
+|[Mobile] Post Page Missing Parts: Tag, Related Game, Original Poster, User Information |[#423](https://github.com/bounswe/bounswe2023group6/issues/423)| Erkam Kavak | 28.11.2023 | - | 2hr| 3hr |
+|[Mobile] Post Page CRUD Operations and Service Connections |[#422](https://github.com/bounswe/bounswe2023group6/issues/422)| Erkam Kavak | 28.11.2023 | - | 3hr| 3hr |
+|[Frontend] Rate the game |[#421](https://github.com/bounswe/bounswe2023group6/issues/421)| Ömer Talip Akalın | 28.11.2023 | - | 4hr| 3hr |
+|[Frontend] Edit Game Page |[#420](https://github.com/bounswe/bounswe2023group6/issues/420)| Halis Ayberk Erdem | 28.11.2023 | - | 4hr| 3hr |
+|[Frontend] Add game page |[#419](https://github.com/bounswe/bounswe2023group6/issues/419)| Ömer Talip Akalın | 28.11.2023 | - | 4hr| 3hr |
+|[Frontend] Add like/dislike functionality  |[#418](https://github.com/bounswe/bounswe2023group6/issues/418)| Hüseyin Çivi | 28.11.2023 | - | 4hr| 3hr |
+|[Frontend] Comment Addition Functionality |[#417](https://github.com/bounswe/bounswe2023group6/issues/417)| Halis Ayberk Erdem | 28.11.2023 | - | 4hr| 3hr |
+|[Frontend] Edit post page |[#416](https://github.com/bounswe/bounswe2023group6/issues/416)| Ömer Talip Akalın | 28.11.2023 | - | 4hr| 3hr |
+|[Frontend] Add post page popup |[#415](https://github.com/bounswe/bounswe2023group6/issues/415)| Hüseyin Çivi | 28.11.2023 | - | 4hr| 3hr |
+|[Frontend] Improve Forum Page |[#414](https://github.com/bounswe/bounswe2023group6/issues/414)| Ömer Talip Akalın | 28.11.2023 | - | 4hr| 3hr |
+|[Frontend] Add create game page |[#413](https://github.com/bounswe/bounswe2023group6/issues/413)| Halis Ayberk Erdem | 28.11.2023 | - | 4hr| 4hr |
+|[Frontend] Integrate profile page |[#411](https://github.com/bounswe/bounswe2023group6/issues/411)| Ömer Talip Akalın | 28.11.2023 | - | 4hr| 3hr |
+|[Backend] Implementing Authentication and Authorization Middlewares |[#407](https://github.com/bounswe/bounswe2023group6/issues/407)| Ömer Bahadıroğlu | 28.11.2023 | - | 3hr| 4hr |
+|[Backend] Implementation of "Comments" Related Endpoints |[#406](https://github.com/bounswe/bounswe2023group6/issues/406)| Ömer Bahadıroğlu | 28.11.2023 | - | 3hr| 3hr |
+|[Backend] Implementing Posts (Forum) Related Endpoints |[#405](https://github.com/bounswe/bounswe2023group6/issues/405)| Ömer Bahadıroğlu | 28.11.2023 | - | 3hr| 3hr |
+|[Backend] Update Registration Endpoint |[#404](https://github.com/bounswe/bounswe2023group6/issues/404)| Emre Türker| 28.11.2023 | - | 3hr| 3hr |
+|[Backend] Implementing Profile Page Related Endpoints |[#403](https://github.com/bounswe/bounswe2023group6/issues/403)| Emre Türker | 28.11.2023 | - | 3hr| 4hr |
+
+
+
+
+## Completed tasks that were not planned for the week
+
+| Description  | Issue | Assignee | Due | PR |
+| -------- | ----- | -------- | --- | --- |
+| Write README File for The Backend | [#303](https://github.com/bounswe/bounswe2023group6/issues/303) | Emre Türker | 31.10.2023 | | 1hr | 
+
+
+
+## Your plans for the next week
+| Description | Issue | Assignee | Due | Estimated Duration |
+| --- | --- | --- | --- | --- |
+| Determining proper components for the UI | [#356](https://github.com/bounswe/bounswe2023group6/issues/356) | All Frontend Team | 08.11.2023 | 2hr |
+
+
+
+## Participants
+- Ahmet Kudu
+- Beyzanur Bektan
+- Emre Sin
+- Emre Türker
+- Erkam Kavak
+- Hüseyin Çivi
+- Muhammet Mustafa Küçük
+- Ömer Bahadıroğlu
+- Ömer Talip Akalın
+- Süleyman Melih Portakal
+- Umut Demir
