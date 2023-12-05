@@ -51,7 +51,8 @@
 
 | Description  | Issue | Assignee | Due | PR |
 | -------- | ----- | -------- | --- | --- |
-| [Frontend ] Fix Styling | [#303](https://github.com/bounswe/bounswe2023group6/issues/303) | Beyzanur Bektan | 28.11.2023 | [#464](https://github.com/bounswe/bounswe2023group6/pull/464) | 
+| [Frontend ] Fix Styling | [#460](https://github.com/bounswe/bounswe2023group6/issues/460) | Beyzanur Bektan | 28.11.2023 | [#464](https://github.com/bounswe/bounswe2023group6/pull/464) | 
+| [Frontend ] Fix Styling | [#468](https://github.com/bounswe/bounswe2023group6/issues/468) | Beyzanur Bektan | 28.11.2023 | [#475](https://github.com/bounswe/bounswe2023group6/pull/475) | 
 
 
 
