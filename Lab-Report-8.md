@@ -55,6 +55,8 @@
 | [Frontend] Improve Profile Page | [#468](https://github.com/bounswe/bounswe2023group6/issues/468) | Beyzanur Bektan | 28.11.2023 | [#475](https://github.com/bounswe/bounswe2023group6/pull/475) | 
 | Preparing a part of Milestone 2 Review: Status of the Requirements | [#492](https://github.com/bounswe/bounswe2023group6/issues/492) | Ahmet Kudu | 1.12.2023 | [#498](https://github.com/bounswe/bounswe2023group6/pull/498) | 
 | Taking Notes About the Feedbacks Given in the Customer Presentation 2 | [#491](https://github.com/bounswe/bounswe2023group6/issues/491) | Ahmet Kudu | 1.12.2023 | [#498](https://github.com/bounswe/bounswe2023group6/pull/498) | 
+| [Frontend] Report Button | [#482](https://github.com/bounswe/bounswe2023group6/issues/482)| Hüseyin Çivi | 27.11.2023 | [#484](https://github.com/bounswe/bounswe2023group6/pull/484) | 
+| [Frontend] Game part added to homepage | [#476](https://github.com/bounswe/bounswe2023group6/issues/476)| Hüseyin Çivi | 27.11.2023 | [#477](https://github.com/bounswe/bounswe2023group6/pull/477) |
 
 
 
