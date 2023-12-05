@@ -78,7 +78,7 @@
 | [Mobile] Add sorting to comments| [#511](https://github.com/bounswe/bounswe2023group6/issues/511) | Muhammet Mustafa Küçük | 12.12.2023 | 2hr |
 | [Frontend] Navbar Fixing| [#512](https://github.com/bounswe/bounswe2023group6/issues/512) | Halis Ayberk Erdem | 12.12.2023 | 3hr |
 | [Backend] Annotation research| [#513](https://github.com/bounswe/bounswe2023group6/issues/513) | Emre Sin | 12.12.2023 | 3hr |
-| [Frontend] Edit game| [#514](https://github.com/bounswe/bounswe2023group6/issues/514) | Hüseyin Çivi | 12.12.2023 | 4hr |
+| [Frontend] Edit game| [#514](https://github.com/bounswe/bounswe2023group6/issues/514) | Halis Ayberk Erdem | 12.12.2023 | 4hr |
 | [Frontend] Create Intermediary Forum Page| [#515](https://github.com/bounswe/bounswe2023group6/issues/515) | Beyzanur Bektan | 12.12.2023 | 3hr |
 | [Mobile] Implement LFG Page| [#516](https://github.com/bounswe/bounswe2023group6/issues/516) | Süleyman Melih Portakal | 12.12.2023 | 4hr |
 | [Frontend] Improve General Styling| [#517](https://github.com/bounswe/bounswe2023group6/issues/517) | Beyzanur Bektan | 19.12.2023 | 4hr |
