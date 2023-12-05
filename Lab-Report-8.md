@@ -53,6 +53,9 @@
 | -------- | ----- | -------- | --- | --- |
 | [Frontend] Fix Styling | [#460](https://github.com/bounswe/bounswe2023group6/issues/460) | Beyzanur Bektan | 28.11.2023 | [#464](https://github.com/bounswe/bounswe2023group6/pull/464) | 
 | [Frontend] Improve Profile Page | [#468](https://github.com/bounswe/bounswe2023group6/issues/468) | Beyzanur Bektan | 28.11.2023 | [#475](https://github.com/bounswe/bounswe2023group6/pull/475) | 
+| Preparing a part of Milestone 2 Review: Status of the Requirements | [#492](https://github.com/bounswe/bounswe2023group6/issues/492) | Ahmet Kudu | 1.12.2023 | [#498](https://github.com/bounswe/bounswe2023group6/pull/498) | 
+| Taking Notes About the Feedbacks Given in the Customer Presentation 2 | [#491](https://github.com/bounswe/bounswe2023group6/issues/491) | Ahmet Kudu | 1.12.2023 | [#498](https://github.com/bounswe/bounswe2023group6/pull/498) | 
+
 
 
 
@@ -61,6 +64,10 @@
 | --- | --- | --- | --- | --- |
 | [Frontend] Edit Post Page | [#416](https://github.com/bounswe/bounswe2023group6/issues/416) | Hüseyin Çivi | 13.12.2023 | 3hr |
 | [Backend] Forum posts adding images feature research and implement | [#500](https://github.com/bounswe/bounswe2023group6/issues/500) | Ömer Bahadıroğlu | 12.12.2023 | 4hr |
+| [Backend] Creating endpoint returning the games liked by an user - Milestone 2 Feedback  | [#506](https://github.com/bounswe/bounswe2023group6/issues/506) | Ahmet Kudu | 12.12.2023 | 2hr |
+| [Backend] Determine static values for the fields relating to a Game - Milestone 2 Feedback   | [#508](https://github.com/bounswe/bounswe2023group6/issues/508) | Ahmet Kudu | 12.12.2023 | 3hr |
+| [Backend] Creating Basic Admin Approval Mechanism | [#524](https://github.com/bounswe/bounswe2023group6/issues/524) | Ahmet Kudu | 12.12.2023 | 4hr |
+
 
 
 
