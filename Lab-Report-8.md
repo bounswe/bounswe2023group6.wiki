@@ -64,6 +64,7 @@
 | --- | --- | --- | --- | --- |
 | [Frontend] Edit Post Page | [#416](https://github.com/bounswe/bounswe2023group6/issues/416) | Hüseyin Çivi | 13.12.2023 | 3hr |
 | [Backend] Forum posts adding images feature research and implement | [#500](https://github.com/bounswe/bounswe2023group6/issues/500) | Ömer Bahadıroğlu | 12.12.2023 | 4hr |
+| [Backend] Forum section game related a few endpoints | [#501](https://github.com/bounswe/bounswe2023group6/issues/501) | Ömer Bahadıroğlu | 12.12.2023 | 3hr |
 | [Backend] Creating endpoint returning the games liked by an user - Milestone 2 Feedback  | [#506](https://github.com/bounswe/bounswe2023group6/issues/506) | Ahmet Kudu | 12.12.2023 | 2hr |
 | [Backend] Determine static values for the fields relating to a Game - Milestone 2 Feedback   | [#508](https://github.com/bounswe/bounswe2023group6/issues/508) | Ahmet Kudu | 12.12.2023 | 3hr |
 | [Backend] Creating Basic Admin Approval Mechanism | [#524](https://github.com/bounswe/bounswe2023group6/issues/524) | Ahmet Kudu | 12.12.2023 | 4hr |
