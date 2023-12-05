@@ -59,7 +59,8 @@
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Determining proper components for the UI | [#460](https://github.com/bounswe/bounswe2023group6/issues/460) | All Frontend Team | 08.11.2023 | 2hr |
+| [Frontend] Edit Post Page | [#416](https://github.com/bounswe/bounswe2023group6/issues/416) | Hüseyin Çivi | 13.12.2023 | 3hr |
+| [Backend] Forum posts adding images feature research and implement | [#500](https://github.com/bounswe/bounswe2023group6/issues/500) | Ömer Bahadıroğlu | 12.12.2023 | 4hr |
 
 
 
