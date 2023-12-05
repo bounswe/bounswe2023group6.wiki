@@ -38,12 +38,9 @@
 |[Frontend] Improve Forum Page |[#414](https://github.com/bounswe/bounswe2023group6/issues/414)| Ömer Talip Akalın | 28.11.2023 | - | 4hr| 3hr |
 |[Frontend] Add create game page |[#413](https://github.com/bounswe/bounswe2023group6/issues/413)| Halis Ayberk Erdem | 28.11.2023 | - | 4hr| 4hr |
 |[Frontend] Integrate profile page |[#411](https://github.com/bounswe/bounswe2023group6/issues/411)| Ömer Talip Akalın | 28.11.2023 | - | 4hr| 3hr |
-|[Backend] Implementing Authentication and Authorization Middlewares |[#407](https://github.com/bounswe/bounswe2023group6/issues/407)| Ömer Bahadıroğlu | 28.11.2023 | [#435](https://github.com/bounswe/bounswe2023group6/pull/435) | 1hr| 1hr |
-|[Backend] Implementation of "Comments" Related Endpoints |[#406](https://github.com/bounswe/bounswe2023group6/issues/406)| Ömer Bahadıroğlu | 28.11.2023 | [#436](https://github.com/bounswe/bounswe2023group6/pull/436) | 3hr| 3hr |
-|[Backend] Implementing Posts (Forum) Related Endpoints |[#405](https://github.com/bounswe/bounswe2023group6/issues/405)| Ömer Bahadıroğlu | 28.11.2023 | [#435](https://github.com/bounswe/bounswe2023group6/pull/435) | 3hr| 3hr |
-|[Backend] Initialize report and like features, some refactors to backend|[#437](https://github.com/bounswe/bounswe2023group6/issues/437)| Ömer Bahadıroğlu | 28.11.2023 | [#438](https://github.com/bounswe/bounswe2023group6/pull/438) | 3hr| 3hr |
-|[Backend] Refactor Post and Comments Related Endpoints #441|[#441](https://github.com/bounswe/bounswe2023group6/issues/441)| Ömer Bahadıroğlu | 28.11.2023 | [#445](https://github.com/bounswe/bounswe2023group6/pull/445) | 3hr| 3hr |
-|[Backend] Adding tag feature usage for forum posts #448 |[#448](https://github.com/bounswe/bounswe2023group6/issues/448)| Ömer Bahadıroğlu | 28.11.2023 | [#451](https://github.com/bounswe/bounswe2023group6/pull/451) | 3hr| 3hr |
+|[Backend] Implementing Authentication and Authorization Middlewares |[#407](https://github.com/bounswe/bounswe2023group6/issues/407)| Ömer Bahadıroğlu | 23.11.2023 | [#435](https://github.com/bounswe/bounswe2023group6/pull/435) | 1hr| 1hr |
+|[Backend] Implementation of "Comments" Related Endpoints |[#406](https://github.com/bounswe/bounswe2023group6/issues/406)| Ömer Bahadıroğlu | 23.11.2023 | [#436](https://github.com/bounswe/bounswe2023group6/pull/436) | 3hr| 3hr |
+|[Backend] Implementing Posts (Forum) Related Endpoints |[#405](https://github.com/bounswe/bounswe2023group6/issues/405)| Ömer Bahadıroğlu | 23.11.2023 | [#435](https://github.com/bounswe/bounswe2023group6/pull/435) | 3hr| 3hr |
 |[Backend] Update Registration Endpoint |[#404](https://github.com/bounswe/bounswe2023group6/issues/404)| Emre Türker| 28.11.2023 | - | 3hr| 3hr |
 |[Backend] Implementing Profile Page Related Endpoints |[#403](https://github.com/bounswe/bounswe2023group6/issues/403)| Emre Türker | 28.11.2023 | - | 3hr| 4hr |
 |[Backend] Gamepage related backend layers |[#393](https://github.com/bounswe/bounswe2023group6/issues/393)| Ahmet Kudu | 28.11.2023 | [#457](https://github.com/bounswe/bounswe2023group6/pull/457) | 3hr| 4hr |
@@ -60,6 +57,9 @@
 | Taking Notes About the Feedbacks Given in the Customer Presentation 2 | [#491](https://github.com/bounswe/bounswe2023group6/issues/491) | Ahmet Kudu | 1.12.2023 | [#498](https://github.com/bounswe/bounswe2023group6/pull/498) | 
 | [Frontend] Report Button | [#482](https://github.com/bounswe/bounswe2023group6/issues/482)| Hüseyin Çivi | 27.11.2023 | [#484](https://github.com/bounswe/bounswe2023group6/pull/484) | 
 | [Frontend] Game part added to homepage | [#476](https://github.com/bounswe/bounswe2023group6/issues/476)| Hüseyin Çivi | 27.11.2023 | [#477](https://github.com/bounswe/bounswe2023group6/pull/477) |
+|[Backend] Initialize report and like features, some refactors to backend|[#437](https://github.com/bounswe/bounswe2023group6/issues/437)| Ömer Bahadıroğlu, Emre Türker | 23.11.2023 | [#438](https://github.com/bounswe/bounswe2023group6/pull/438) | 3hr| 3hr |
+|[Backend] Refactor Post and Comments Related Endpoints #441|[#441](https://github.com/bounswe/bounswe2023group6/issues/441)| Ömer Bahadıroğlu | 24.11.2023 | [#445](https://github.com/bounswe/bounswe2023group6/pull/445) | 3hr| 3hr |
+|[Backend] Adding tag feature usage for forum posts #448 |[#448](https://github.com/bounswe/bounswe2023group6/issues/448)| Ömer Bahadıroğlu | 25.11.2023 | [#451](https://github.com/bounswe/bounswe2023group6/pull/451) | 3hr| 3hr |
 
 
 
