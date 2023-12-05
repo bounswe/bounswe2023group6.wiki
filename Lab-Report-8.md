@@ -43,7 +43,7 @@
 |[Backend] Implementing Posts (Forum) Related Endpoints |[#405](https://github.com/bounswe/bounswe2023group6/issues/405)| Ömer Bahadıroğlu | 28.11.2023 | - | 3hr| 3hr |
 |[Backend] Update Registration Endpoint |[#404](https://github.com/bounswe/bounswe2023group6/issues/404)| Emre Türker| 28.11.2023 | - | 3hr| 3hr |
 |[Backend] Implementing Profile Page Related Endpoints |[#403](https://github.com/bounswe/bounswe2023group6/issues/403)| Emre Türker | 28.11.2023 | - | 3hr| 4hr |
-
+|[Backend] Gamepage related backend layers |[#393](https://github.com/bounswe/bounswe2023group6/issues/393)| Ahmet Kudu | 28.11.2023 | [#457](https://github.com/bounswe/bounswe2023group6/pull/457) | 3hr| 4hr |
 
 
 
