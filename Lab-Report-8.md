@@ -51,14 +51,14 @@
 
 | Description  | Issue | Assignee | Due | PR |
 | -------- | ----- | -------- | --- | --- |
-| Write README File for The Backend | [#303](https://github.com/bounswe/bounswe2023group6/issues/303) | Emre Türker | 31.10.2023 | | 1hr | 
+| [Frontend ] Fix Styling | [#303](https://github.com/bounswe/bounswe2023group6/issues/303) | Beyzanur Bektan | 28.11.2023 | [#464](https://github.com/bounswe/bounswe2023group6/pull/464) | 
 
 
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Determining proper components for the UI | [#356](https://github.com/bounswe/bounswe2023group6/issues/356) | All Frontend Team | 08.11.2023 | 2hr |
+| Determining proper components for the UI | [#460](https://github.com/bounswe/bounswe2023group6/issues/460) | All Frontend Team | 08.11.2023 | 2hr |
 
 
 
