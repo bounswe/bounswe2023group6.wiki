@@ -24,7 +24,7 @@
 |[Mobile] SessionId Storage in Shared Preferences |[#428](https://github.com/bounswe/bounswe2023group6/issues/428)| Erkam Kavak | 28.11.2023 | - | 3hr| 4hr |
 |[Mobile] Update Game List Page |[#427](https://github.com/bounswe/bounswe2023group6/issues/427)| Umut Demir | 28.11.2023 | - | 3hr| 3hr |
 |[Mobile] Implement create/update gamepage service |[#426](https://github.com/bounswe/bounswe2023group6/issues/426)| Umut Demir | 28.11.2023 | - | 3hr| 4hr |
-|[Mobile] Profile Edit Page |[#425](https://github.com/bounswe/bounswe2023group6/issues/425)| Muhammet Mustafa Küçük | 28.11.2023 | - | 3hr| 3hr |
+|[Mobile] Profile Edit Page |[#425](https://github.com/bounswe/bounswe2023group6/issues/425)| Muhammet Mustafa Küçük | 28.11.2023 | [#473](https://github.com/bounswe/bounswe2023group6/pull/473) | 3hr| 3hr |
 |[Mobile] Post Page Reply Section |[#424](https://github.com/bounswe/bounswe2023group6/issues/424)| Erkam Kavak | 28.11.2023 | - | 3hr| 2hr |
 |[Mobile] Post Page Missing Parts: Tag, Related Game, Original Poster, User Information |[#423](https://github.com/bounswe/bounswe2023group6/issues/423)| Erkam Kavak | 28.11.2023 | - | 2hr| 3hr |
 |[Mobile] Post Page CRUD Operations and Service Connections |[#422](https://github.com/bounswe/bounswe2023group6/issues/422)| Erkam Kavak | 28.11.2023 | - | 3hr| 3hr |
