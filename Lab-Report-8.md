@@ -14,6 +14,11 @@
 
 **Our objective for the following week** is to make improvements according to feedbacks from Milestone 2 and handle the negative feedback. We will complete missing features especially in forum, game and profile pages. Also, we will start to implement admin and annotation features.
 
+## Report Task
+First priority is the 'in progress' statuses that are located in the [Progress according to requirements for Milestone 2](https://github.com/bounswe/bounswe2023group6/wiki/Progress-according-to-requirements-for-Milestone-2-%E2%80%90-(not-started)-(in-progress)-(completed)) which was prepared for the Milestone 2 report since they are in progress. Our second priority is the requirements relating to the Recommendation and Annotation staff because of the two reasons. One reason is that the recommendation feature is the most important feature that will use our domain-specific parts, which are relating to the game and character staffs, of our platform. Second reason is that we will be learned about the JSON-LD method and IRI after implementing the annotation feature. The rest requirement is the our third priorities. 
+
+You can see the all priorities depicted as (1) standing for first priority, (2) standing for second priority, and (3) standing for third priority besides to the [requirements](https://github.com/bounswe/bounswe2023group6/wiki/The-Priorities-of-the-Requirements). 
+
 ## What was planned for the last two weeks? How did it go?
 
 | Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration | 
