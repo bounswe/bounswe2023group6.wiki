@@ -87,7 +87,7 @@
 | [Mobile] Profile Follow, See Followers| [#520](https://github.com/bounswe/bounswe2023group6/issues/520) | Erkam Kavak | 12.12.2023 | 3hr |
 | [Mobile] Post Add Category, Date, Tags| [#521](https://github.com/bounswe/bounswe2023group6/issues/521) | Erkam Kavak | 12.12.2023 | 3hr |
 | [Mobile] Game Update Page| [#525](https://github.com/bounswe/bounswe2023group6/issues/521) | Umut Demir | 12.12.2023 | 3hr |
-| [Mobile] Game Missing Parts| [#522](https://github.com/bounswe/bounswe2023group6/issues/522) | Süleyman Melih Portakal | 12.12.2023 | 4hr |
+| [Mobile] Game Missing Parts| [#526](https://github.com/bounswe/bounswe2023group6/issues/526) | Süleyman Melih Portakal | 12.12.2023 | 4hr |
 | [Mobile] Post/Comment Add Image| [#527](https://github.com/bounswe/bounswe2023group6/issues/527) | Umut Demir | 12.12.2023 | 3hr |
 
 
