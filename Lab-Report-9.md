@@ -25,7 +25,7 @@ Over the past week, the team made significant progress on various aspects of the
 | [Backend] Creating Basic Admin Approval Mechanism | [#524](https://github.com/bounswe/bounswe2023group6/issues/524) | Ahmet Kudu | 12.12.2023 |[#537](https://github.com/bounswe/bounswe2023group6/pull/537)| 4hr | 3hr |
 | [Frontend][Backend] Fix CORS completely | [#502](https://github.com/bounswe/bounswe2023group6/issues/502) | Ömer Talip Akalın, Muhammet Mustafa Küçük | 12.12.2023 |---| 4hr | 3hr |
 | [Backend] Fix AWS S3| [#504](https://github.com/bounswe/bounswe2023group6/issues/504) | Emre Türker | 12.12.2023 |---| 4hr | 2hr |
-| [Frontend] Add rated games section to the profile page| [#505](https://github.com/bounswe/bounswe2023group6/issues/505) | Ömer Talip Akalın | 12.12.2023 |---| 3hr | 2.5hr |
+| [Frontend] Add rated games section to the profile page| [#505](https://github.com/bounswe/bounswe2023group6/issues/505) | Ömer Talip Akalın | 12.12.2023 |[#560](https://github.com/bounswe/bounswe2023group6/pull/560)| 3hr | 2.5hr |
 | [Backend] Missing Profile Features| [#507](https://github.com/bounswe/bounswe2023group6/issues/507) | Emre Türker | 12.12.2023 |---| 4hr | 1hr |
 | [Mobile] Add filtering to post page| [#509](https://github.com/bounswe/bounswe2023group6/issues/509) | Muhammet Mustafa Küçük | 12.12.2023 |---| 2hr | 3hr |
 | [Mobile] Add sorting to post page| [#510](https://github.com/bounswe/bounswe2023group6/issues/510) | Muhammet Mustafa Küçük | 12.12.2023 |---| 2hr | 2hr |
