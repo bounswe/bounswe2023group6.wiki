@@ -66,6 +66,7 @@ Last week we created a plan for the 2-week period. We are halfway through our pl
 | [Backend] LFG section endpoints implementation | [#562](https://github.com/bounswe/bounswe2023group6/issues/562) | Ömer Bahadıroğlu | 19.12.2023 | 3hr |
 | [Backend] Missing Profile Features| [#507](https://github.com/bounswe/bounswe2023group6/issues/507) | Emre Türker | 19.12.2023 | 4hr | 
 | [Backend] Fix AWS S3| [#504](https://github.com/bounswe/bounswe2023group6/issues/504) | Emre Türker | 19.12.2023 | 4hr |
+| [Backend] Recommendation Algorithm| [#563](https://github.com/bounswe/bounswe2023group6/issues/563) | Emre Türker | 20.12.2023 | 4hr |
 | [Mobile] Profile Follow, See Followers| [#520](https://github.com/bounswe/bounswe2023group6/issues/520) | Erkam Kavak | 19.12.2023 | 3hr |
 | [Frontend][Backend] Fix CORS completely | [#502](https://github.com/bounswe/bounswe2023group6/issues/502) | Ömer Talip Akalın, Muhammet Mustafa Küçük | 19.12.2023 | 4hr |
 | [Mobile] Add filtering to post page| [#509](https://github.com/bounswe/bounswe2023group6/issues/509) | Muhammet Mustafa Küçük | 19.12.2023 | 2hr |
