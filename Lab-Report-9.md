@@ -52,7 +52,8 @@ Over the past week, the team made significant progress on various aspects of the
 | Description  | Issue | Assignee | Due | PR |
 | -------- | ----- | -------- | --- | --- |
 
-
+## Planned vs. Actual
+Last week we created a plan for the 2-week period. We are halfway through our plan this week and plan to complete our issues next week.
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
