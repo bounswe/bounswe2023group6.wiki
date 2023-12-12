@@ -27,8 +27,8 @@ Over the past week, the team made significant progress on various aspects of the
 | [Frontend] Add rated games section to the profile page| [#505](https://github.com/bounswe/bounswe2023group6/issues/505) | Ömer Talip Akalın | 12.12.2023 |[#560](https://github.com/bounswe/bounswe2023group6/pull/560)| 3hr | 2.5hr |
 | [Backend] Missing Profile Features| [#507](https://github.com/bounswe/bounswe2023group6/issues/507) | Emre Türker | 12.12.2023 |---| 4hr | 1hr |
 | [Mobile] Add filtering to post page| [#509](https://github.com/bounswe/bounswe2023group6/issues/509) | Muhammet Mustafa Küçük | 12.12.2023 |---| 2hr | 3hr |
-| [Mobile] Add sorting to post page| [#510](https://github.com/bounswe/bounswe2023group6/issues/510) | Muhammet Mustafa Küçük | 12.12.2023 |---| 2hr | 2hr |
-| [Mobile] Add sorting to comments| [#511](https://github.com/bounswe/bounswe2023group6/issues/511) | Muhammet Mustafa Küçük | 12.12.2023 |---| 2hr | 2hr |
+| [Mobile] Add sorting to post page| [#510](https://github.com/bounswe/bounswe2023group6/issues/510) | Muhammet Mustafa Küçük | 12.12.2023 |[#544](https://github.com/bounswe/bounswe2023group6/pull/544)| 2hr | 2hr |
+| [Mobile] Add sorting to comments| [#511](https://github.com/bounswe/bounswe2023group6/issues/511) | Muhammet Mustafa Küçük | 12.12.2023 |[#540](https://github.com/bounswe/bounswe2023group6/pull/540)| 2hr | 2hr |
 | [Frontend] Navbar Fixing| [#512](https://github.com/bounswe/bounswe2023group6/issues/512) | Halis Ayberk Erdem | 12.12.2023 |[#542](https://github.com/bounswe/bounswe2023group6/pull/542)| 3hr | 2hr |
 | [Backend] Annotation research| [#513](https://github.com/bounswe/bounswe2023group6/issues/513) | Emre Sin | 12.12.2023 |---| 3hr | 3hr |
 | [Frontend] Create Intermediary Forum Page| [#515](https://github.com/bounswe/bounswe2023group6/issues/515) | Beyzanur Bektan | 12.12.2023 |[#546](https://github.com/bounswe/bounswe2023group6/pull/546)| 3hr | 3hr |
