@@ -70,6 +70,16 @@ Over the past week, the team made significant progress on various aspects of the
 | [Mobile] Game Missing Parts| [#526](https://github.com/bounswe/bounswe2023group6/issues/526) | Süleyman Melih Portakal | 19.12.2023 |4hr |
 | [Frontend] Improve General Styling| [#517](https://github.com/bounswe/bounswe2023group6/issues/517) | Beyzanur Bektan | 19.12.2023 | 4hr |
 | [Mobile] Post/Comment Add Image| [#527](https://github.com/bounswe/bounswe2023group6/issues/527) | Umut Demir | 19.12.2023 | 3hr |
+| [Backend] Implementing Annotations | [#541](https://github.com/bounswe/bounswe2023group6/issues/541) | Emre Sin | 19.12.2023 | 4hr |
+| [Frontend] Guest restrictions should be added| [#543](https://github.com/bounswe/bounswe2023group6/issues/543) | Halis Ayberk Erdem | 19.12.2023 | 3hr |
+| [Mobile] Implement Admin Panel | [#545](https://github.com/bounswe/bounswe2023group6/issues/545) | Süleyman Melih Portakal | 19.12.2023 | 3hr |
+| [[Mobile] Refactor Model Class for Groups| [#547](https://github.com/bounswe/bounswe2023group6/issues/547) | Umut Demir | 19.12.2023 | 3hr |
+| [Mobile] Create Service for LFG| [#548](https://github.com/bounswe/bounswe2023group6/issues/548) | Umut Demir | 19.12.2023 | 4hr |
+| [Mobile] Update Service for LFG| [#549](https://github.com/bounswe/bounswe2023group6/issues/549) | Umut Demir | 19.12.2023 | 3hr |
+| Complete the Requirements Relating to the Guest and Admin | [#550](https://github.com/bounswe/bounswe2023group6/issues/550) | Ahmet Kudu | 19.12.2023 | 3hr |
+| [Mobile] Implement Update Game Service | [#551](https://github.com/bounswe/bounswe2023group6/issues/551) | Süleyman Melih Portakal | 19.12.2023 | 3hr |
+| [Mobile] Update Page for LFG | [#552](https://github.com/bounswe/bounswe2023group6/issues/552) | Umut Demir | 19.12.2023 | 3hr |
+| [Mobile] Implement Searchbar | [#553](https://github.com/bounswe/bounswe2023group6/issues/553) | Mustafa Küçük | 19.12.2023 | 3hr |
 | [Frontend] Add LFG Page| [#554](https://github.com/bounswe/bounswe2023group6/issues/554) | Hüseyin Çivi | 19.12.2023 | 4hr |
 
 ## Participants
