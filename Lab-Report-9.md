@@ -34,7 +34,7 @@ Over the past week, the team made significant progress on various aspects of the
 | [Backend] Annotation research| [#513](https://github.com/bounswe/bounswe2023group6/issues/513) | Emre Sin | 12.12.2023 |---| 3hr | 3hr |
 | [Frontend] Create Intermediary Forum Page| [#515](https://github.com/bounswe/bounswe2023group6/issues/515) | Beyzanur Bektan | 12.12.2023 |[#546](https://github.com/bounswe/bounswe2023group6/pull/546)| 3hr | 3hr |
 | [Mobile] Implement LFG Page| [#516](https://github.com/bounswe/bounswe2023group6/issues/516) | Süleyman Melih Portakal | 12.12.2023 |---| 4hr | 1hr |
-| [Frontend] Improve General Styling| [#517](https://github.com/bounswe/bounswe2023group6/issues/517) | Beyzanur Bektan | 19.12.2023 | not started | 4hr | 2hr |
+| [Frontend] Improve General Styling| [#517](https://github.com/bounswe/bounswe2023group6/issues/517) | Beyzanur Bektan | 19.12.2023 | --- | 4hr | 2hr |
 | [Mobile] LFG list/create page| [#518](https://github.com/bounswe/bounswe2023group6/issues/518) | Umut Demir | 12.12.2023 |---| 4hr | 3hr |
 | [Mobile] Annotations Functionality| [#519](https://github.com/bounswe/bounswe2023group6/issues/519) | Erkam Kavak | 12.12.2023 |---|4hr | 4hr |
 | [Mobile] Profile Follow, See Followers| [#520](https://github.com/bounswe/bounswe2023group6/issues/520) | Erkam Kavak | 12.12.2023 |---| 3hr | 3hr |
