@@ -81,6 +81,10 @@ Over the past week, the team made significant progress on various aspects of the
 | [Mobile] Update Page for LFG | [#552](https://github.com/bounswe/bounswe2023group6/issues/552) | Umut Demir | 19.12.2023 | 3hr |
 | [Mobile] Implement Searchbar | [#553](https://github.com/bounswe/bounswe2023group6/issues/553) | Mustafa Küçük | 19.12.2023 | 3hr |
 | [Frontend] Add LFG Page| [#554](https://github.com/bounswe/bounswe2023group6/issues/554) | Hüseyin Çivi | 19.12.2023 | 4hr |
+| [Mobile] Support for Different Annotation Types and Backend Integration| [#556](https://github.com/bounswe/bounswe2023group6/issues/556) | Erkam Kavak | 19.12.2023 | 3hr |
+| [Mobile] Image Annotation Implementation| [#557](https://github.com/bounswe/bounswe2023group6/issues/557) | Erkam Kavak | 19.12.2023 | 3hr |
+| [Mobile] Profile Page Service and Widget Problems| [#558](https://github.com/bounswe/bounswe2023group6/issues/558) | Erkam Kavak | 19.12.2023 | 2hr |
+
 
 ## Participants
 - Ahmet Kudu
