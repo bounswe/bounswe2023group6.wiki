@@ -36,9 +36,9 @@ Over the past week, the team made significant progress on various aspects of the
 | [Mobile] Implement LFG Page| [#516](https://github.com/bounswe/bounswe2023group6/issues/516) | Süleyman Melih Portakal | 12.12.2023 |---| 4hr | 1hr |
 | [Frontend] Improve General Styling| [#517](https://github.com/bounswe/bounswe2023group6/issues/517) | Beyzanur Bektan | 19.12.2023 | --- | 4hr | 2hr |
 | [Mobile] LFG list/create page| [#518](https://github.com/bounswe/bounswe2023group6/issues/518) | Umut Demir | 12.12.2023 |---| 4hr | 3hr |
-| [Mobile] Annotations Functionality| [#519](https://github.com/bounswe/bounswe2023group6/issues/519) | Erkam Kavak | 12.12.2023 |---|4hr | 4hr |
-| [Mobile] Profile Follow, See Followers| [#520](https://github.com/bounswe/bounswe2023group6/issues/520) | Erkam Kavak | 12.12.2023 |---| 3hr | 3hr |
-| [Mobile] Post Add Category, Date, Tags| [#521](https://github.com/bounswe/bounswe2023group6/issues/521) | Erkam Kavak | 12.12.2023 |---| 3hr | 3hr |
+| [Mobile] Annotations Functionality| [#519](https://github.com/bounswe/bounswe2023group6/issues/519) | Erkam Kavak | 12.12.2023 | [#555](https://github.com/bounswe/bounswe2023group6/pull/555) |4hr | 4hr |
+| [Mobile] Profile Follow, See Followers| [#520](https://github.com/bounswe/bounswe2023group6/issues/520) | Erkam Kavak | 12.12.2023 | [#534](https://github.com/bounswe/bounswe2023group6/pull/534) | 3hr | 3hr |
+| [Mobile] Post Add Category, Date, Tags| [#521](https://github.com/bounswe/bounswe2023group6/issues/521) | Erkam Kavak | 12.12.2023 | [#532](https://github.com/bounswe/bounswe2023group6/pull/532) | 3hr | 3hr |
 | [Mobile] Game Update Page| [#525](https://github.com/bounswe/bounswe2023group6/issues/525) | Umut Demir | 12.12.2023 |---| 3hr | 3hr |
 | [Mobile] Game Missing Parts| [#526](https://github.com/bounswe/bounswe2023group6/issues/526) | Süleyman Melih Portakal | 12.12.2023 | ---|4hr | 1hr |
 | [Mobile] Post/Comment Add Image| [#527](https://github.com/bounswe/bounswe2023group6/issues/527) | Umut Demir | 12.12.2023 |---| 3hr | 1hr |
