@@ -81,6 +81,7 @@
 | [Mobile] Game Missing Parts| [#526](https://github.com/bounswe/bounswe2023group6/issues/526) | Süleyman Melih Portakal | 12.12.2023 |4hr |
 | [Frontend] Improve General Styling| [#517](https://github.com/bounswe/bounswe2023group6/issues/517) | Beyzanur Bektan | 19.12.2023 | 4hr |
 | [Mobile] Post/Comment Add Image| [#527](https://github.com/bounswe/bounswe2023group6/issues/527) | Umut Demir | 12.12.2023 | 3hr |
+| [Frontend] Add LFG Page| [#554](https://github.com/bounswe/bounswe2023group6/issues/554) | Hüseyin Çivi | 19.12.2023 | 4hr |
 
 ## Participants
 - Ahmet Kudu
