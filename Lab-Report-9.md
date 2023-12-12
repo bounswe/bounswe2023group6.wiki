@@ -5,17 +5,16 @@
 **Date:** 12.12.2023
 
 ## Progress Summary
-**This week** we started to focus on final milestone:
-- Determined the last deficiencies for final milestone
-- Added annotations to mobile
-- LFG pages is started to implement
-- Added post edit pop-ups
-- Implemented comment sort functionality
-- Implemented basic admin approval mechanism
+Over the past week, the team made significant progress on various aspects of the project. Key areas of focus included both front-end and back-end developments, mobile enhancements, and the implementation of new features.
+
+- Front-end tasks involved editing the post page and improving general styling, ensuring a more user-friendly interface.
+- Back-end efforts concentrated on creating new endpoints for game-related forum sections, admin approval mechanisms, and AWS S3 fixes.
+- Mobile development included adding filtering and sorting to post pages and comments, as well as profile enhancements.
+- Additionally, tasks like annotation research and integrating images into forum posts were undertaken.
 
 **Our objective for the following week** is to make improvements according to feedbacks from last week and handle the negative feedback. We will complete missing features especially in forum, lfg and profile pages. Also, we will continue to implement admin and annotation features.
 
-## What was planned for the last two weeks? How did it go?
+## What was planned for the last week? How did it go?
 
 | Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration | 
 | -------- | ----- | -------- | --- | --- | --- | --- |
@@ -59,18 +58,18 @@
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| [Frontend] Edit profile page | [#503](https://github.com/bounswe/bounswe2023group6/issues/503) | Hüseyin Çivi | 12.12.2023 | 3hr |
-| [Frontend] Edit game| [#514](https://github.com/bounswe/bounswe2023group6/issues/514) | Halis Ayberk Erdem | 12.12.2023 | 4hr |
-| [Backend] Forum posts adding images feature research and implement | [#500](https://github.com/bounswe/bounswe2023group6/issues/500) | Ömer Bahadıroğlu | 12.12.2023 | 4hr |
-| [Backend] Missing Profile Features| [#507](https://github.com/bounswe/bounswe2023group6/issues/507) | Emre Türker | 12.12.2023 | 4hr | 
-| [Backend] Fix AWS S3| [#504](https://github.com/bounswe/bounswe2023group6/issues/504) | Emre Türker | 12.12.2023 | 4hr |
-| [Mobile] Profile Follow, See Followers| [#520](https://github.com/bounswe/bounswe2023group6/issues/520) | Erkam Kavak | 12.12.2023 | 3hr |
-| [Frontend][Backend] Fix CORS completely | [#502](https://github.com/bounswe/bounswe2023group6/issues/502) | Ömer Talip Akalın, Muhammet Mustafa Küçük | 12.12.2023 | 4hr |
-| [Mobile] Add filtering to post page| [#509](https://github.com/bounswe/bounswe2023group6/issues/509) | Muhammet Mustafa Küçük | 12.12.2023 | 2hr |
-| [Mobile] Implement LFG Page| [#516](https://github.com/bounswe/bounswe2023group6/issues/516) | Süleyman Melih Portakal | 12.12.2023 | 4hr |
-| [Mobile] Game Missing Parts| [#526](https://github.com/bounswe/bounswe2023group6/issues/526) | Süleyman Melih Portakal | 12.12.2023 |4hr |
+| [Frontend] Edit profile page | [#503](https://github.com/bounswe/bounswe2023group6/issues/503) | Hüseyin Çivi | 19.12.2023 | 3hr |
+| [Frontend] Edit game| [#514](https://github.com/bounswe/bounswe2023group6/issues/514) | Halis Ayberk Erdem | 19.12.2023 | 4hr |
+| [Backend] Forum posts adding images feature research and implement | [#500](https://github.com/bounswe/bounswe2023group6/issues/500) | Ömer Bahadıroğlu | 19.12.2023 | 4hr |
+| [Backend] Missing Profile Features| [#507](https://github.com/bounswe/bounswe2023group6/issues/507) | Emre Türker | 19.12.2023 | 4hr | 
+| [Backend] Fix AWS S3| [#504](https://github.com/bounswe/bounswe2023group6/issues/504) | Emre Türker | 19.12.2023 | 4hr |
+| [Mobile] Profile Follow, See Followers| [#520](https://github.com/bounswe/bounswe2023group6/issues/520) | Erkam Kavak | 19.12.2023 | 3hr |
+| [Frontend][Backend] Fix CORS completely | [#502](https://github.com/bounswe/bounswe2023group6/issues/502) | Ömer Talip Akalın, Muhammet Mustafa Küçük | 19.12.2023 | 4hr |
+| [Mobile] Add filtering to post page| [#509](https://github.com/bounswe/bounswe2023group6/issues/509) | Muhammet Mustafa Küçük | 19.12.2023 | 2hr |
+| [Mobile] Implement LFG Page| [#516](https://github.com/bounswe/bounswe2023group6/issues/516) | Süleyman Melih Portakal | 19.12.2023 | 4hr |
+| [Mobile] Game Missing Parts| [#526](https://github.com/bounswe/bounswe2023group6/issues/526) | Süleyman Melih Portakal | 19.12.2023 |4hr |
 | [Frontend] Improve General Styling| [#517](https://github.com/bounswe/bounswe2023group6/issues/517) | Beyzanur Bektan | 19.12.2023 | 4hr |
-| [Mobile] Post/Comment Add Image| [#527](https://github.com/bounswe/bounswe2023group6/issues/527) | Umut Demir | 12.12.2023 | 3hr |
+| [Mobile] Post/Comment Add Image| [#527](https://github.com/bounswe/bounswe2023group6/issues/527) | Umut Demir | 19.12.2023 | 3hr |
 | [Frontend] Add LFG Page| [#554](https://github.com/bounswe/bounswe2023group6/issues/554) | Hüseyin Çivi | 19.12.2023 | 4hr |
 
 ## Participants
