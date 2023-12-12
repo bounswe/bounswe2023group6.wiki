@@ -19,7 +19,7 @@
 
 | Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration | 
 | -------- | ----- | -------- | --- | --- | --- | --- |
-| [Frontend] Edit Post Page | [#416](https://github.com/bounswe/bounswe2023group6/issues/416) | Hüseyin Çivi | 13.12.2023 |---| 3hr | 3hr |
+| [Frontend] Edit Post Page | [#416](https://github.com/bounswe/bounswe2023group6/issues/416) | Hüseyin Çivi | 13.12.2023 |[#539](https://github.com/bounswe/bounswe2023group6/pull/539)| 3hr | 3hr |
 | [Backend] Forum section game related a few endpoints | [#501](https://github.com/bounswe/bounswe2023group6/issues/501) | Ömer Bahadıroğlu | 12.12.2023 |---| 3hr | 4hr |
 | [Backend] Creating endpoint returning the games liked by an user - Milestone 2 Feedback  | [#506](https://github.com/bounswe/bounswe2023group6/issues/506) | Ahmet Kudu | 12.12.2023 |---| 2hr | 3hr |
 | [Backend] Determine static values for the fields relating to a Game - Milestone 2 Feedback   | [#508](https://github.com/bounswe/bounswe2023group6/issues/508) | Ahmet Kudu | 12.12.2023 |---| 3hr | 3.5hr |
