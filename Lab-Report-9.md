@@ -88,9 +88,9 @@ Last week we created a plan for the 2-week period. We are halfway through our pl
 | [Mobile] Support for Different Annotation Types and Backend Integration| [#556](https://github.com/bounswe/bounswe2023group6/issues/556) | Erkam Kavak | 19.12.2023 | 3hr |
 | [Mobile] Image Annotation Implementation| [#557](https://github.com/bounswe/bounswe2023group6/issues/557) | Erkam Kavak | 19.12.2023 | 3hr |
 | [Mobile] Profile Page Service and Widget Problems| [#558](https://github.com/bounswe/bounswe2023group6/issues/558) | Erkam Kavak | 19.12.2023 | 2hr |
-| [Backend] Complete the Requirements Relating to the User| [#559](https://github.com/bounswe/bounswe2023group6/issues/559) | Ahmet Kudu | 19.12.2023 | 2hr |
-| [Backend ]Search functionality implementation | [#561](https://github.com/bounswe/bounswe2023group6/issues/561) | Ömer Bahadıroğlu | 19.12.2023 | 2hr |
-| [Backend] LFG section endpoints implementation | [#562](https://github.com/bounswe/bounswe2023group6/issues/562) | Ömer Bahadıroğlu | 19.12.2023 | 2hr |
+| [Backend] Complete the Requirements Relating to the User| [#559](https://github.com/bounswe/bounswe2023group6/issues/559) | Ahmet Kudu | 19.12.2023 | 3hr |
+| [Backend ]Search functionality implementation | [#561](https://github.com/bounswe/bounswe2023group6/issues/561) | Ömer Bahadıroğlu | 19.12.2023 | 3hr |
+| [Backend] LFG section endpoints implementation | [#562](https://github.com/bounswe/bounswe2023group6/issues/562) | Ömer Bahadıroğlu | 19.12.2023 | 3hr |
 
 
 ## Participants
