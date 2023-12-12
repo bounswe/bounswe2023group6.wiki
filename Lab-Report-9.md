@@ -41,7 +41,6 @@ Over the past week, the team made significant progress on various aspects of the
 | [Mobile] Post Add Category, Date, Tags| [#521](https://github.com/bounswe/bounswe2023group6/issues/521) | Erkam Kavak | 12.12.2023 | [#532](https://github.com/bounswe/bounswe2023group6/pull/532) | 3hr | 3hr |
 | [Mobile] Game Update Page| [#525](https://github.com/bounswe/bounswe2023group6/issues/525) | Umut Demir | 12.12.2023 |[#535](https://github.com/bounswe/bounswe2023group6/pull/535)| 3hr | 3hr |
 | [Mobile] Game Missing Parts| [#526](https://github.com/bounswe/bounswe2023group6/issues/526) | Süleyman Melih Portakal | 12.12.2023 | ---|4hr | 1hr |
-| [Mobile] Post/Comment Add Image| [#527](https://github.com/bounswe/bounswe2023group6/issues/527) | Umut Demir | 12.12.2023 |---| 3hr | 1hr |
 | [Frontend] Edit profile page | [#503](https://github.com/bounswe/bounswe2023group6/issues/503) | Hüseyin Çivi | 12.12.2023 |---| 3hr | 1hr |
 | [Frontend] Edit game| [#514](https://github.com/bounswe/bounswe2023group6/issues/514) | Halis Ayberk Erdem | 12.12.2023 |---| 4hr | 1hr |
 | [Backend] Forum posts adding images feature research and implement | [#500](https://github.com/bounswe/bounswe2023group6/issues/500) | Ömer Bahadıroğlu | 12.12.2023 |---| 4hr | 2hr |
