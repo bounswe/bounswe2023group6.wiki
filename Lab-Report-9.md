@@ -30,7 +30,7 @@ Over the past week, the team made significant progress on various aspects of the
 | [Mobile] Add filtering to post page| [#509](https://github.com/bounswe/bounswe2023group6/issues/509) | Muhammet Mustafa Küçük | 12.12.2023 |---| 2hr | 3hr |
 | [Mobile] Add sorting to post page| [#510](https://github.com/bounswe/bounswe2023group6/issues/510) | Muhammet Mustafa Küçük | 12.12.2023 |---| 2hr | 2hr |
 | [Mobile] Add sorting to comments| [#511](https://github.com/bounswe/bounswe2023group6/issues/511) | Muhammet Mustafa Küçük | 12.12.2023 |---| 2hr | 2hr |
-| [Frontend] Navbar Fixing| [#512](https://github.com/bounswe/bounswe2023group6/issues/512) | Halis Ayberk Erdem | 12.12.2023 |---| 3hr | 2hr |
+| [Frontend] Navbar Fixing| [#512](https://github.com/bounswe/bounswe2023group6/issues/512) | Halis Ayberk Erdem | 12.12.2023 |[#542](https://github.com/bounswe/bounswe2023group6/pull/542)| 3hr | 2hr |
 | [Backend] Annotation research| [#513](https://github.com/bounswe/bounswe2023group6/issues/513) | Emre Sin | 12.12.2023 |---| 3hr | 3hr |
 | [Frontend] Create Intermediary Forum Page| [#515](https://github.com/bounswe/bounswe2023group6/issues/515) | Beyzanur Bektan | 12.12.2023 |[#546](https://github.com/bounswe/bounswe2023group6/pull/546)| 3hr | 3hr |
 | [Mobile] Implement LFG Page| [#516](https://github.com/bounswe/bounswe2023group6/issues/516) | Süleyman Melih Portakal | 12.12.2023 |---| 4hr | 1hr |
