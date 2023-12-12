@@ -20,9 +20,9 @@ Over the past week, the team made significant progress on various aspects of the
 | -------- | ----- | -------- | --- | --- | --- | --- |
 | [Frontend] Edit Post Page | [#416](https://github.com/bounswe/bounswe2023group6/issues/416) | Hüseyin Çivi | 13.12.2023 |[#539](https://github.com/bounswe/bounswe2023group6/pull/539)| 3hr | 3hr |
 | [Backend] Forum section game related a few endpoints | [#501](https://github.com/bounswe/bounswe2023group6/issues/501) | Ömer Bahadıroğlu | 12.12.2023 |---| 3hr | 4hr |
-| [Backend] Creating endpoint returning the games liked by an user - Milestone 2 Feedback  | [#506](https://github.com/bounswe/bounswe2023group6/issues/506) | Ahmet Kudu | 12.12.2023 |---| 2hr | 3hr |
-| [Backend] Determine static values for the fields relating to a Game - Milestone 2 Feedback   | [#508](https://github.com/bounswe/bounswe2023group6/issues/508) | Ahmet Kudu | 12.12.2023 |---| 3hr | 3.5hr |
-| [Backend] Creating Basic Admin Approval Mechanism | [#524](https://github.com/bounswe/bounswe2023group6/issues/524) | Ahmet Kudu | 12.12.2023 |---| 4hr | 3hr |
+| [Backend] Creating endpoint returning the games liked by an user - Milestone 2 Feedback  | [#506](https://github.com/bounswe/bounswe2023group6/issues/506) | Ahmet Kudu | 12.12.2023 |[#536](https://github.com/bounswe/bounswe2023group6/pull/536)| 2hr | 3hr |
+| [Backend] Determine static values for the fields relating to a Game - Milestone 2 Feedback   | [#508](https://github.com/bounswe/bounswe2023group6/issues/508) | Ahmet Kudu | 12.12.2023 |[#538](https://github.com/bounswe/bounswe2023group6/pull/538)| 3hr | 3.5hr |
+| [Backend] Creating Basic Admin Approval Mechanism | [#524](https://github.com/bounswe/bounswe2023group6/issues/524) | Ahmet Kudu | 12.12.2023 |[#537](https://github.com/bounswe/bounswe2023group6/pull/537)| 4hr | 3hr |
 | [Frontend][Backend] Fix CORS completely | [#502](https://github.com/bounswe/bounswe2023group6/issues/502) | Ömer Talip Akalın, Muhammet Mustafa Küçük | 12.12.2023 |---| 4hr | 3hr |
 | [Backend] Fix AWS S3| [#504](https://github.com/bounswe/bounswe2023group6/issues/504) | Emre Türker | 12.12.2023 |---| 4hr | 2hr |
 | [Frontend] Add rated games section to the profile page| [#505](https://github.com/bounswe/bounswe2023group6/issues/505) | Ömer Talip Akalın | 12.12.2023 |---| 3hr | 2.5hr |
@@ -76,7 +76,8 @@ Over the past week, the team made significant progress on various aspects of the
 | [[Mobile] Refactor Model Class for Groups| [#547](https://github.com/bounswe/bounswe2023group6/issues/547) | Umut Demir | 19.12.2023 | 3hr |
 | [Mobile] Create Service for LFG| [#548](https://github.com/bounswe/bounswe2023group6/issues/548) | Umut Demir | 19.12.2023 | 4hr |
 | [Mobile] Update Service for LFG| [#549](https://github.com/bounswe/bounswe2023group6/issues/549) | Umut Demir | 19.12.2023 | 3hr |
-| Complete the Requirements Relating to the Guest and Admin | [#550](https://github.com/bounswe/bounswe2023group6/issues/550) | Ahmet Kudu | 19.12.2023 | 3hr |
+| [Backend] Complete the Requirements Relating to the Guest and Admin | [#550](https://github.com/bounswe/bounswe2023group6/issues/550) | Ahmet Kudu | 19.12.2023 | 4hr |
+| [Backend] Complete the Requirements Relating to the User| [#559](https://github.com/bounswe/bounswe2023group6/issues/559) | Ahmet Kudu | 19.12.2023 | 4hr |
 | [Mobile] Implement Update Game Service | [#551](https://github.com/bounswe/bounswe2023group6/issues/551) | Süleyman Melih Portakal | 19.12.2023 | 3hr |
 | [Mobile] Update Page for LFG | [#552](https://github.com/bounswe/bounswe2023group6/issues/552) | Umut Demir | 19.12.2023 | 3hr |
 | [Mobile] Implement Searchbar | [#553](https://github.com/bounswe/bounswe2023group6/issues/553) | Mustafa Küçük | 19.12.2023 | 3hr |
