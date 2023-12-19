@@ -93,7 +93,9 @@ Due to numerous updates made in the project last week, many features require rea
 | [Mobile] Add tag option to lfg | [#594](https://github.com/bounswe/bounswe2023group6/issues/594) | Umut Demir | 26.12.2023 | 3hr |
 | [Mobile] Multiple choice option for create game. | [#592](https://github.com/bounswe/bounswe2023group6/issues/592) | Umut Demir | 26.12.2023 | 3hr |
 | [Mobile] Implement Searchbar | [#553](https://github.com/bounswe/bounswe2023group6/issues/553) | Muhammet Mustafa Küçük | 26.12.2023 | 1.5hr |
-
+| [Frontend] LFG Create Section | [#598](https://github.com/bounswe/bounswe2023group6/issues/598) | Hüseyin Çivi | 26.12.2023 | 3hr |
+| [Frontend] LFG Edit Section | [#599](https://github.com/bounswe/bounswe2023group6/issues/599) | Hüseyin Çivi | 26.12.2023 | 2.5hr |
+| [Frontend] LFG Page Backend Connections | [#600](https://github.com/bounswe/bounswe2023group6/issues/600) | Hüseyin Çivi | 26.12.2023 | 2hr |
 
 
 
