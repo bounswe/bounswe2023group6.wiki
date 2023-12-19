@@ -18,7 +18,7 @@ Over the past week, the team made significant progress on various aspects of the
 
 | Description | Issue | Assignee | Due |  PR  | Estimated Duration | Actual Duration | 
 | -------- | ----- | -------- | --- | --- | --- | --- |
-| [Frontend] Edit profile page | [#503](https://github.com/bounswe/bounswe2023group6/issues/503) | Hüseyin Çivi | 19.12.2023 |--| 3hr | 2hr|  
+| [Frontend] Edit profile page | [#503](https://github.com/bounswe/bounswe2023group6/issues/503) | Hüseyin Çivi | 19.12.2023 |[#570](https://github.com/bounswe/bounswe2023group6/pull/570)| 3hr | 3hr|  
 | [Frontend] Edit game| [#514](https://github.com/bounswe/bounswe2023group6/issues/514) | Halis Ayberk Erdem | 19.12.2023 |--| 4hr | 3hr| 
 | [Backend] Forum posts adding images feature research and implement | [#500](https://github.com/bounswe/bounswe2023group6/issues/500) | Ömer Bahadıroğlu | 19.12.2023 |--| 4hr | 3hr |
 | [Backend] Forum section game related a few endpoints | [#501](https://github.com/bounswe/bounswe2023group6/issues/501) | Ömer Bahadıroğlu | 19.12.2023 |--| 3hr | 1.5hr |
@@ -50,7 +50,8 @@ Over the past week, the team made significant progress on various aspects of the
 ## Completed tasks that were not planned for the week
 
 | Description  | Issue | Assignee | Due | PR |
-| -------- | ----- | -------- | --- | --- |
+| --- | --- | --- | --- | --- |
+| [Frontend] Forum and Profile Page Missing Parts| [#578](https://github.com/bounswe/bounswe2023group6/issues/577) | Hüseyin Çivi | 19.12.2023 | [#570](https://github.com/bounswe/bounswe2023group6/pull/578)|
 
 ## Planned vs. Actual
 Due to numerous updates made in the project last week, many features require reassessment and adaptation to their new versions. As several issues are dependent to each other, we were unable to fully complete the two-week plan we had initially designed. However, a significant part of the plan has been accomplished even though they require minor updates to be finalized and closed. 
@@ -64,11 +65,9 @@ Due to numerous updates made in the project last week, many features require rea
 | [Backend] Update Rated Games Endpoint | [#565](https://github.com/bounswe/bounswe2023group6/issues/565) | Emre Türker | 26.12.2023  | 2hr | 
 | [Backend] Implementing the Recommendation Feature| [#567](https://github.com/bounswe/bounswe2023group6/issues/567) | Emre Türker | 26.12.2023  | 3hr | 
 | [Frontend] Modify some forum post functionalities| [#574](https://github.com/bounswe/bounswe2023group6/issues/567) | Beyza Bektan | 26.12.2023  | 2hr |
-| [Frontend] Forum and Profile Page Missing Parts| [#577](https://github.com/bounswe/bounswe2023group6/issues/577) | Hüseyin Çivi | 26.12.2023  | 3hr |
 | [CI/CD] Adding deployment to workflow yaml| [#584](https://github.com/bounswe/bounswe2023group6/issues/584) | Muhammet Mustafa Küçük | 26.12.2023  | 3hr |
 | Preparing Lab Report 10 | [#585](https://github.com/bounswe/bounswe2023group6/issues/585) | Halis Ayberk Erdem| 19.12.2023  | 3hr |
 | [Frontend] Create Game should be updated. | [#586](https://github.com/bounswe/bounswe2023group6/issues/586) | Halis Ayberk Erdem | 19.12.2023  | 2hr |
-| [Frontend] Edit profile page | [#503](https://github.com/bounswe/bounswe2023group6/issues/503) | Hüseyin Çivi | 19.12.2023 | 1.5hr |
 | [Frontend] Edit game| [#514](https://github.com/bounswe/bounswe2023group6/issues/514) | Halis Ayberk Erdem | 19.12.2023 | 2hr |
 | [Backend] Forum posts adding images feature research and implement | [#500](https://github.com/bounswe/bounswe2023group6/issues/500) | Ömer Bahadıroğlu | 19.12.2023 | 2hr |
 | [Backend] Forum section game related a few endpoints | [#501](https://github.com/bounswe/bounswe2023group6/issues/501) | Ömer Bahadıroğlu | 19.12.2023 | 1.5hr |
@@ -94,7 +93,7 @@ Due to numerous updates made in the project last week, many features require rea
 | [Mobile] Add tag option to lfg | [#594](https://github.com/bounswe/bounswe2023group6/issues/594) | Umut Demir | 26.12.2023 | 3hr |
 | [Mobile] Multiple choice option for create game. | [#592](https://github.com/bounswe/bounswe2023group6/issues/592) | Umut Demir | 26.12.2023 | 3hr |
 | [Mobile] Implement Searchbar | [#553](https://github.com/bounswe/bounswe2023group6/issues/553) | Muhammet Mustafa Küçük | 26.12.2023 | 1.5hr |
-| [Frontend] Add LFG Page| [#554](https://github.com/bounswe/bounswe2023group6/issues/554) | Hüseyin Çivi | 26.12.2023 | 2hr |
+
 
 
 
