@@ -33,11 +33,10 @@ Over the past week, the team made significant progress on various aspects of the
 | [Mobile] Implement LFG Page| [#516](https://github.com/bounswe/bounswe2023group6/issues/516) | Süleyman Melih Portakal | 19.12.2023 | --| 4hr | 2hr |
 | [Mobile] Game Missing Parts| [#526](https://github.com/bounswe/bounswe2023group6/issues/526) | Süleyman Melih Portakal | 19.12.2023 |--| 4hr | 2hr |
 | [Frontend] Improve General Styling| [#517](https://github.com/bounswe/bounswe2023group6/issues/517) | Beyzanur Bektan | 19.12.2023 |--| 4hr | 3hr |
-| [Mobile] Post/Comment Add Image| [#527](https://github.com/bounswe/bounswe2023group6/issues/527) | Umut Demir | 19.12.2023 |--| 3hr | 2hr |
 | [Backend] Implementing Annotations | [#541](https://github.com/bounswe/bounswe2023group6/issues/541) | Emre Sin | 19.12.2023 |--| 4hr | 2hr |
 | [Frontend] Guest restrictions should be added| [#543](https://github.com/bounswe/bounswe2023group6/issues/543) | Halis Ayberk Erdem | 19.12.2023 |--| 3hr | 2hr |
 | [Mobile] Implement Admin Panel | [#545](https://github.com/bounswe/bounswe2023group6/issues/545) | Süleyman Melih Portakal | 19.12.2023 |--| 3hr | 2hr |
-| [Mobile] Refactor Model Class for Groups| [#547](https://github.com/bounswe/bounswe2023group6/issues/547) | Umut Demir | 19.12.2023 |-- | 3hr | 2hr |
+| [Mobile] Refactor Model Class for Groups| [#547](https://github.com/bounswe/bounswe2023group6/issues/547) | Umut Demir | 19.12.2023 |[#576](https://github.com/bounswe/bounswe2023group6/pull/576)| 3hr | 2hr |
 | [Backend] Complete the Requirements Relating to the Guest and Admin | [#550](https://github.com/bounswe/bounswe2023group6/issues/550) | Ahmet Kudu | 19.12.2023 |--| 4hr | 3hr |
 | [Backend] Complete the Requirements Relating to the User| [#559](https://github.com/bounswe/bounswe2023group6/issues/559) | Ahmet Kudu | 19.12.2023 |--| 4hr | 3hr |
 | [Mobile] Implement Update Game Service | [#551](https://github.com/bounswe/bounswe2023group6/issues/551) | Süleyman Melih Portakal | 19.12.2023 |-- | 3hr | 2hr |
