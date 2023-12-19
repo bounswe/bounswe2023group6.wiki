@@ -67,7 +67,7 @@ Due to numerous updates made in the project last week, many features require rea
 | [Backend] Implementing the Recommendation Feature| [#567](https://github.com/bounswe/bounswe2023group6/issues/567) | Emre Türker | 26.12.2023  | 3hr | 
 | [Frontend] Modify some forum post functionalities| [#574](https://github.com/bounswe/bounswe2023group6/issues/567) | Beyza Bektan | 26.12.2023  | 2hr |
 | [Frontend] Forum and Profile Page Missing Parts| [#577](https://github.com/bounswe/bounswe2023group6/issues/577) | Hüseyin Çivi | 26.12.2023  | 3hr |
-| [CI/CD] Adding deployment to workflow yaml| [#584](https://github.com/bounswe/bounswe2023group6/issues/584) | Mustafa Küçük | 26.12.2023  | 3hr |
+| [CI/CD] Adding deployment to workflow yaml| [#584](https://github.com/bounswe/bounswe2023group6/issues/584) | Muhammet Mustafa Küçük | 26.12.2023  | 3hr |
 | Preparing Lab Report 10 | [#585](https://github.com/bounswe/bounswe2023group6/issues/585) | Halis Ayberk Erdem| 19.12.2023  | 3hr |
 | [Frontend] Create Game should be updated. | [#586](https://github.com/bounswe/bounswe2023group6/issues/586) | Halis Ayberk Erdem | 19.12.2023  | 2hr |
 | [Frontend] Edit profile page | [#503](https://github.com/bounswe/bounswe2023group6/issues/503) | Hüseyin Çivi | 19.12.2023 | 1.5hr |
