@@ -88,13 +88,13 @@ Due to numerous updates made in the project last week, many features require rea
 | [Mobile] Create Service for LFG| [#548](https://github.com/bounswe/bounswe2023group6/issues/548) | Umut Demir | 26.12.2023 | 2hr |
 | [Mobile] Update Service for LFG| [#549](https://github.com/bounswe/bounswe2023group6/issues/549) | Umut Demir | 26.12.2023 | 1hr |
 | [Backend] Complete the Requirements Relating to the Guest and Admin | [#550](https://github.com/bounswe/bounswe2023group6/issues/550) | Ahmet Kudu | 19.12.2023 | 1.5hr |
-| [Mobile] Implement Update Game Service | [#551](https://github.com/bounswe/bounswe2023group6/issues/551) | Süleyman Melih Portakal | 19.12.2023 | 1hr |
+| [Mobile] Implement Update Game Service | [#551](https://github.com/bounswe/bounswe2023group6/issues/551) | Süleyman Melih Portakal | 26.12.2023 | 1hr |
 | [Mobile] Update Page for LFG | [#552](https://github.com/bounswe/bounswe2023group6/issues/552) | Umut Demir | 26.12.2023 | 1hr |
 | [Mobile] Add Guest User Option | [#587](https://github.com/bounswe/bounswe2023group6/issues/587) | Umut Demir | 26.12.2023 | 3hr |
 | [Mobile] Add tag option to lfg | [#594](https://github.com/bounswe/bounswe2023group6/issues/594) | Umut Demir | 26.12.2023 | 3hr |
 | [Mobile] Multiple choice option for create game. | [#592](https://github.com/bounswe/bounswe2023group6/issues/592) | Umut Demir | 26.12.2023 | 3hr |
-| [Mobile] Implement Searchbar | [#553](https://github.com/bounswe/bounswe2023group6/issues/553) | Muhammet Mustafa Küçük | 19.12.2023 | 1.5hr |
-| [Frontend] Add LFG Page| [#554](https://github.com/bounswe/bounswe2023group6/issues/554) | Hüseyin Çivi | 19.12.2023 | 2hr |
+| [Mobile] Implement Searchbar | [#553](https://github.com/bounswe/bounswe2023group6/issues/553) | Muhammet Mustafa Küçük | 26.12.2023 | 1.5hr |
+| [Frontend] Add LFG Page| [#554](https://github.com/bounswe/bounswe2023group6/issues/554) | Hüseyin Çivi | 26.12.2023 | 2hr |
 
 
 
