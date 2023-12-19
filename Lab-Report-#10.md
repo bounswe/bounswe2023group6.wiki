@@ -44,7 +44,7 @@ Over the past week, the team made significant progress on various aspects of the
 | [Backend] Complete the Requirements Relating to the User| [#559](https://github.com/bounswe/bounswe2023group6/issues/559) | Ahmet Kudu | 19.12.2023 |--| 4hr | 3hr |
 | [Mobile] Implement Update Game Service | [#551](https://github.com/bounswe/bounswe2023group6/issues/551) | Süleyman Melih Portakal | 19.12.2023 |-- | 3hr | 2hr |
 | [Mobile] Update Page for LFG | [#552](https://github.com/bounswe/bounswe2023group6/issues/552) | Umut Demir | 19.12.2023 | --| 3hr | 2hr |
-| [Mobile] Implement Searchbar | [#553](https://github.com/bounswe/bounswe2023group6/issues/553) | Mustafa Küçük | 19.12.2023 | --| 3hr | 2hr |
+| [Mobile] Implement Searchbar | [#553](https://github.com/bounswe/bounswe2023group6/issues/553) | Muhammet Mustafa Küçük | 19.12.2023 | --| 3hr | 2hr |
 | [Frontend] Add LFG Page| [#554](https://github.com/bounswe/bounswe2023group6/issues/554) | Hüseyin Çivi | 19.12.2023 |--| 4hr | 3hr |
 | [Mobile] Support for Different Annotation Types and Backend Integration| [#556](https://github.com/bounswe/bounswe2023group6/issues/556) | Erkam Kavak | 19.12.2023 |-- | 3hr | 2hr |
 | [Mobile] Image Annotation Implementation| [#557](https://github.com/bounswe/bounswe2023group6/issues/557) | Erkam Kavak | 19.12.2023 |-- | 3hr | 2hr |
@@ -92,7 +92,7 @@ Due to numerous updates made in the project last week, many features require rea
 | [Backend] Complete the Requirements Relating to the Guest and Admin | [#550](https://github.com/bounswe/bounswe2023group6/issues/550) | Ahmet Kudu | 19.12.2023 | 1.5hr |
 | [Mobile] Implement Update Game Service | [#551](https://github.com/bounswe/bounswe2023group6/issues/551) | Süleyman Melih Portakal | 19.12.2023 | 1hr |
 | [Mobile] Update Page for LFG | [#552](https://github.com/bounswe/bounswe2023group6/issues/552) | Umut Demir | 19.12.2023 | 1hr |
-| [Mobile] Implement Searchbar | [#553](https://github.com/bounswe/bounswe2023group6/issues/553) | Mustafa Küçük | 19.12.2023 | 1.5hr |
+| [Mobile] Implement Searchbar | [#553](https://github.com/bounswe/bounswe2023group6/issues/553) | Muhammet Mustafa Küçük | 19.12.2023 | 1.5hr |
 | [Frontend] Add LFG Page| [#554](https://github.com/bounswe/bounswe2023group6/issues/554) | Hüseyin Çivi | 19.12.2023 | 2hr |
 | [Mobile] Support for Different Annotation Types and Backend Integration| [#556](https://github.com/bounswe/bounswe2023group6/issues/556) | Erkam Kavak | 19.12.2023 | 1.5hr |
 | [Mobile] Image Annotation Implementation| [#557](https://github.com/bounswe/bounswe2023group6/issues/557) | Erkam Kavak | 19.12.2023 | 1hr |
