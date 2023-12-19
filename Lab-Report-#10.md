@@ -38,14 +38,11 @@ Over the past week, the team made significant progress on various aspects of the
 | [Frontend] Guest restrictions should be added| [#543](https://github.com/bounswe/bounswe2023group6/issues/543) | Halis Ayberk Erdem | 19.12.2023 |--| 3hr | 2hr |
 | [Mobile] Implement Admin Panel | [#545](https://github.com/bounswe/bounswe2023group6/issues/545) | Süleyman Melih Portakal | 19.12.2023 |--| 3hr | 2hr |
 | [Mobile] Refactor Model Class for Groups| [#547](https://github.com/bounswe/bounswe2023group6/issues/547) | Umut Demir | 19.12.2023 |-- | 3hr | 2hr |
-| [Mobile] Create Service for LFG| [#548](https://github.com/bounswe/bounswe2023group6/issues/548) | Umut Demir | 19.12.2023 | -- | 4hr | 3hr |
-| [Mobile] Update Service for LFG| [#549](https://github.com/bounswe/bounswe2023group6/issues/549) | Umut Demir | 19.12.2023 |--| 3hr | 2hr |
 | [Backend] Complete the Requirements Relating to the Guest and Admin | [#550](https://github.com/bounswe/bounswe2023group6/issues/550) | Ahmet Kudu | 19.12.2023 |--| 4hr | 3hr |
 | [Backend] Complete the Requirements Relating to the User| [#559](https://github.com/bounswe/bounswe2023group6/issues/559) | Ahmet Kudu | 19.12.2023 |--| 4hr | 3hr |
 | [Mobile] Implement Update Game Service | [#551](https://github.com/bounswe/bounswe2023group6/issues/551) | Süleyman Melih Portakal | 19.12.2023 |-- | 3hr | 2hr |
-| [Mobile] Update Page for LFG | [#552](https://github.com/bounswe/bounswe2023group6/issues/552) | Umut Demir | 19.12.2023 | --| 3hr | 2hr |
 | [Mobile] Implement Searchbar | [#553](https://github.com/bounswe/bounswe2023group6/issues/553) | Muhammet Mustafa Küçük | 19.12.2023 | --| 3hr | 2hr |
-| [Frontend] Add LFG Page| [#554](https://github.com/bounswe/bounswe2023group6/issues/554) | Hüseyin Çivi | 19.12.2023 |--| 4hr | 3hr |
+| [Frontend] Add LFG Page| [#554](https://github.com/bounswe/bounswe2023group6/issues/554) | Hüseyin Çivi | 19.12.2023 |[#576](https://github.com/bounswe/bounswe2023group6/pull/576)| 4hr | 3hr |
 | [Mobile] Support for Different Annotation Types and Backend Integration| [#556](https://github.com/bounswe/bounswe2023group6/issues/556) | Erkam Kavak | 19.12.2023 | [#580](https://github.com/bounswe/bounswe2023group6/issues/580) | 3hr | 3hr |
 | [Mobile] Image Annotation Implementation| [#557](https://github.com/bounswe/bounswe2023group6/issues/557) | Erkam Kavak | 19.12.2023 | [#557](https://github.com/bounswe/bounswe2023group6/issues/557) | 3hr | 3hr |
 | [Mobile] Profile Page Service and Widget Problems| [#558](https://github.com/bounswe/bounswe2023group6/issues/558) | Erkam Kavak | 19.12.2023 | [#558](https://github.com/bounswe/bounswe2023group6/issues/558) | 2hr | 2hr |
