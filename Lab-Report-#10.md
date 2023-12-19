@@ -63,6 +63,10 @@ Due to numerous updates made in the project last week, many features require rea
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
+| [Mobile] Backend Connections for Annotation Sections | [#591](https://github.com/bounswe/bounswe2023group6/issues/591) | Erkam Kavak | 26.12.2023  | 2hr | 
+| [Mobile] Enhance LFG Functionality: Comment, Tag, Delete, Report, Upvote, Downvote | [#590](https://github.com/bounswe/bounswe2023group6/issues/590) | Erkam Kavak | 26.12.2023  | 3hr | 
+| [Mobile] Implement Filtering and Sorting on Post Forum Page | [#589](https://github.com/bounswe/bounswe2023group6/issues/589) | Erkam Kavak | 26.12.2023  | 2hr | 
+| [Mobile] Fix Profile Page Role Tags, Titles, and Visibility Issues | [#588](https://github.com/bounswe/bounswe2023group6/issues/588) | Erkam Kavak | 26.12.2023  | 3hr | 
 | [Backend] Update Rated Games Endpoint | [#565](https://github.com/bounswe/bounswe2023group6/issues/565) | Emre Türker | 26.12.2023  | 2hr | 
 | [Backend] Implementing the Recommendation Feature| [#567](https://github.com/bounswe/bounswe2023group6/issues/567) | Emre Türker | 26.12.2023  | 3hr | 
 | [Frontend] Modify some forum post functionalities| [#574](https://github.com/bounswe/bounswe2023group6/issues/567) | Beyza Bektan | 26.12.2023  | 2hr |
