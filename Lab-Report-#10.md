@@ -46,8 +46,6 @@ Over the past week, the team made significant progress on various aspects of the
 | [Mobile] Image Annotation Implementation| [#557](https://github.com/bounswe/bounswe2023group6/issues/557) | Erkam Kavak | 19.12.2023 | [#557](https://github.com/bounswe/bounswe2023group6/issues/557) | 3hr | 3hr |
 | [Mobile] Profile Page Service and Widget Problems| [#558](https://github.com/bounswe/bounswe2023group6/issues/558) | Erkam Kavak | 19.12.2023 | [#558](https://github.com/bounswe/bounswe2023group6/issues/558) | 2hr | 2hr |
 | [Backend] Complete the Requirements Relating to the User| [#559](https://github.com/bounswe/bounswe2023group6/issues/559) | Ahmet Kudu | 19.12.2023 | --| 3hr | 2hr |
-| [Backend ]Search functionality implementation | [#561](https://github.com/bounswe/bounswe2023group6/issues/561) | Ömer Bahadıroğlu | 19.12.2023 | --| 3hr | 1.5hr |
-| [Backend] LFG section endpoints implementation | [#562](https://github.com/bounswe/bounswe2023group6/issues/562) | Ömer Bahadıroğlu | 19.12.2023 | --| 3hr | 1.5hr |
 
 ## Completed tasks that were not planned for the week
 
@@ -94,8 +92,7 @@ Due to numerous updates made in the project last week, many features require rea
 | [Mobile] Update Page for LFG | [#552](https://github.com/bounswe/bounswe2023group6/issues/552) | Umut Demir | 19.12.2023 | 1hr |
 | [Mobile] Implement Searchbar | [#553](https://github.com/bounswe/bounswe2023group6/issues/553) | Muhammet Mustafa Küçük | 19.12.2023 | 1.5hr |
 | [Frontend] Add LFG Page| [#554](https://github.com/bounswe/bounswe2023group6/issues/554) | Hüseyin Çivi | 19.12.2023 | 2hr |
-| [Backend ]Search functionality implementation | [#561](https://github.com/bounswe/bounswe2023group6/issues/561) | Ömer Bahadıroğlu | 19.12.2023 | 1.5hr |
-| [Backend] LFG section endpoints implementation | [#562](https://github.com/bounswe/bounswe2023group6/issues/562) | Ömer Bahadıroğlu | 19.12.2023 | 1.5hr |
+
 
 
 ## Participants
