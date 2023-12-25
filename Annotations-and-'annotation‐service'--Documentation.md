@@ -12,7 +12,59 @@ The W3C Annotation Data Model is a framework that allows annotations to be made 
 ### Annotation Service
 The annotation service is a RESTful API service that allows you to create, retrieve, and delete annotations.  
 Key Endpoints
-- POST /annotation/create: This endpoint is used to create a new annotation. It takes an AnnotationDto as a request body.  
+- POST /annotation/create: This endpoint is used to create a new annotation.  
 - GET /annotation/{id}: This endpoint is used to retrieve an annotation by its id.  
-- GET /annotation/get-annotations-by-target/{targetId}: This endpoint is used to retrieve all annotations made on a specific target.  
+- POST /annotation/get-annotations-by-target: This endpoint is used to retrieve all annotations made on a specific target with a body contains a json with parameter targetId and the value as its String id.  
 - DELETE /annotation/{id}: This endpoint is used to delete an annotation by its id.
+
+## Examples
+- Examples for localhost, consider changing the url to use production version:
+
+### Creating annotation
+```curl
+curl --location 'http://127.0.0.1:8080/annotation/create' \
+--header 'Content-Type: application/json' \
+--data '{
+    "context": "http://www.w3.org/ns/anno.jsonld",
+    "id": "annotationId",
+    "type": "Annotation",
+    "motivation": [
+        "commenting",
+        "annotating"
+    ],
+    "creator": "backendUser",
+    "created": "2023-03-01T12:00:00",
+    "body": [
+        {
+            "id": "bodyId",
+            "type": "TextualBody",
+            "value": "This is a post!",
+            "format": "text/plain",
+            "language": "en",
+            "purpose": "commenting"
+        }
+    ],
+    "target": {
+        "id": "http://forum.com/posts/789",
+        "format": "text/html",
+        "language": "en",
+        "selector": {
+            "type": "TextPositionSelector",
+            "start": 0,
+            "end": 10
+        }
+    }
+}'`
+
+```
+### Getting an annotation by targetId
+
+```curl
+curl --location 'http://127.0.0.1:8080/annotation/get-annotations-by-target' \
+--header 'Content-Type: application/json' \
+--data '{
+    "targetId":"http://forum.com/posts/789"
+}'
+
+```
+
