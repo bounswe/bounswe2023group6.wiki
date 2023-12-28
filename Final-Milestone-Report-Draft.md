@@ -31,137 +31,137 @@ In summary, the platform has laid a strong foundation for a thriving gaming comm
 ### Requirements Coverage
 | ID | Name | Backend Status | Frontend Status | Mobile Status |
 | -- | ---- | -------------- | --------------- | ------------- |
-| 1.1.1.1 | Guests shall provide their full name, a valid username, an unregistered, a valid password to sign up. |  completed | | |
-| 1.1.1.2 | Guests shall verify their email addresses. |  completed | | |
-| 1.1.1.3 | Users shall be able to login and logout to platform. |  completed | | |
-| 1.1.1.4 | Users shall be able to reset, and change their passwords. |  completed | | |
-| 1.1.2.1 | Users shall be able to show their own profile pages. |  completed | | |
-| 1.1.2.2 | Users shall be able to view other profile pages which are visible. | completed | | |
-| 1.1.2.3 | Users shall be able to delete their own profile pages. | completed | | |
-| 1.1.2.4 | Users shall be able to edit their profile pictures on the profile page. | completed | | |
-| 1.1.2.5 | Users shall be able to edit their about sections on the profile page. | completed | | | 
-| 1.1.2.6 | Users shall be able to show their own roles on the profile page. | not done | | |
-| 1.1.2.7 | Users shall be able to edit their profile status (visibility) to others on the profile page. | completed | | |
-| 1.1.2.8 | Users shall be able to have tags on the profile page. | not done | | |
-| 1.1.2.9 | Users shall be able to write titles that are members of company on the profile page. | not done | | |
-| 1.1.2.10 | Users shall be able to show their like history on their profile page. | completed | | |  
-| 1.1.2.11 | Users shall be able to edit the tags on their profile. | not done | | |
-| 1.1.2.12 | Users shall be able to show the posts, game pages, and LFGs that they own on their profile. | completed | | | 
-| 1.1.3.1.1 | Users shall be able to view profiles of other users. | completed | | |
-| 1.1.3.1.2 | Users shall be able to follow other users. | completed | | |
-| 1.1.3.2.1 |  Users shall be able to create posts. | completed | | |
-| 1.1.3.2.2 |  Users shall be able to update their posts. | completed | | |
-| 1.1.3.2.3 |  Users shall be able to delete their posts. | completed | | |
-| 1.1.3.2.4 |  Users shall be able to create comments. | completed | | |
-| 1.1.3.2.5 |  Users shall be able to update their comments. | completed | | |
-| 1.1.3.2.6 |  Users shall be able to delete their comments. | completed | | |
-| 1.1.3.2.7 |  Users shall be able to report posts. | completed | | |
-| 1.1.3.2.8 |  Users shall be able to report comments. | completed | | |
-| 1.1.3.2.9 |  Users shall be able to upvote posts. | completed | | |
-| 1.1.3.2.10 |  Users shall be able to downvote posts. | completed | | |
-| 1.1.3.2.11 |  Users shall be able to upvote comments. | completed | | |
-| 1.1.3.2.12 |  Users shall be able to downvote comments. | completed | | |
-| 1.1.3.2.13 |  Users shall be able to add tags to their posts. | completed | | |
-| 1.1.3.2.14 |  Users shall be able to reply to posts. | completed | | |
-| 1.1.3.2.15 |  Users shall be able to reply to comments. | completed | | | 
-| 1.1.3.2.16 |  Users shall be able to select the type of their post categories. | completed | | | 
-| 1.1.3.2.17 |  Users shall be able to filter post categories in the forum according to their types. | completed | | | 
-| 1.1.3.2.18 |  Users shall be able to view the names of the post owners in the forum. | completed | | |
-| 1.1.3.2.19 |  Users shall be able to add related game page to posts. | completed | | | 
-| 1.1.3.2.20 |  Users shall be able to add annotations to posts. | completed | | |
-| 1.1.3.3.1 | Users shall be able to request creating game pages. | completed | | |
-| 1.1.3.3.2 | Users shall be able to request updating game pages and adding/deleting details. | completed | | |
-| 1.1.3.3.3 | Users shall be able to display game pages. | completed | | |
-| 1.1.3.3.4 | Users shall be able to upvote game pages. | completed | | |
-| 1.1.3.3.5 | Users shall be able to downvote game pages. | completed | | |
-| 1.1.3.3.6 | Users shall be able to navigate through recommended topics. | completed | | |
-| 1.1.3.3.7 | Users shall be able to report game pages. | completed | | |
-| 1.1.3.3.8 | Users shall be able to add annotation to game pages. | completed | | |
-| 1.1.3.4.1 | Users shall be able to create LFGs. | completed | | |
-| 1.1.3.4.2 | Users shall be able to update LFGs. | completed | | |
-| 1.1.3.4.3 | Users shall be able to delete LFGs. | completed | | |
-| 1.1.3.4.4 | Users shall be able to join LFGs. | completed | | |
-| 1.1.3.4.5 | Users shall be able to add details name of the game, title, required platform, required language, mic/cam required and member capacity information to LFG during the creation. | completed | | |
-| 1.1.3.4.6 | Users shall be able to comment on the LFGs. | completed | | |
-| 1.1.3.4.7 | Users shall be able to upvote comments on LFGs. | completed | | |
-| 1.1.3.4.8 | Users shall be able to downvote comments on LFGs. | completed | | |
-| 1.1.3.4.9 | Users shall be able to add annotations to LFGs. | not done | | |
-| 1.1.3.5.1 | Users shall be able to search for post titles according to the key provided. | completed | | |
-| 1.1.3.5.2 | Users shall be able to search for LFG titles according to the key provided. | completed | | |
-| 1.1.3.5.3 | Users shall be able to search for other users according to the key provided. | not done | | |
-| 1.1.3.5.4 | Users shall be able to see their search history. | not done | | |
-| 1.1.4.1 | Admins shall be able to see reports with the related forums. | completed | | |
-| 1.1.4.2 | Admins shall be able to see reports with the related LFGs. | completed | | |
-| 1.1.4.3 | Admins shall be able to see reports with the related game pages. | completed | | |
-| 1.1.4.4 | Admins shall be able to ban users. | completed | | |
-| 1.1.4.5 | Admins shall be able to see approve/reject game page requests from users. | completed | | |
-| 1.1.4.6 | Admins shall be able to apply any kind of necessary delete operation to the contents of the platform. | completed | | |
-| 1.1.5.1.1 | Guests shall be able to view the profiles of registered users. | completed | | |
-| 1.1.5.2.1 | Guests shall be able to view the posts in the forum. | completed | | |
-| 1.1.5.2.2 | Guests shall be able to filter post categories in the forum according to their types. | completed | | |
-| 1.1.5.2.3 | Guests shall be able to view the names of the post owners in the forum. | completed | | |
-| 1.1.5.3.1 | Guests shall be able to view game pages and their details(see 1.2.3). | completed | | |
-| 1.1.5.4.1 | Guests shall be able to view LFGs and their details(see 1.2.4). | completed | | |
-| 1.1.5.5.1 | Guests shall be able to search for post titles according to the key provided. | completed | | |
-| 1.1.5.5.2 | Guests shall be able to search for game page titles according to the key provided. | completed | | |
-| 1.1.5.5.3 | Guests shall be able to search for LFG titles according to the key provided. | completed | | |
-| 1.1.5.5.4 | Guests shall be able to search for other users according to the key provided. | not done | | |
-| 1.2.1.1 | The platform shall provide recommendations based on the recommendation logic. | completed | | |
-| 1.2.1.2 | The recommendations provided by the platform shall be able to be visible on relevant places. | completed | | |
-| 1.2.2.1 | Posts that are created by users shall be visible in the forum. | completed | | |
-| 1.2.2.2 | Creating dates of the posts shall be visible in the forum. | completed | | |
-| 1.2.2.3 | Related tags of the posts shall be visible in the forum. | completed | | |
-| 1.2.2.4 | Number of upvotes given to the posts shall be visible in the forum. | completed | | |
-| 1.2.2.5 | Number of downvotes given to the posts shall be visible in the forum. | completed | | |
-| 1.2.2.6 | Number of upvotes given to the comments shall be visible in the forum. | completed | | |
-| 1.2.2.7 | Number of downvotes given to the comments shall be visible in the forum. | completed | | |
-| 1.2.2.8 | The platform shall mark posts of the post owners as "Original Poster". | completed | | |
-| 1.2.2.9 | The platform shall mark comments of the post owners as "Original Poster". | completed | | |
-| 1.2.2.10 | The platform shall sort posts in the forum according to their creating dates. | completed | | |
-| 1.2.3.1 | Admin-approved game pages that are created/updated by users shall be public. | completed | | |
-| 1.2.3.2 | Creating dates of the game pages shall be visible in the interface. | completed | | |
-| 1.2.3.3 | Games pages shall be searchable by the users. | completed | | |
-| 1.2.3.4 | Game pages shall include the game genre chosen from the options - Role-Playing Games (RPG), Strategy, Shooter, Sports and Racing, Fighting, and MOBA (Multiplayer Online Battle Arena). | completed | | |
-| 1.2.3.5 | Game pages shall include the platform(s) on which the game is available, selected from Xbox, Computer, PS (PlayStation), and OnBoard. | completed | | |
-| 1.2.3.6 | Game pages shall include information about the in-game avatar, including the GameID, Name, and Description. | completed  | | |
-| 1.2.3.7 | Game pages shall include the number of players indicating the supported number of players, which can be Single, Multiple, or MMO (Massively Multiplayer Online). | completed | | |
-| 1.2.3.8 | Game pages shall include the release year in which the game was released. | completed | | |
-| 1.2.3.9 | Game pages shall include universe information, which is the setting or theme of the game, similar to "Medieval" for example. | completed | | |
-| 1.2.3.10 | Game pages shall include mechanics information describing the gameplay mechanics used in the game, which can include Turn-Based, Chance-Based, etc. | completed | | |
-| 1.2.3.11 | Game pages shall include playtime specifying the estimated duration of a game session or how long a game typically lasts. | completed  | | |
-| 1.2.3.12 | Game pages shall include the official title of the game. | completed | | |
-| 1.2.3.13 | Game pages shall include map information. | not done | | |
-| 1.2.3.14 | Game pages shall include a game poster. | completed | | |
-| 1.2.4.1 | LFG that are created by users shall be visible in the groups. | completed | | |
-| 1.2.4.2 | Title of the LFG shall be visible in the groups. | completed | | |
-| 1.2.4.3 | Creator of the LFG shall be visible in the groups. | completed | | |
-| 1.2.4.4 | Creation date of the LFG shall be visible in the groups. | completed | | |
-| 1.2.4.5 | Related tags of the LFG shall be visible in the groups. | completed | | |
-| 1.2.4.6 | LFGs shall contain the name of the game, title, required platform, required language, mic/cam required and member capacity informations. | completed | | |
-| 1.2.4.7 | LFGs shall contain a brief description. | completed | | |
-| 1.2.4.8 | LFGs shall be searchable by the users. | completed | | |
-| 1.2.4.9 | LFGs shall be able to contain tags. | completed | | |
-| 1.2.4.10 | Number of upvotes given to the comments on LFG, shall be visible. | completed | | |
-| 1.2.4.11 | Number of downvotes given to the comments on LFG, shall be visible. | completed | | |
-| 1.2.5.1 | Texts shall be annotated in the platform. | completed | | |
-| 1.2.5.2 | URL shall be annotated in the platform. | not done | | |
-| 1.2.5.3 | Images shall be annotated in the platform. | completed | | |
-| 1.2.6.1 | Search shall be semantic. | not done | | |
-| 2.1.1 | The platform shall use HTTPS protocol. | completed | | |
-| 2.1.2 | The platform shall meet the modern SSL requirements. | completed | | |
-| 2.1.3 | All sensitive user data, such as passwords, shall be encrypted using a salted hashing algorithm(such as SHA-256). | completed | | |
-| 2.2.1 | The platform shall strictly adhere to the regulations of GDPR and KVKK. | not done | | |
-| 2.2.2 | The data usage of the users shall be clearly stated in platform’s policies. | not done | | |
-| 2.2.3 | Users shall be notified when the data policies change. | not done | | |
-| 2.2.4 | The privacy policy and user agreement shall be made available for users to read, accept, or decline. | not done | | |
-| 2.2.5 | Users should have the ability to get their personal data as allowed by the regulations. | not done | | |
-| 2.3.1 | Language of the platform shall be English.  | completed | | |
-| 2.3.2 | The web interface and the android application shall support the same functionality. | completed | | |
-| 2.3.3 | The platform should support [UTF-8](https://en.wikipedia.org/wiki/UTF-8) character encoding. | completed | | |
-| 2.3.4 | Annotations should comply to the [W3 Web Annotation Data Model](https://www.w3.org/TR/annotation-model/#annotations) | completed| | |
-| 2.4.1 | The platform shall respond to any request in at most 1 second. | not done | | |
-| 2.4.2 | The platform shall support at least 10000 user accounts. | not done | | |
-| 2.4.3 | The platform shall take a backup of the database every day. | not done | | |
+| 1.1.1.1 | Guests shall provide their full name, a valid username, an unregistered, a valid password to sign up. |  completed | completed | |
+| 1.1.1.2 | Guests shall verify their email addresses. |  completed | completed | |
+| 1.1.1.3 | Users shall be able to login and logout to platform. |  completed | completed | |
+| 1.1.1.4 | Users shall be able to reset, and change their passwords. |  completed | not done | |
+| 1.1.2.1 | Users shall be able to show their own profile pages. |  completed | completed | |
+| 1.1.2.2 | Users shall be able to view other profile pages which are visible. | completed | completed | |
+| 1.1.2.3 | Users shall be able to delete their own profile pages. | completed | not done | |
+| 1.1.2.4 | Users shall be able to edit their profile pictures on the profile page. | completed | completed | |
+| 1.1.2.5 | Users shall be able to edit their about sections on the profile page. | completed | completed | | 
+| 1.1.2.6 | Users shall be able to show their own roles on the profile page. | completed | completed | |
+| 1.1.2.7 | Users shall be able to edit their profile status (visibility) to others on the profile page. | completed |completed | |
+| 1.1.2.8 | Users shall be able to have tags on the profile page. | completed | completed| |
+| 1.1.2.9 | Users shall be able to write titles that are members of company on the profile page. | completed | completed| |
+| 1.1.2.10 | Users shall be able to show their like history on their profile page. | completed | completed| |  
+| 1.1.2.11 | Users shall be able to edit the tags on their profile. | not done | not done | |
+| 1.1.2.12 | Users shall be able to show the posts, game pages, and LFGs that they own on their profile. | completed |partially completed | | 
+| 1.1.3.1.1 | Users shall be able to view profiles of other users. | completed | completed| |
+| 1.1.3.1.2 | Users shall be able to follow other users. | completed | completed| |
+| 1.1.3.2.1 |  Users shall be able to create posts. | completed | completed| |
+| 1.1.3.2.2 |  Users shall be able to update their posts. | completed | completed| |
+| 1.1.3.2.3 |  Users shall be able to delete their posts. | completed | completed| |
+| 1.1.3.2.4 |  Users shall be able to create comments. | completed | completed| |
+| 1.1.3.2.5 |  Users shall be able to update their comments. | completed | completed| |
+| 1.1.3.2.6 |  Users shall be able to delete their comments. | completed | completed| |
+| 1.1.3.2.7 |  Users shall be able to report posts. | completed | completed| |
+| 1.1.3.2.8 |  Users shall be able to report comments. | completed | completed| |
+| 1.1.3.2.9 |  Users shall be able to upvote posts. | completed | completed| |
+| 1.1.3.2.10 |  Users shall be able to downvote posts. | completed | completed| |
+| 1.1.3.2.11 |  Users shall be able to upvote comments. | completed | completed| |
+| 1.1.3.2.12 |  Users shall be able to downvote comments. | completed | completed| |
+| 1.1.3.2.13 |  Users shall be able to add tags to their posts. | completed | completed| |
+| 1.1.3.2.14 |  Users shall be able to reply to posts. | completed | completed| |
+| 1.1.3.2.15 |  Users shall be able to reply to comments. | completed | completed| | 
+| 1.1.3.2.16 |  Users shall be able to select the type of their post categories. | completed | completed| | 
+| 1.1.3.2.17 |  Users shall be able to filter post categories in the forum according to their types. | completed | completed| | 
+| 1.1.3.2.18 |  Users shall be able to view the names of the post owners in the forum. | completed | completed| |
+| 1.1.3.2.19 |  Users shall be able to add related game page to posts. | completed | completed| | 
+| 1.1.3.2.20 |  Users shall be able to add annotations to posts. | completed | completed| |
+| 1.1.3.3.1 | Users shall be able to request creating game pages. | completed | completed| |
+| 1.1.3.3.2 | Users shall be able to request updating game pages and adding/deleting details. | completed | not completed| |
+| 1.1.3.3.3 | Users shall be able to display game pages. | completed | completed| |
+| 1.1.3.3.4 | Users shall be able to upvote game pages. | completed | completed| |
+| 1.1.3.3.5 | Users shall be able to downvote game pages. | completed | completed| |
+| 1.1.3.3.6 | Users shall be able to navigate through recommended topics. | completed | completed| |
+| 1.1.3.3.7 | Users shall be able to report game pages. | completed | completed| |
+| 1.1.3.3.8 | Users shall be able to add annotation to game pages. | completed | partially completed| |
+| 1.1.3.4.1 | Users shall be able to create LFGs. | completed | completed| |
+| 1.1.3.4.2 | Users shall be able to update LFGs. | completed | completed| |
+| 1.1.3.4.3 | Users shall be able to delete LFGs. | completed | not done | |
+| 1.1.3.4.4 | Users shall be able to join LFGs. | completed | completed| |
+| 1.1.3.4.5 | Users shall be able to add details name of the game, title, required platform, required language, mic/cam required and member capacity information to LFG during the creation. | completed | completed| |
+| 1.1.3.4.6 | Users shall be able to comment on the LFGs. | completed | completed| |
+| 1.1.3.4.7 | Users shall be able to upvote comments on LFGs. | completed | completed| |
+| 1.1.3.4.8 | Users shall be able to downvote comments on LFGs. | completed | completed| |
+| 1.1.3.4.9 | Users shall be able to add annotations to LFGs. | not done | not done | |
+| 1.1.3.5.1 | Users shall be able to search for post titles according to the key provided. | completed | completed| |
+| 1.1.3.5.2 | Users shall be able to search for LFG titles according to the key provided. | completed | completed| |
+| 1.1.3.5.3 | Users shall be able to search for other users according to the key provided. | not done | completed| |
+| 1.1.3.5.4 | Users shall be able to see their search history. | not done | not done | |
+| 1.1.4.1 | Admins shall be able to see reports with the related forums. | completed | completed| |
+| 1.1.4.2 | Admins shall be able to see reports with the related LFGs. | completed | completed| |
+| 1.1.4.3 | Admins shall be able to see reports with the related game pages. | completed | completed| |
+| 1.1.4.4 | Admins shall be able to ban users. | completed | completed| |
+| 1.1.4.5 | Admins shall be able to see approve/reject game page requests from users. | completed | completed| |
+| 1.1.4.6 | Admins shall be able to apply any kind of necessary delete operation to the contents of the platform. | completed | completed| |
+| 1.1.5.1.1 | Guests shall be able to view the profiles of registered users. | completed | not done| |
+| 1.1.5.2.1 | Guests shall be able to view the posts in the forum. | completed | not done| |
+| 1.1.5.2.2 | Guests shall be able to filter post categories in the forum according to their types. | completed | completed| |
+| 1.1.5.2.3 | Guests shall be able to view the names of the post owners in the forum. | completed | completed| |
+| 1.1.5.3.1 | Guests shall be able to view game pages and their details(see 1.2.3). | completed | completed| |
+| 1.1.5.4.1 | Guests shall be able to view LFGs and their details(see 1.2.4). | completed | not done| |
+| 1.1.5.5.1 | Guests shall be able to search for post titles according to the key provided. | completed | completed| |
+| 1.1.5.5.2 | Guests shall be able to search for game page titles according to the key provided. | completed | completed| |
+| 1.1.5.5.3 | Guests shall be able to search for LFG titles according to the key provided. | completed | completed| |
+| 1.1.5.5.4 | Guests shall be able to search for other users according to the key provided. | not done | not done| |
+| 1.2.1.1 | The platform shall provide recommendations based on the recommendation logic. | completed | completed| |
+| 1.2.1.2 | The recommendations provided by the platform shall be able to be visible on relevant places. | completed | completed| |
+| 1.2.2.1 | Posts that are created by users shall be visible in the forum. | completed | completed| |
+| 1.2.2.2 | Creating dates of the posts shall be visible in the forum. | completed | completed| |
+| 1.2.2.3 | Related tags of the posts shall be visible in the forum. | completed | completed| |
+| 1.2.2.4 | Number of upvotes given to the posts shall be visible in the forum. | completed | completed| |
+| 1.2.2.5 | Number of downvotes given to the posts shall be visible in the forum. | completed | completed| |
+| 1.2.2.6 | Number of upvotes given to the comments shall be visible in the forum. | completed | completed| |
+| 1.2.2.7 | Number of downvotes given to the comments shall be visible in the forum. | completed | completed| |
+| 1.2.2.8 | The platform shall mark posts of the post owners as "Original Poster". | completed | completed| |
+| 1.2.2.9 | The platform shall mark comments of the post owners as "Original Poster". | completed | completed| |
+| 1.2.2.10 | The platform shall sort posts in the forum according to their creating dates. | completed | completed| |
+| 1.2.3.1 | Admin-approved game pages that are created/updated by users shall be public. | completed | completed| |
+| 1.2.3.2 | Creating dates of the game pages shall be visible in the interface. | completed | completed| |
+| 1.2.3.3 | Games pages shall be searchable by the users. | completed | completed| |
+| 1.2.3.4 | Game pages shall include the game genre chosen from the options - Role-Playing Games (RPG), Strategy, Shooter, Sports and Racing, Fighting, and MOBA (Multiplayer Online Battle Arena). | completed | completed| |
+| 1.2.3.5 | Game pages shall include the platform(s) on which the game is available, selected from Xbox, Computer, PS (PlayStation), and OnBoard. | completed | completed| |
+| 1.2.3.6 | Game pages shall include information about the in-game avatar, including the GameID, Name, and Description. | completed  | completed| |
+| 1.2.3.7 | Game pages shall include the number of players indicating the supported number of players, which can be Single, Multiple, or MMO (Massively Multiplayer Online). | completed | completed| |
+| 1.2.3.8 | Game pages shall include the release year in which the game was released. | completed | completed| |
+| 1.2.3.9 | Game pages shall include universe information, which is the setting or theme of the game, similar to "Medieval" for example. | completed | completed| |
+| 1.2.3.10 | Game pages shall include mechanics information describing the gameplay mechanics used in the game, which can include Turn-Based, Chance-Based, etc. | completed | completed| |
+| 1.2.3.11 | Game pages shall include playtime specifying the estimated duration of a game session or how long a game typically lasts. | completed  | completed| |
+| 1.2.3.12 | Game pages shall include the official title of the game. | completed | completed| |
+| 1.2.3.13 | Game pages shall include map information. | not done | not done| |
+| 1.2.3.14 | Game pages shall include a game poster. | completed | completed| |
+| 1.2.4.1 | LFG that are created by users shall be visible in the groups. | completed | completed| |
+| 1.2.4.2 | Title of the LFG shall be visible in the groups. | completed | completed| |
+| 1.2.4.3 | Creator of the LFG shall be visible in the groups. | completed | completed| |
+| 1.2.4.4 | Creation date of the LFG shall be visible in the groups. | completed | completed| |
+| 1.2.4.5 | Related tags of the LFG shall be visible in the groups. | completed | completed| |
+| 1.2.4.6 | LFGs shall contain the name of the game, title, required platform, required language, mic/cam required and member capacity informations. | completed | completed| |
+| 1.2.4.7 | LFGs shall contain a brief description. | completed | completed| |
+| 1.2.4.8 | LFGs shall be searchable by the users. | completed | completed| |
+| 1.2.4.9 | LFGs shall be able to contain tags. | completed | completed| |
+| 1.2.4.10 | Number of upvotes given to the comments on LFG, shall be visible. | completed | completed| |
+| 1.2.4.11 | Number of downvotes given to the comments on LFG, shall be visible. | completed | completed| |
+| 1.2.5.1 | Texts shall be annotated in the platform. | completed | completed| |
+| 1.2.5.2 | URL shall be annotated in the platform. | not done | not done| |
+| 1.2.5.3 | Images shall be annotated in the platform. | completed | completed| |
+| 1.2.6.1 | Search shall be semantic. | not done | not done| |
+| 2.1.1 | The platform shall use HTTPS protocol. | completed | completed| |
+| 2.1.2 | The platform shall meet the modern SSL requirements. | completed | completed| |
+| 2.1.3 | All sensitive user data, such as passwords, shall be encrypted using a salted hashing algorithm(such as SHA-256). | completed | completed| |
+| 2.2.1 | The platform shall strictly adhere to the regulations of GDPR and KVKK. | not done | not done| |
+| 2.2.2 | The data usage of the users shall be clearly stated in platform’s policies. | not done | not done | |
+| 2.2.3 | Users shall be notified when the data policies change. | not done | not done| |
+| 2.2.4 | The privacy policy and user agreement shall be made available for users to read, accept, or decline. | not done | not done | |
+| 2.2.5 | Users should have the ability to get their personal data as allowed by the regulations. | not done | not done| |
+| 2.3.1 | Language of the platform shall be English.  | completed | completed| |
+| 2.3.2 | The web interface and the android application shall support the same functionality. | completed | completed| |
+| 2.3.3 | The platform should support [UTF-8](https://en.wikipedia.org/wiki/UTF-8) character encoding. | completed | completed| |
+| 2.3.4 | Annotations should comply to the [W3 Web Annotation Data Model](https://www.w3.org/TR/annotation-model/#annotations) | completed| completed| |
+| 2.4.1 | The platform shall respond to any request in at most 1 second. | not done | not done | |
+| 2.4.2 | The platform shall support at least 10000 user accounts. | not done | not done | |
+| 2.4.3 | The platform shall take a backup of the database every day. | not done | not done | |
 
 
 
