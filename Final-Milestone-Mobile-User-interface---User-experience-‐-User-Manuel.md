@@ -43,24 +43,64 @@ Password must be confirmed.
 #### Login
 
 #### Home Page
-- Search Bar
-- Recommended Games
-- Recommended Posts
-- Recommended Lfgs
-- Bottom Navigation Bar
+![image](https://github.com/bounswe/bounswe2023group6/assets/70749779/8d7ad3cc-9177-4b27-aaed-85b758b1289f)
+
+- 1 -> Search Bar: Search page can be opened from this section. 
+- 2 -> Recommended Games: Recommended games based on the user shown here. 
+- 3 -> Recommended Posts: Recommended posts based on the user shown here. 
+- 4 -> Recommended LFGs: Recommended lfgs(looking for groups) based on the user shown here.
+
+
+#### Search Page
+![image](https://github.com/bounswe/bounswe2023group6/assets/70749779/dba23c52-a033-4421-82c1-af6d68465544)
+
+- 1 -> Search Bar: Search query should be written here. 
+- 2-3 -> Context selection dropdown: Context of the search can be selected from here. 
+- 4 -> Search result: Search result will be shown here(posts, games and lfgs seperately).
+
 
 #### Forum Page
-- Post cards
-- Filter posts by game
-- Create button
+![image](https://github.com/bounswe/bounswe2023group6/assets/70749779/365b8ecf-f89d-4e24-9bfb-d9c1d1b3eefd)
+
+- 1 -> Post Card: Some content of the post shown here. It redirects to post page on click. 
+- 2 -> Create post button: Redirects to create post page. Only shown to logged in users.  
+- 3 -> Filter posts button: Opens the filter widget on the second page. 
+- 4 -> Filter widget: Posts can be filtered based on a game(game should be selected and apply button should be clicked). 
+ 
 
 #### Post Create
-- Contents of post
+![image](https://github.com/bounswe/bounswe2023group6/assets/70749779/eaa4d3e0-362d-4c17-97ba-35921a97b3f4)
+
+- 1 -> Title input section: Title of the post should be entered here(must).  
+- 2 -> Description input section: Description of the post should be entered here(must).  
+- 3 -> Game selection dropdown: Related game of the post can be selected from here(must). Selection must be made between already created games. 
+- 4 -> Category selection dropdown: Category of the post can be selected from here(must).  
+- 5 -> Tags input section: Tags for the post can be entered from here(not must). Any string can be entered as tag.  
+
 
 #### Post Page
-- Post card(like, dislike, tags, report, update, delete, go to game page, profile information, go to profile page)
-- Add comment
-- Comment card(like, dislike, report, reply, update, delete)
+![image](https://github.com/bounswe/bounswe2023group6/assets/70749779/d0c5e6fa-330e-4603-94df-a9bc7af1ed93)
+
+- 1 -> Profile Information Section: Some information(name, image) about the owner of the post shown here. Redirects to profile page on click.  
+- 2 -> Title Section: Title of the post shown here.   
+- 3 -> Category Section: Category of the post shown here.  
+- 4 -> More Options Dropdown: More options dropdown shown here. Opens the dropdown in the second page on click.    
+- 5 -> Description Section: Description of the post shown here.  
+- 6 -> Tags Section: Tags of the post shown here.  
+- 7 -> Social Section: Social information about the post(comment count, like-dislike count) shown here. Post can be liked or disliked from this section.  
+- 8 -> Add New Comment Section: New comment to the post can be entered from here. 
+- 9 -> Post Edit Section: Post content can be edited from here(only shown to the owner).  
+- 10 -> Post Delete Section: Post can be deleted from here(only shown to the owner).  
+- 11 -> Go to Game Page Section: Redirects to the related game page on click.  
+- If not owner, report section also shown on the dropdown. 
+
+#### Comment Card
+![image](https://github.com/bounswe/bounswe2023group6/assets/70749779/56adf4c6-c828-4d72-a3fd-7f1644ccc6f2)
+
+- 1 -> Comment Card: Similar to post card(profile section, like, dislike, more options section).
+- 2 -> Comment more options dropdown: Similar to post dropdown(edit, delete, report). Only difference is comment can also be replied.    
+- 3 -> Reply Section: When some comment is replied, this section shown inside the comment card. 
+
 
 #### Profile Page(own profile)
 - Change image, visibility, information, about me; add tags
