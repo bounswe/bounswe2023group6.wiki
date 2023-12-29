@@ -21,11 +21,15 @@ In addition to planning, I took on the responsibility of executing my assigned t
 
 
 **Pull requests:**
-- (Created) [Mobile] Add GridView option [#380](https://github.com/bounswe/bounswe2023group6/pull/380)
-- (Created) [Mobile]Refactor bottom navigation bar [#381](https://github.com/bounswe/bounswe2023group6/pull/381)
-- (Created) Create lab_report_6.md  [#395](https://github.com/bounswe/bounswe2023group6/pull/395)
-- (Created) Redesign the wiki page [#456](https://github.com/bounswe/bounswe2023group6/pull/456)
-- (Created) Mobile/enhancement/create game page [#465](https://github.com/bounswe/bounswe2023group6/pull/465)
+- (Created) Update service implemented. [#678](https://github.com/bounswe/bounswe2023group6/pull/678)
+- (Created) [Mobile] Create LFG Service [#666](https://github.com/bounswe/bounswe2023group6/pull/666)
+- (Created) [Mobile]Implement update page for lfg.  [#658](https://github.com/bounswe/bounswe2023group6/pull/658)
+- (Created) [Mobile] Guest user implemented [#656](https://github.com/bounswe/bounswe2023group6/pull/656)
+- (Created) [Mobile] Multiple choice gamepage [#647](https://github.com/bounswe/bounswe2023group6/pull/647)
+- (Created) [Mobile] Tag option lfg [#632](https://github.com/bounswe/bounswe2023group6/pull/632)
+- (Created) [Mobile] Group model updated.  [#576](https://github.com/bounswe/bounswe2023group6/pull/576)
+- (Created) Update page implemented. [#535](https://github.com/bounswe/bounswe2023group6/pull/535)
+- (Created) LFG Pages are done. [#533](https://github.com/bounswe/bounswe2023group6/pull/533)
 
 - (Reviewed) [Mobile] opening page implemented, reset app implemented [#466](https://github.com/bounswe/bounswe2023group6/pull/466)
 - (Reviewed) [Mobile] update homepage design [#472](https://github.com/bounswe/bounswe2023group6/pull/472)
