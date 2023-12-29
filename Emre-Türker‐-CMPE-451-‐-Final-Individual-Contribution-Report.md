@@ -1,0 +1,11 @@
+#### Emre Türker
+- `Member:` Emre Türker – 2019400054 - Group 6 - Backend Team
+- `Responsibilities:` During this milestone I mainly worked on recommendation feature and bug fixing. The bugs were related to S3 bucket and Game entity design. Also I provided the endpoints that were not planned to be implemented but requested from the mobile and frontend teams. The listed contributions only include the last milestone.
+- `Main contributions:` 
+  - Implemented the recommendation algorithm. 
+  - Fixed major bugs related to entities and S3 bucket.
+  - Provided some endpoints meeting the needs of mobile and frontend teams.
+  - Refactored others codes as needed. 
+  - `Code related significant issues:` [#266](https://github.com/bounswe/bounswe2023group6/issues/504) [#368](https://github.com/bounswe/bounswe2023group6/issues/507) [#369](https://github.com/bounswe/bounswe2023group6/issues/563) [#391](https://github.com/bounswe/bounswe2023group6/issues/565) [#393](https://github.com/bounswe/bounswe2023group6/issues/567) [#506](https://github.com/bounswe/bounswe2023group6/issues/612) [#508](https://github.com/bounswe/bounswe2023group6/issues/622) 
+  - `Management related significant issues:` [#688](https://github.com/bounswe/bounswe2023group6/issues/688) 
+- `Pull requests:` [#639](https://github.com/bounswe/bounswe2023group6/pull/639) [#636](https://github.com/bounswe/bounswe2023group6/pull/636) [#631](https://github.com/bounswe/bounswe2023group6/pull/631) [#625](https://github.com/bounswe/bounswe2023group6/pull/625) [#623](https://github.com/bounswe/bounswe2023group6/pull/623) [#611](https://github.com/bounswe/bounswe2023group6/pull/611) [#566](https://github.com/bounswe/bounswe2023group6/pull/566)   
