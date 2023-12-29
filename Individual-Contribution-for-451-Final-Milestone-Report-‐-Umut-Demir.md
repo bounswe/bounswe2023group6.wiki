@@ -1,6 +1,8 @@
 **Member:** Umut Demir
 
-**Responsibilities:** I took active role on mobile side. While attending lab sessions, we are planning our weekly tasks for that week. As an experienced software developer, I offer some valuable insights on lab sessions for both planning and implementing requirements, pages, services, etc. While doing my tasks and implement necessary components, I also conduct thorough task reviews to identify and address any issues, thus making a meaningful contribution to the project's progress.
+**Responsibilities:** I actively participated in the development of the mobile side of the project. During our collaborative lab sessions, I played a key role in strategizing and planning our weekly tasks. Leveraging my extensive experience as a software developer, I provided valuable insights into both the planning and implementation phases, particularly regarding requirements, page development, service implementation, and other critical components.
+
+In addition to planning, I took on the responsibility of executing my assigned tasks and implementing the necessary components for the mobile application. During this process, I conducted comprehensive task reviews, thoroughly examining each aspect to identify and address any potential issues. By doing so, I aimed to ensure the robustness and quality of the implemented features, contributing significantly to the overall progress of the project.
 
 
 **Code-related significant issues:**
