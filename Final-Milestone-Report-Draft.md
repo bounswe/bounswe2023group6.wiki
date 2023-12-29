@@ -375,7 +375,7 @@ The project currently deployed on https://game-lounge.com.
 * Annotation Backend: https://game-lounge.com:9091 --> http://167.99.242.175:8081/
 * Annotation Database: http://167.99.242.175:5433/
 
-* Pgadmin: https://game-lounge.com:5000 --> http://167.99.242.175:4000/
+* Pgadmin: http://167.99.242.175:4000/
 
 
 ### 3.1 Docker Building
