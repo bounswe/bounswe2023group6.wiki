@@ -217,6 +217,50 @@ Her bir akış için dokümantasyon ve ekran görüntüleri konulacak.
 #### Web
 ### System Manual
 #### Mobile
+
+##### Prerequisites:
+
+1. **Install Flutter:**
+   - Follow the instructions in the [official Flutter documentation](https://flutter.dev/docs/get-started/install) to download and install Flutter on your machine.
+
+2. **Install Android Studio (for Android Emulator) or Xcode (for iOS Emulator):**
+   - For Android development, you can use Android Studio, which includes the Android Emulator.
+   - For iOS development, you need a Mac with Xcode installed.
+
+3. **Set up Emulator:**
+   - Open Android Studio and set up an Android Virtual Device (AVD) for the Android Emulator.
+   - For iOS, open Xcode and set up an iOS Simulator.
+
+##### Steps:
+
+
+1. **Open Project in VS Code or Android Studio:**
+   - Open your Flutter project in your preferred code editor (e.g., Visual Studio Code, Android Studio).
+
+2. **Check Flutter Devices:**
+   - Open a terminal and run `flutter devices` to ensure that your emulator is detected. If not, start your emulator.
+
+3. **Run the App:**
+   - In the terminal, navigate to your project directory and run `flutter run`.
+
+4. **Choose Target Device:**
+   - When prompted, select your emulator from the list.
+
+5. **Observe the App:**
+   - The app should build and launch on the emulator.
+
+##### For Android Emulator:
+
+- **Run Directly from Android Studio:**
+  - Open your Flutter project in Android Studio.
+  - Click on the green play button ("Run") to build and run the app on the Android Emulator.
+
+##### For iOS Emulator:
+
+- **Run Directly from Xcode:**
+  - Open the iOS project in Xcode (located in the `ios` directory of your Flutter project).
+  - Click on the play button in Xcode to build and run the app on the iOS Simulator.
+
 #### Web
 
 ### Software Requirements Specification (SRS) 
