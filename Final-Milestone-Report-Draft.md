@@ -976,7 +976,7 @@ build\app\outputs\flutter-apk\app-release.apk
 # Individual Contributions Reports
 
 - [Ahmet Kudu]
-- [Beyzanur Bektan]
+- [Beyzanur Bektan](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-for-451-Milestone-3-Report-%E2%80%90-Beyzanur-Bektan)
 - [Emre Sin](https://github.com/bounswe/bounswe2023group6/wiki/Emre-Sin-%E2%80%90-CMPE-451-%E2%80%90-Final-Individual-Contribution-Report)
 - [Emre Türker]
 - [Erkam Kavak](https://github.com/bounswe/bounswe2023group6/wiki/Final-Milestone-Individual-Contribution-Report-%E2%80%90-Erkam-Kavak)
