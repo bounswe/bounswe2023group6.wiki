@@ -41,10 +41,13 @@ Here's a list of the service endpoints and their corresponding IP addresses and 
 | Backend      | game-lounge.com:9090  | http://167.99.242.175:8080 | Backend service |
 | Annotation   | game-lounge.com:9091  | http://167.99.242.175:8081 | Annotation service |
 
+### API Documentation
+[Link to the swagger api documentation](https://game-lounge.com:9090/swagger-ui/index.html)
+
 ### Game create request endpoint
 
 #### HTTP Request
-`POST http://localhost:8080/game`
+`POST http://167.99.242.175:8080/game`
 
 #### Headers
 - Content-Type: `multipart/form-data`
@@ -78,7 +81,7 @@ For the 'request' you can use below json text as value:
 
 1. Open Postman.
 2. Set the method to `POST`.
-3. Enter the URL `http://localhost:8080/game`.
+3. Enter the URL `http://167.99.242.175:8080/game`.
 4. Go to the `Headers` tab:
    - Ensure `Content-Type` is set to `multipart/form-data`.
 5. Go to the `Body` tab:
@@ -91,7 +94,7 @@ For the 'request' you can use below json text as value:
 ### Creating Looking for Group (LFG) endpoint
 
 #### HTTP Request
-`POST http://localhost:8080/lfg`
+`POST http://167.99.242.175:8080/lfg`
 
 #### Headers
 - Content-Type: `application/json`
@@ -115,7 +118,7 @@ Select `raw` and `JSON` format, and input the following JSON object:
 ### Creating a forum post endpoint
 
 #### HTTP Request
-`POST http://localhost:8080/forum/posts`
+`POST http://167.99.242.175:8080/forum/posts`
 
 #### Headers
 - Content-Type: `application/json`
