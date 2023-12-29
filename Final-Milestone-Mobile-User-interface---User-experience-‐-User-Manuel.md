@@ -268,3 +268,19 @@ Other related codes:
 - 4 -> Ban User Button: Click to ban owner user of reported post.
 
 #### Annotations
+
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/84ab7c8f-4e63-4b73-ae76-3bc199b0f33a" width="360" >
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/99fc299c-a725-4310-a1f4-42270041a3f0" width="360" >
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/f16fb758-b332-4a0d-bc3d-e17ab1b3f4d6" width="360" >
+
+- 1 -> Report Message and Post Information 
+- 2 -> Cancel Button: Click to cancel report.
+- 3 -> Delete Button: Click to delete reported post.
+
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/9f3a1a3a-e527-4f1d-a561-b90d35fe4810" width="360" >
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/6b304775-582f-4760-ba26-683061bc0353" width="360" >
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/5d1602ff-020e-4ca3-a93a-a03cca7596ff" width="360" >
+
+- 1 -> Report Message and Post Information 
+- 2 -> Cancel Button: Click to cancel report.
+- 3 -> Delete Button: Click to delete reported post.
