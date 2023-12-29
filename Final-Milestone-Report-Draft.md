@@ -184,6 +184,30 @@ As a member of frontend team, I was responsible from implementing pages with pro
 - `Pull requests:`
 [#378](https://github.com/bounswe/bounswe2023group6/pull/378) [#410](https://github.com/bounswe/bounswe2023group6/pull/410) [#475](https://github.com/bounswe/bounswe2023group6/pull/475) [#546](https://github.com/bounswe/bounswe2023group6/pull/546) [#571](https://github.com/bounswe/bounswe2023group6/pull/571) [#582](https://github.com/bounswe/bounswe2023group6/pull/582) [#648](https://github.com/bounswe/bounswe2023group6/pull/648) [#653](https://github.com/bounswe/bounswe2023group6/pull/653) [#671](https://github.com/bounswe/bounswe2023group6/pull/671)
 
+#### [Omer Talip Akalin]
+- `Member:` Omer Talip Akalin - 2019400246 - Group 6 - Frontend Team
+- `Responsibilities:` My role spanned the management of the frontend team, overseeing code development, and ensuring robust deployment and continuous integration. I've also collaborated on backend debugging, contributed to frontend functionalities, and led the project presentations.
+
+- `Main Contributions:` 
+  - Led the frontend team, delegating tasks and ensuring timely completion.
+  - Instrumental in developing our logic.
+  - Undertook the refactoring of the frontend codebase and the initial setup of the frontend tech stack.
+  - Actively involved in debugging and interfacing with the backend team for seamless integration.
+  - Conducted comprehensive code reviews and bug resolution to uphold project integrity.
+
+- `Code Related Significant Issues:` 
+    - Made significant contributions to the enhancement of the project, including annotation, game rating functionalities, user profile features, and admin panel development.
+    - Issues: [#454](https://github.com/bounswe/bounswe2023group6/issues/454), [#421](https://github.com/bounswe/bounswe2023group6/issues/421), [#420](https://github.com/bounswe/bounswe2023group6/issues/420), [#419](https://github.com/bounswe/bounswe2023group6/issues/419), [#418](https://github.com/bounswe/bounswe2023group6/issues/418), [#417](https://github.com/bounswe/bounswe2023group6/issues/417), [#416](https://github.com/bounswe/bounswe2023group6/issues/416), [#414](https://github.com/bounswe/bounswe2023group6/issues/414), [#411](https://github.com/bounswe/bounswe2023group6/issues/411), [#616](https://github.com/bounswe/bounswe2023group6/issues/616), [#615](https://github.com/bounswe/bounswe2023group6/issues/615), [#614](https://github.com/bounswe/bounswe2023group6/issues/614), [#613](https://github.com/bounswe/bounswe2023group6/issues/613), [#505](https://github.com/bounswe/bounswe2023group6/issues/505), [#502](https://github.com/bounswe/bounswe2023group6/issues/502).
+
+- `Management Related Significant Issues:` 
+    - Played a pivotal role in UI component selection for uniformity across the platform.
+    - Enhanced project management through GitHub label editing and project planning.
+    - Issues: [#356](https://github.com/bounswe/bounswe2023group6/issues/356), [#257](https://github.com/bounswe/bounswe2023group6/issues/257), [#256](https://github.com/bounswe/bounswe2023group6/issues/256).
+
+- `Pull Requests:` 
+    - Key contributions include feature implementations and frontend enhancements, improving the overall user experience.
+    - Pull Requests: [#490](https://github.com/bounswe/bounswe2023group6/pull/490), [#489](https://github.com/bounswe/bounswe2023group6/pull/489), [#488](https://github.com/bounswe/bounswe2023group6/pull/488), [#486](https://github.com/bounswe/bounswe2023group6/pull/486), [#452](https://github.com/bounswe/bounswe2023group6/pull/452), [#673](https://github.com/bounswe/bounswe2023group6/pull/673), [#653](https://github.com/bounswe/bounswe2023group6/pull/653), [#620](https://github.com/bounswe/bounswe2023group6/pull/620), [#619](https://github.com/bounswe/bounswe2023group6/pull/619), [#617](https://github.com/bounswe/bounswe2023group6/pull/617), [#560](https://github.com/bounswe/bounswe2023group6/pull/560).
+
 
 ### Requirements Coverage
 | ID | Name | Backend Status | Mobile Status | Frontend Status |
