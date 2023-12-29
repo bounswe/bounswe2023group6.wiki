@@ -405,15 +405,15 @@ I was one of the frontend members responsible for the web part of our applicatio
 
 
 ## User Interface / User Experience
-## Frontend
-### Homepage
+### Frontend
+#### Homepage
 
 [Source Code](https://github.com/bounswe/bounswe2023group6/tree/develop/app/frontend/src/pages/HomePage)
 
 <img width="1440" alt="Ekran Resmi 2023-12-29 00 33 14" src="https://github.com/bounswe/bounswe2023group6/assets/123978913/9d9e719a-e4df-4d1e-b54a-fc35b6f49afc">
 
 
-### Game Forum Page
+#### Game Forum Page
 
 [Source Code](https://github.com/bounswe/bounswe2023group6/tree/develop/app/frontend/src/pages/GameForum)
 
@@ -422,94 +422,173 @@ I was one of the frontend members responsible for the web part of our applicatio
 <img width="1435" alt="Ekran Resmi 2023-12-29 01 16 40" src="https://github.com/bounswe/bounswe2023group6/assets/123978913/995f8fd4-7b09-406c-97d1-3fc208a08b22">
 
 
-### Post Forum Page
+#### Post Forum Page
 
 [Source Code](https://github.com/bounswe/bounswe2023group6/tree/develop/app/frontend/src/pages/ForumPage)
 
 <img width="1440" alt="Ekran Resmi 2023-12-29 00 47 10" src="https://github.com/bounswe/bounswe2023group6/assets/123978913/6f7b60f1-5e41-442b-986c-99e80f187101">
 
-### LFG Forum Page
+#### LFG Forum Page
 
 [Source Code](https://github.com/bounswe/bounswe2023group6/tree/develop/app/frontend/src/pages/LfgPage)
 
 <img width="1440" alt="Ekran Resmi 2023-12-29 00 47 38" src="https://github.com/bounswe/bounswe2023group6/assets/123978913/ff24ba64-76a5-4b31-a014-bb700e221632">
 
-### Profile Page
+#### Profile Page
 
 [Source Code](https://github.com/bounswe/bounswe2023group6/tree/develop/app/frontend/src/pages/Profile)
 
 <img width="1440" alt="Ekran Resmi 2023-12-29 00 54 13" src="https://github.com/bounswe/bounswe2023group6/assets/123978913/ffb94517-377b-4dec-882f-9a95d3ff9644">
 
-### Game Details Page
+#### Game Details Page
 
 [Source Code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/frontend/src/pages/GamePage/GamePage.js)
 
 <img width="1440" alt="Ekran Resmi 2023-12-29 15 44 02" src="https://github.com/bounswe/bounswe2023group6/assets/123978913/1dc2db78-816d-4e9a-b5ae-7c4a3a3f3786">
 
-### Game Creation Popup
+#### Game Creation Popup
 
 [Source Code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/frontend/src/pages/GameForum/CreateGame.js)
 
 <img width="1440" alt="Ekran Resmi 2023-12-29 00 56 57" src="https://github.com/bounswe/bounswe2023group6/assets/123978913/16829016-6a7c-454a-a40d-d0d6ab4fb482">
 
-### Post Comments Page with Annotation
+#### Post Comments Page with Annotation
 
 [Source Code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/frontend/src/pages/PostPage/PostPage.js)
 
 <img width="1437" alt="Ekran Resmi 2023-12-29 00 49 56" src="https://github.com/bounswe/bounswe2023group6/assets/123978913/bb7cf2e1-dddd-4650-ae70-b0c6d452196d">
 
-### Post Creation Popup
+#### Post Creation Popup
 
 [Source Code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/frontend/src/pages/ForumPage/CreatePost.js)
 
 <img width="1440" alt="Ekran Resmi 2023-12-29 00 57 11" src="https://github.com/bounswe/bounswe2023group6/assets/123978913/1426e35b-3485-4edb-bcb6-76276146f51c">
 
-### Signup
+#### Signup
 
 [Source Code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/frontend/src/pages/Auth/Signup.js)
 
 <img width="960" alt="Ekran Resmi 2023-12-29 00 36 30" src="https://github.com/bounswe/bounswe2023group6/assets/123978913/7b4528b5-330b-4b43-8ab2-843e76e750e8">
 
-### Login
+#### Login
 
 [Source Code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/frontend/src/pages/Auth/Login.js)
 
 <img width="960" alt="Ekran Resmi 2023-12-29 00 40 36" src="https://github.com/bounswe/bounswe2023group6/assets/123978913/a53bc5dd-db76-4430-89bf-4aeb68f23d8c">
 
-### Forgot Password
+#### Forgot Password
 
 [Source Code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/frontend/src/pages/Auth/ForgotPassword.js)
 
 <img width="960" alt="Ekran Resmi 2023-12-29 00 40 55" src="https://github.com/bounswe/bounswe2023group6/assets/123978913/59d08fd5-494b-4dd3-ba23-f431d8ccc4bc">
 
-### Admin Panel
+#### Admin Panel
 
 [Source Code](https://github.com/bounswe/bounswe2023group6/tree/develop/app/frontend/src/pages/AdminPanel)
 
 <img width="1440" alt="Ekran Resmi 2023-12-29 01 09 07" src="https://github.com/bounswe/bounswe2023group6/assets/123978913/fe84cb12-7efe-4c25-aba5-48b717430e37">
 
-### Search Results Page
+#### Search Results Page
 
 [Source Code](https://github.com/bounswe/bounswe2023group6/tree/develop/app/frontend/src/pages/Search)
 
 <img width="1440" alt="Ekran Resmi 2023-12-29 16 29 17" src="https://github.com/bounswe/bounswe2023group6/assets/123978913/d573be6d-b71d-4d10-b6d2-180ee3548a39">
 
-### User interface / User experience - Mobil
-Buradaki her bir sayfa için ekran görüntüsü ve bağlı olduğu kod sayfası eklenecek. 
-#### Register Page
-#### Login Page
-#### Drawer Page
-#### Profile Page
+### Mobile
+
 #### Home Page
+![image](https://github.com/bounswe/bounswe2023group6/assets/70749779/e3e74bd5-910c-4d9e-864a-54832db199f8)
+
+[Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/home_page.dart)
+
+#### Search Page
+![image](https://github.com/bounswe/bounswe2023group6/assets/70749779/dcbcd519-2fc2-4997-bbc5-51bba5e724ac)
+
+[Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/widgets/searchbar_widget.dart)
+
+
 #### Forum Page
-#### Post Creation Page
+![image](https://github.com/bounswe/bounswe2023group6/assets/70749779/b602db8f-9518-4537-b15c-544c4e3ddcba )
+
+[Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/forum_page.dart)
+
+#### Create Post Page
+![image](https://github.com/bounswe/bounswe2023group6/assets/70749779/b52a3c07-4168-4798-8a91-eb78b09090b2)
+
+[Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/post/post_create_page.dart)
+
 #### Post Page
-#### Post Update Page
-#### Post Report Page
-#### Text Annotations
-#### Image Annotations
-#### Game related pages
-#### Lfg related pages
+![image](https://github.com/bounswe/bounswe2023group6/assets/70749779/750f298d-97d8-4d48-ac39-7bc1b0f534d9)
+
+[Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/post/post_page.dart)
+
+Other related codes: 
+- [Card widget source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/post/content_card_widget.dart)
+- [Report widget source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/post/report_widget.dart)
+- [Update widget source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/post/update_widget.dart)
+
+#### Games Page
+
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/a7d79c87-d064-43fa-be2d-bb348e018666" width="360" >
+
+[Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/game_page.dart)
+
+#### Create Game Page
+
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/8e4c7379-8083-4232-b4e1-cd8881371492" width="360" >
+
+[Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/game_page_create.dart)
+
+#### Game Page
+
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/09350588-cb1a-46eb-a6e3-88568927fe54" width="360" >
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/22926c15-eff7-4e09-9da1-8fbb804a66b6" width="360" >
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/f471f1a8-11bb-4a14-8473-4935af868fb8" width="360" >
+
+[Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/game_wiki_page.dart)
+
+#### LFGs Page
+
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/bc922253-06a8-403c-817a-2a1944963619" width="360" >
+
+[Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/lfg_page.dart)
+
+#### Create/Update LFG Page
+
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/ad9da35e-996c-4a21-ab71-67f120db0267" width="360" >
+
+[Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/lfg_page_create.dart)
+
+#### LFG Page
+
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/8123ba49-a117-42f8-bfde-0a420869786b" width="360" >
+
+[Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/group_page.dart)
+
+#### Profile Page
+
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/96771bc3-8940-4d72-a76a-71ec02177244" width="360" >
+
+[Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/profile_page.dart)
+
+#### Admin Panel Page
+
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/30e0bac9-9650-4887-964d-10be23354eb0" width="360" >
+
+[Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/admin_panel.dart)
+
+#### Game Approve Page
+
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/c46fe213-4cc3-4230-a185-ed4038e9e3ec" width="360" >
+
+[Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/admin/admin_game_page.dart)
+
+#### Post Reports Page
+
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/bc0c3970-0216-4952-ac77-38667110c16b" width="360" >
+
+[Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/admin/admin_post_page.dart)
+
 
 
 ### Annotations
