@@ -1,10 +1,10 @@
 # User Manuel
-### Signup
+##### Signup
 <img width="1439" alt="Screenshot 2023-12-29 at 21 05 07" src="https://github.com/bounswe/bounswe2023group6/assets/72529706/5e5c6002-76d4-496d-aba9-73c67cd9386a">
 
 Guest users should go to the  [signup page](https://game-lounge.com/signup) and fill the necessary areas with valid inputs. After that they can create an account with Sign Up button.
 
-### Login
+##### Login
 <img width="1440" alt="Screenshot 2023-12-29 at 21 09 16" src="https://github.com/bounswe/bounswe2023group6/assets/72529706/ca7ffbf1-86f1-4f9f-99e1-302cbb48226f">
 
 Registered users should go to the [login page](https://game-lounge.com/login) and enter their email and password after that they can login with the Log In button. 
@@ -15,7 +15,7 @@ Registered users should go to the [login page](https://game-lounge.com/login) an
 <img width="1440" alt="Screenshot 2023-12-29 at 21 12 51" src="https://github.com/bounswe/bounswe2023group6/assets/72529706/173efc5d-dd4b-41be-8d43-fe6ec9864a2d">
 
 Registered users should go to the [forgot password page](https://game-lounge.com/forgot-password) and enter their username and email to reset their passwords. 
-### Homepage
+##### Homepage
 <img width="1439" alt="Screenshot 2023-12-29 at 21 18 11" src="https://github.com/bounswe/bounswe2023group6/assets/72529706/8dab2cb9-a5ef-42d0-98f2-8ca0707d3349">
 
 - 1 -> Search Bar: Search page can be opened from this section. 
@@ -24,7 +24,7 @@ Registered users should go to the [forgot password page](https://game-lounge.com
 - 4 -> Recommended LFGs: Recommended lfgs(looking for groups) based on the user shown here.
 - 5 -> Recommended users: Recommended users based on the user shown here.
 
-### Search Page
+##### Search Page
 <img width="1440" alt="Screenshot 2023-12-29 at 21 24 22" src="https://github.com/bounswe/bounswe2023group6/assets/72529706/057ad8fd-b144-4341-87e6-6479a75155c1">
 
 - 1 -> Search Bar: Users should enter the input to search. 
@@ -32,7 +32,7 @@ Registered users should go to the [forgot password page](https://game-lounge.com
 - 3 -> Related LFGs: Recommended lfgs(looking for groups) based on the search input shown here.
 - 4 -> Related Posts: Recommended posts based on the search input shown here.
 
-### Game Forum Page
+##### Game Forum Page
  
 <img width="1440" alt="Screenshot 2023-12-29 at 21 30 29" src="https://github.com/bounswe/bounswe2023group6/assets/72529706/4946a9e9-0e15-44ba-aa25-69bc99dc95b8">
 
@@ -71,7 +71,7 @@ All the games shown in the[game forum page](https://game-lounge.com/game) for th
 * Image : Image of the game should be uploaded here(must).
 * Similar games : Similar games can be selected here(optional).
 
-### Game Page
+##### Game Page
 <img width="1440" alt="Screenshot 2023-12-29 at 22 08 53" src="https://github.com/bounswe/bounswe2023group6/assets/72529706/8a373b08-867b-4c9d-bb59-30e6e61533e9">
 
 - 1 -> Game Details: All the details of game will be shown here. 
@@ -94,7 +94,7 @@ All the games shown in the[game forum page](https://game-lounge.com/game) for th
 - 3 -> Rate Game: Registered users can rate the game here.
 - 4 -> Games may be you like: Games that are related to this game will be shown here.
 
-### Forum List Page
+##### Forum List Page
 
 <img width="1436" alt="Screenshot 2023-12-29 at 22 22 58" src="https://github.com/bounswe/bounswe2023group6/assets/72529706/21b0bb9d-1140-401f-84e1-1dfca74a0976">
 
@@ -118,7 +118,7 @@ All the forum post shown in the[forum page](https://game-lounge.com/forum) for t
 - 9 -> Report the post : Users can report the post.
 - 10 -> Post card : The title, brief description, tags, category, post owner, date, comment number, will be shown here. Users can visit the post page clicking the title.
 
-### Forum post page
+##### Forum post page
 
 <img width="1437" alt="Screenshot 2023-12-29 at 22 45 10" src="https://github.com/bounswe/bounswe2023group6/assets/72529706/e2375407-8be1-4253-8735-f68e48ee43b5">
 
@@ -134,7 +134,7 @@ All the forum post shown in the[forum page](https://game-lounge.com/forum) for t
 
 - 8 -> Comments section: The comments of the post will be shown here users can like, dislike or report the comment.
 
-###  LFG Page
+#####  LFG Page
 
 <img width="1440" alt="Screenshot 2023-12-29 at 22 56 18" src="https://github.com/bounswe/bounswe2023group6/assets/72529706/4ddca66a-cf50-42a6-8844-bdb68e13bff0">
 
@@ -158,7 +158,7 @@ All the groups shown in the[LFG page](https://game-lounge.com/groups) for the us
 
 - 4 -> LFG post : Users can see the details of the created LFG posts.
 
-###  LFG Post Page
+#####  LFG Post Page
 
 <img width="1440" alt="Screenshot 2023-12-29 at 23 06 40" src="https://github.com/bounswe/bounswe2023group6/assets/72529706/06213993-9582-4be9-ba7f-83a2607da3f1">
 
@@ -172,7 +172,7 @@ All the groups shown in the[LFG page](https://game-lounge.com/groups) for the us
 - 8 -> Join: Users can join to the groups if it is not full.
 - 9 -> LFG owner: Owner of the LFG will be shown here. Users can visit the profile page of the owner onclick.
 
-###  Profile page
+#####  Profile page
 
 <img width="1440" alt="Screenshot 2023-12-29 at 23 13 37" src="https://github.com/bounswe/bounswe2023group6/assets/72529706/cfbbeb03-c74d-4667-bd25-2817e047a40b">
 
