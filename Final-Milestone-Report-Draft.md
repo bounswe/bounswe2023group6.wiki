@@ -340,3 +340,78 @@ To run a Flutter project and test it using an emulator, follow these steps:
 
 
 ## Software
+
+The project currently deployed on https://game-lounge.com.
+
+> The server hosting is provided by Digital Ocean.
+> The domain name "game-lounge.com" is set up through Namecheap. 
+> SSL encryption is established using Let's Encrypt and Certbot. 
+
+
+* Frontend: https://game-lounge.com --> http://167.99.242.175:3000/ 
+* Backend: https://game-lounge.com:9090/ --> http://167.99.242.175:8080/
+* Database: http://167.99.242.175:5432/
+
+* Annotation Backend: https://game-lounge.com:9091 --> http://167.99.242.175:8081/
+* Annotation Database: http://167.99.242.175:5433/
+
+* Pgadmin: https://game-lounge.com:5000 --> http://167.99.242.175:4000/
+
+
+## 3.1 Docker Building
+
+We utilize GitHub Actions for building/pushing Docker images to DockerHub and deploying to remote server via ssh connection. To view the specific Docker build commands, you can explore the .github/workflows directory.
+
+Backend:
+In the app/backend folder, backend can be built by the following command:
+* docker build -t erkamkavak/gamelounge-backend .
+
+Frontend:
+In the app/frontend folder, frontend can be built by the following command:
+* docker build -t erkamkavak/gamelounge-frontend .
+
+Annotation Backend:
+In the app/annotation-service folder, annotation backend can be built by the following command:
+* docker build -t erkamkavak/gamelounge-annotation .
+
+Builded docker images can be accessed by following DockerHub repository:
+* https://hub.docker.com/u/erkamkavak
+
+## 3.2 Docker Deployment
+
+Database(Postgresql):
+* sudo docker run --detach -p 5432:5432 -e POSTGRES_USER="postgres" -e POSTGRES_PASSWORD=<postgres_password> -e POSTGRES_DB="postgres" postgres
+
+Annotation Database(Postgresql):
+* sudo docker run --detach --name postgres_annotation -p 5433:5432 -e POSTGRES_USER="annotation" -e POSTGRES_PASSWORD=<annotation_postgres_password> -e POSTGRES_DB="annotation" postgres
+
+Backend:
+* sudo docker run --detach -p 8080:8080 -e SPRING_DATASOURCE_URL="jdbc:postgresql://167.99.242.175:5432/postgres" -e SPRING_DATASOURCE_USERNAME="postgres" -e SPRING_DATASOURCE_PASSWORD=<postgres_password>  -e MAIL_URL="http://167.99.242.175:8080/" -e CLOUD_AWS_S3_BUCKET="game-lounge-storage" -e CLOUD_AWS_CREDENTIALS_ACCESSKEY=<aws_access_key> -e CLOUD_AWS_CREDENTIALS_SECRETKEY=<aws_secret_key> erkamkavak/gamelounge-backend:52
+
+Annotation Backend:
+* sudo docker run --detach --name gamelounge-annotation -p 8081:8080 -e SPRING_DATASOURCE_URL="jdbc:postgresql://167.99.242.175:5433/annotation" -e SPRING_DATASOURCE_USERNAME="annotation" -e SPRING_DATASOURCE_PASSWORD=<annotation_postgres_password> erkamkavak/gamelounge-annotation:18
+
+Frontend:
+* sudo docker run --detach -p 3000:3000 -e REACT_APP_API_URL=https://game-lounge.com:9000 erkamkavak/gamelounge-frontend:47
+
+
+Note: The server at the address 167.99.242.175(game-lounge.com) hosts the app database, the annotation database, app backend, annotation backend and frontend deployments. To operate this on your local machine, you need to change the address from 167.99.242.175 to 'localhost'.
+
+Additional Note: The deployment of the databases, backends, and frontend should follow a sequential order. The frontend requires the backend for its initial setup, just as the backend depends on the database for its initial configuration.
+
+## 3.3 Mobile Application
+
+In the app/mobile folder, application can be run via:
+
+* flutter run
+
+
+In order to create apk:
+
+* flutter build apk
+
+
+It creates a release apk in following folder:
+
+build\app\outputs\flutter-apk\app-release.apk
+
