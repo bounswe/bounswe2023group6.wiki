@@ -41,6 +41,7 @@ In this context, I've worked on various tasks ranging from managing different te
 
 
 ## Pull Requests
+(Significant ones only)
 
 ### Opened
 - **Implement text annotation** [[#673](https://github.com/bounswe/bounswe2023group6/issues/673)]
