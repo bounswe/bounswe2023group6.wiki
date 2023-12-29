@@ -41,6 +41,7 @@ In summary, the platform has laid a strong foundation for a thriving gaming comm
 - **Pull Requests:** 
 
 #### Umut Demir
+- `Member:` Umut Demir - 2019400219 - Group 6 - Mobile Team
 - **Responsibilities:**
   - Active participation in the development of the mobile side of the project.
   - Key role in strategizing and planning weekly tasks during collaborative lab sessions.
