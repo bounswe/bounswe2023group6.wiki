@@ -1,4 +1,3 @@
-### Hüseyin Çivi
 * *Member*: Hüseyin Çivi, Group 6, Frontend
 * **Responsibilities:** 
     * I played an important role in various important components during our software development project. I was one of the 4 members of the frontend team. We completed the web side of our project together. In general, I made improvements in every part of the frontend side. However, my most basic development was on the group page, which is one of the 3 basic pages of our project. I completed all parts of our group-related project on my own. Let's examine what I did in detail and more closely.
