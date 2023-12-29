@@ -1386,6 +1386,44 @@ To run a Flutter project and test it using an emulator, follow these steps:
 
 #### Web
 
+##### Npm scripts
+
+In the project directory, you can run:
+
+###### `npm install`
+Installs project dependencies.
+
+###### `npm start`
+Runs the app in development mode. Open [http://localhost:3000](http://localhost:3000) to view it in the browser. The page will reload if you make edits.
+
+###### `npm run build`
+Builds the app for production to the `build` folder. Optimizes the build for best performance.
+
+###### `npm run eject`
+**Note: this is a one-way operation.** Once you `eject`, you can't go back! This command removes the single build dependency from your project and copies all configuration files and dependencies (webpack, Babel, ESLint, etc) into your project.
+
+###### `make precommit`
+Runs 'npm run lint' and 'npm run format' to ensure code quality before committing changes.
+
+
+##### Docker
+
+- Docker Installation*: Ensure Docker is installed on your machine. Follow the official [Docker documentation](https://docs.docker.com/get-docker/) for installation instructions.
+
+If you prefer to run the application in a Docker container, you can use the following Docker commands inside the frontend folder:
+
+###### `docker build -t game-lounge .`
+
+This command is used to create a Docker image and assign the name "game-lounge" to that image.
+
+###### `docker run -p 3000:3000 -d game-lounge`
+
+The command "docker run -p 3000:3000 -d game-lounge" starts a Docker container from the "game-lounge" Docker image, mapping traffic from your local machine's port 3000 to the container's port 3000, and runs the container in the background.
+
+Please note that one needs to setup a simple .env file before running it as the the backend url is defined by it. It's enough to define REACT_APP_API_URL (either localhost:8080 or some remote url).
+
+
+
 ### Software Requirements Specification (SRS) 
 - [Link to the SRS wiki page](https://github.com/bounswe/bounswe2023group6/wiki/Requirements) 
 
