@@ -44,6 +44,9 @@ Here's a list of the service endpoints and their corresponding IP addresses and 
 ### API Documentation
 [Link to the swagger api documentation](https://game-lounge.com:9090/swagger-ui/index.html)
 
+### Postman Collection
+[Link to the postman collection
+](https://solar-water-407923.postman.co/workspace/game-lounge-dev-team~93ec1e7a-63e8-420e-aa8a-b0bf66e5b2fe/collection/27281552-0da45587-c383-4cd0-914b-7f6371ecedee?action=share&creator=27281552)
 ### Game create request endpoint
 
 #### HTTP Request
