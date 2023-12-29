@@ -3,6 +3,8 @@
 I am Erkam Kavak and I am a member of mobile team.
 #### Responsibilities: 
 
+In my project role, I played a key part in developing the mobile app. Responsibilities spanned learning and implementing the Flutter framework, configuring CI/CD, and improving deployment with dockerization. I crafted fundamental features like the Profile Page and Forum Post Page, addressing issues such as image-related challenges. Contributions extended to backend development, resolving bugs, and implementing vital functionalities like Annotations and LFG improvements. Design enhancements included refining the user interface with features like date, tags, and categories for the Post Page. My collaborative efforts culminated in the successful deployment, creating a seamless and user-friendly digital space for the community.
+
 #### Main contributions: 
 - Code related significant issues: 
 	-  [Branching and CI/CD configuration](https://github.com/bounswe/bounswe2023group6/issues/274)
