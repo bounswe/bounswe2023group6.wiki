@@ -841,7 +841,7 @@ build\app\outputs\flutter-apk\app-release.apk
 - [Emre Türker]
 - [Erkam Kavak](https://github.com/bounswe/bounswe2023group6/wiki/Final-Milestone-Individual-Contribution-Report-%E2%80%90-Erkam-Kavak)
 - [Halis Ayberk Erdem]
-- [Hüseyin Çivi]
+- [Hüseyin Çivi](https://github.com/bounswe/bounswe2023group6/wiki/CMPE-451-%E2%80%90-Final-Individual-Contribution-Report-%E2%80%90-Hüseyin-Çivi)
 - [Ömer Huzeyfe Bahadıroğlu](https://github.com/bounswe/bounswe2023group6/wiki/CMPE-451-%E2%80%90-Final-Individual-Contribution-Report-%E2%80%90-%C3%96mer-Huzeyfe-Bahad%C4%B1ro%C4%9Flu)
 - [Ömer Talip Akalın]
 - [Süleyman Melih Portakal]
