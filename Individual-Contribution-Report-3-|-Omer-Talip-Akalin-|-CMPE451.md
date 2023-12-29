@@ -1,94 +1,82 @@
+## About
+I'm Omer Talip Akalin, a member of Group 6 - Game Lounge project. I mostly worked on frontend, along with the backend sometimes (especially in terms of debugging with everyone).
+
 ## Responsibilities: 
 Upon presenting the progress on our project to the customers, we've continued to the development of the project. 
 
-In this context, I've worked on various tasks ranging from managing different teams, writing codes, and reviewing codes of others. Most of my contribution was focused on the functionality of the frontend and its integration with the backend, along with the deployment.
+In this context, I've worked on various tasks ranging from managing different teams, writing codes, and reviewing codes of others. Most of my contribution was focused on finishing the functionality of the frontend and its integration with the backend, along with the continuous deployment & annotation.
 
 ## Main Contributions 
-- Refactoring the frontend codebase.
-- Working towards a successful recommendation algorithm (ongoing).
-- Giving proper feedbacks to all teams in terms of their implementations.
 - Managing front-end team and determining different tasks.
+- Implementing an annotation component (from scratch).
+- Giving proper feedbacks to all teams in terms of their implementations.
 - Coding and reviewing frontend.
 - Fixing deployment bugs.
+- Fixing CORS errors.
+- Presenting the project to the customers.
 
-### Code-related Significant Issues
+### Code-Related Significant Issues
 (Significant ones only.)
+- **Fix Duplicate Service Endpoint** [[#616](https://github.com/bounswe/bounswe2023group6/issues/616)]
+    - Addressed the issue of duplicate service endpoints, improving backend reliability and service performance.
 
+- **Implement Admin Panel** [[#615](https://github.com/bounswe/bounswe2023group6/issues/615)]
+    - Developed an admin panel for enhanced site management and administrative functions.
 
-- **Add Post Page** [[#454](https://github.com/bounswe/bounswe2023group6/issues/454)]
-    - Developed a page for adding posts with high-priority attention to user experience and functionality.
+- **Improve Profile Page Fields** [[#614](https://github.com/bounswe/bounswe2023group6/issues/614)]
+    - Upgraded the user profile page fields for better user information presentation and editing.
 
-- **Rate the Game** [[#421](https://github.com/bounswe/bounswe2023group6/issues/421)]
-    - Implemented a feature allowing users to rate games, contributing to the overall game recommendation system.
+- **Implement Remove Post Feature** [[#613](https://github.com/bounswe/bounswe2023group6/issues/613)]
+    - Implemented functionality for users to remove posts, allowing for better content management.
 
-- **Edit Game Page** [[#420](https://github.com/bounswe/bounswe2023group6/issues/420)]
-    - Enhanced the game page editing features for a more dynamic user interaction.
+- **Add Rated Games Section to Profile Page** [[#505](https://github.com/bounswe/bounswe2023group6/issues/505)]
+    - Introduced a section in user profiles for rated games to enhance the personalization of the gaming experience.
 
-- **Add Game Page** [[#419](https://github.com/bounswe/bounswe2023group6/issues/419)]
-    - Created a new interface for game addition, ensuring a seamless process for users to contribute content.
-
-- **Add Like/Dislike Functionality** [[#418](https://github.com/bounswe/bounswe2023group6/issues/418)]
-    - Integrated a system for users to like or dislike content, aiding in content curation and recommendation.
-
-- **Comment Addition Functionality** [[#417](https://github.com/bounswe/bounswe2023group6/issues/417)]
-    - Introduced a commenting feature, facilitating community engagement on the platform.
-
-- **Edit Post Page** [[#416](https://github.com/bounswe/bounswe2023group6/issues/416)]
-    - Refined the post editing capabilities to enhance user interaction and ease of use.
-
-- **Improve Forum Page** [[#414](https://github.com/bounswe/bounswe2023group6/issues/414)]
-    - Worked on improving the forum page layout and functionality for a better user discussion experience.
-
-- **Integrate Profile Page** [[#411](https://github.com/bounswe/bounswe2023group6/issues/411)]
-    - Focused on integrating the user profile page with the backend to display real-time data and user-specific information.
+- **Fix CORS Completely** [[#502](https://github.com/bounswe/bounswe2023group6/issues/502)]
+    - Resolved Cross-Origin Resource Sharing (CORS) issues to enable secure and functional web service interactions.
 
 
 ### Management-related Significant Issues
-- **Determining Proper Components for the UI** [[#356](https://github.com/bounswe/bounswe2023group6/issues/356)]
-    - Actively involved in determining the UI components that would be used across the platform for consistency and responsiveness, raising collaboration among the team.
+- None (mostly handled issues with aggression at the late night Discord chats)
 
 
 ## Pull Requests
 
 ### Opened
-- **Develop hotfix deploy** [[#490](https://github.com/bounswe/bounswe2023group6/issues/490)]
-    - Focused on developing a deployment hotfix to address critical last-minute issues encountered in the production environment.
+- **Implement text annotation** [[#673](https://github.com/bounswe/bounswe2023group6/issues/673)]
+    - Implemented a feature for text annotation to enhance the user's ability to interact with content.
 
-- **Hotfix attempt** [[#489](https://github.com/bounswe/bounswe2023group6/issues/489)]
-    - Executed an attempt to fix urgent and unexpected issues that surfaced during the deployment process.
+- **Improve Game Forum - Fix Create Game** [[#653](https://github.com/bounswe/bounswe2023group6/issues/653)]
+    - Addressed issues in the game forum, particularly with the game creation process, to improve user experience.
 
-- **Fix .env** [[#488](https://github.com/bounswe/bounswe2023group6/issues/488)]
-    - Resolved problems with the environment configuration file to ensure proper application setup and deployment.
+- **Implement remove post** [[#620](https://github.com/bounswe/bounswe2023group6/issues/620)]
+    - Added functionality to allow users to remove their own posts, giving them better control over their content.
 
-- **Merge Frontend** [[#486](https://github.com/bounswe/bounswe2023group6/issues/486)]
-    - Carried out an extensive merge to consolidate various frontend branches, aligning them with the current project milestone.
+- **Remove typo file** [[#619](https://github.com/bounswe/bounswe2023group6/issues/619)]
+    - Fixed a bug by removing a file with a typo that was causing issues, improving system reliability.
 
-- **Remove Sidebar from Home & Forum, Modify Post View Container** [[#452](https://github.com/bounswe/bounswe2023group6/issues/452)]
-    - Implemented UI improvements by removing the sidebar from home and forum pages for a streamlined interface and modified the post view container for better user engagement.
+- **Implement Admin Panel** [[#617](https://github.com/bounswe/bounswe2023group6/issues/617)]
+    - Implemented an administrative panel for backend management, enhancing the administrative workflow.
 
-### Reviewed 
-- **Report Button** [[#484](https://github.com/bounswe/bounswe2023group6/issues/484)]
-  - Conducted a review for the implementation of a report button, enhancing user moderation capabilities on the platform.
+- **Add rated game section to profile page** [[#560](https://github.com/bounswe/bounswe2023group6/issues/560)]
+    - Enhanced the user profile page by adding a section that displays the games they have rated.
 
-- **Improve Profile Page** [[#475](https://github.com/bounswe/bounswe2023group6/issues/475)]
-  - Provided feedback on improvements to the profile page for a more intuitive user experience.
+### Reviewed
+- **Frontend edit game implemented** [[#668](https://github.com/bounswe/bounswe2023group6/issues/668)]
+    - Completed and reviewed the implementation of game editing features on the frontend, enhancing user interaction with game details.
 
-- **Fix Styling** [[#464](https://github.com/bounswe/bounswe2023group6/issues/464)]
-  - Reviewed updates made to styling to ensure consistency and adherence to design standards across the site.
+- **Frontend enhancement/recommendation** [[#662](https://github.com/bounswe/bounswe2023group6/issues/662)]
+    - Reviewed enhancements in the frontend related to game recommendations, providing a more personalized user experience.
 
-- **Create Game Popup** [[#463](https://github.com/bounswe/bounswe2023group6/issues/463)]
-  - Evaluated the addition of a popup for game creation, focusing on user interaction and ease of use.
+- **Search implemented** [[#660](https://github.com/bounswe/bounswe2023group6/issues/660)]
+    - Finalized the implementation of search functionality, allowing users to find games and content more efficiently.
 
-- **Create Post Popup** [[#461](https://github.com/bounswe/bounswe2023group6/issues/461)]
-  - Assessed the new post popup feature to ensure it aligns with the user flow and provides a good user experience.
+- **Push based trigger and continuous deployment added** [[#607](https://github.com/bounswe/bounswe2023group6/issues/607)]
+    - Added and reviewed the integration of push-based triggers for continuous deployment, streamlining the development process.
 
-- **Frontend/Navbar** [[#409](https://github.com/bounswe/bounswe2023group6/issues/409)]
-  - Reviewed the navigation bar for the frontend to ensure optimal navigation and design cohesiveness.
-
-- **Edit Images on Homepage** [[#372](https://github.com/bounswe/bounswe2023group6/issues/372)]
-  - Provided insights and suggestions for editing homepage images to enhance visual appeal and site messaging.
-
+- **Category filter in forum page** [[#546](https://github.com/bounswe/bounswe2023group6/issues/546)]
+    - Reviewed the addition of category filters in the forum page, improving navigation and topic discovery for users.
 
 ## Additional Information
 I made the presentation for both the frontend and the mobile to the customer.
-I also occasionally helped my teammates to fix their git-related issues such as removing commits, fixing merge conflicts, and etc.
+I also occasionally helped my teammates to fix their git-related issues such as removing commits, fixing merge conflicts, and etc. Fair to say I played a crucial role for the implementation of the project (of course everyone worked hard).
