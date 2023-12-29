@@ -621,6 +621,34 @@ Mauro's aspirations within this captivating gaming realm are both diverse and dy
 13- He is redirected to homepage.
 ![image](https://github.com/bounswe/bounswe2023group6/assets/113240964/8ea24654-ac11-4f5e-b8ed-d3992ae60f0c)
 
+### Work that has been completed related to the features necessary to realize this scenario
+
+1. **User Authentication and Registration:**
+   - Implemented a secure user authentication and registration system.
+   - Created a user profile structure to store information such as user type, tags, and an "About Me" section.
+
+2. **User Profile Customization:**
+   - Enabled users to customize their profiles by specifying user type, adding tags related to their gaming preferences and providing a personalized "About Me" section.
+
+3. **Gaming Platform Interface:**
+   - Developed an intuitive gaming platform interface.
+   - Incorporated a dynamic and visually appealing layout to enhance user engagement.
+
+4. **Preconditions and Actions:**
+   - Established preconditions such as user registration, login credentials, and user status tracking.
+   - Developed actions to simulate Mauro's journey, including navigating through login, game pages, rating games, searching and joining groups, following other users, interacting with forum posts, and creating new content like Looking for Group (LFG).
+
+5. **Forum and Group Functionality:**
+   - Integrated a forum system with the ability to browse, comment, and interact with posts related to specific games (e.g., Witcher).
+   - Implemented group functionalities, allowing users to search, join, and create casual event groups.
+
+6. **Annotations and Rating System:**
+   - Added features for users to add annotations to posts, enhancing interaction and user-generated content.
+   - Integrated a rating system for games and forum posts, allowing users like Mauro to express their preferences.
+
+7. **Logout Functionality:**
+   - Implemented a secure logout functionality, ensuring that users like Mauro can easily exit their accounts.
+
 
 ### Use and Maintanence
 Our expansive project has been successfully deployed on the internet, offering universal accessibility to a diverse array of devices equipped with an internet connection and a standard web browser. Our web project, easily accessible through any web browser, provides a seamless experience to users across different devices, ensuring broad reach and convenience.
