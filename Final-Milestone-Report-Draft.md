@@ -12,7 +12,7 @@ Administrative functions, including report viewing, user banning, and approval/r
 
 In summary, the platform has laid a strong foundation for a thriving gaming community. Ongoing improvements, guided by examples such as enhanced regulatory compliance and refined search functionality, will further elevate the user experience and solidify the platform's position as a go-to destination for gamers.
 ### Summary of your project status in terms of requirements
-__________
+______________
 ### Status of all Deliverables
 
 | Name               | Status                      | Notes         |
@@ -27,7 +27,7 @@ __________
 | Project Artifacts| Completed | - |
 | Software| Completed | - |
 | Individual Milestone Reports| Completed | - |
-_____________
+______________
 ## API
 
 ### Service Endpoints Mapping
@@ -137,7 +137,7 @@ Select `raw` and `JSON` format, and enter the following JSON object:
   "tags": ["fortnite", "guide"]
 }
 ```
-___________
+______________
  
 ### Final release notes 
 ### Management 
