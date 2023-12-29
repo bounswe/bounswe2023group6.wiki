@@ -31,6 +31,46 @@ Other related codes:
 - [Report widget source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/post/report_widget.dart)
 - [Update widget source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/post/update_widget.dart)
 
+#### Games Page
+
+[Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/game_page.dart)
+
+#### Create Game Page
+
+[Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/game_page_create.dart)
+
+#### Game Page
+
+[Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/game_wiki_page.dart)
+
+#### LFGs Page
+
+[Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/lfg_page.dart)
+
+#### Create LFG Page
+
+[Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/lfg_page_create.dart)
+
+#### LFG Page
+
+[Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/group_page.dart)
+
+#### Profile Page
+
+[Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/profile_page.dart)
+
+#### Admin Panel Page
+
+[Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/admin_panel.dart)
+
+#### Game Approve Page
+
+[Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/admin/admin_game_page.dart)
+
+#### Post Reports Page
+
+[Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/admin/admin_post_page.dart)
+
 
 ### User Manuel 
 
