@@ -27,6 +27,13 @@ In summary, the platform has laid a strong foundation for a thriving gaming comm
 	- Management related significant issues:
 - **Pull Requests:** 
 
+#### [Umut Demir](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-for-451-Final-Milestone-Report-%E2%80%90-Umut-Demir)
+- **Responsibilities:** 
+- **Contributions:**
+	- Code related significant issues: 
+	- Management related significant issues:
+- **Pull Requests:** 
+
 
 ### Requirements Coverage
 | ID | Name | Backend Status | Frontend Status | Mobile Status |
