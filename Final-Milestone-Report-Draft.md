@@ -383,15 +383,15 @@ We utilize GitHub Actions for building/pushing Docker images to DockerHub and de
 
 Backend:
 In the app/backend folder, backend can be built by the following command:
-* docker build -t erkamkavak/gamelounge-backend .
+* sudo docker build -t erkamkavak/gamelounge-backend .
 
 Frontend:
 In the app/frontend folder, frontend can be built by the following command:
-* docker build -t erkamkavak/gamelounge-frontend .
+* sudo docker build -t erkamkavak/gamelounge-frontend .
 
 Annotation Backend:
 In the app/annotation-service folder, annotation backend can be built by the following command:
-* docker build -t erkamkavak/gamelounge-annotation .
+* sudo docker build -t erkamkavak/gamelounge-annotation .
 
 Builded docker images can be accessed by following DockerHub repository:
 * https://hub.docker.com/u/erkamkavak
@@ -413,6 +413,8 @@ Annotation Backend:
 Frontend:
 * sudo docker run --detach -p 3000:3000 -e REACT_APP_API_URL=https://game-lounge.com:9000 erkamkavak/gamelounge-frontend:47
 
+Pgadmin:
+* sudo docker run --name game_pgadmin -p 4000:4000 -e PGADMIN_DEFAULT_EMAIL=<pgadmin_default_email> -e PGADMIN_DEFAULT_PASSWORD=<pgadmin_default_password> -e PGADMIN_LISTEN_ADDRESS="0.0.0.0" -e PGADMIN_LISTEN_PORT="4000" -d dpage/pgadmin4
 
 Note: The server at the address 167.99.242.175(game-lounge.com) hosts the app database, the annotation database, app backend, annotation backend and frontend deployments. To operate this on your local machine, you need to change the address from 167.99.242.175 to 'localhost'.
 
