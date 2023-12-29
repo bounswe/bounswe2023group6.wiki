@@ -69,12 +69,31 @@ In summary, the platform has laid a strong foundation for a thriving gaming comm
   - `Management related significant issues:` [#493](https://github.com/bounswe/bounswe2023group6/issues/493) [#502](https://github.com/bounswe/bounswe2023group6/issues/502) [#584](https://github.com/bounswe/bounswe2023group6/issues/584) [#262](https://github.com/bounswe/bounswe2023group6/issues/262) [#607](https://github.com/bounswe/bounswe2023group6/issues/607) [#347](https://github.com/bounswe/bounswe2023group6/issues/347) [#637](https://github.com/bounswe/bounswe2023group6/issues/637) [#491](https://github.com/bounswe/bounswe2023group6/issues/491) [#687](https://github.com/bounswe/bounswe2023group6/issues/687)
 - `Pull requests:` [#467](https://github.com/bounswe/bounswe2023group6/pull/467) [#540](https://github.com/bounswe/bounswe2023group6/pull/540) [#544](https://github.com/bounswe/bounswe2023group6/pull/544) [#607](https://github.com/bounswe/bounswe2023group6/pull/607) [#637](https://github.com/bounswe/bounswe2023group6/pull/637)
 
+
 #### Hüseyin Çivi
+- `Member:` Hüseyin Çivi - Frontend Team
 - **Responsibilities:** 
+I was one of the frontend members responsible for the web part of our application. On the frontend side, I had large and small responsibilities in all aspects of the project.
 - **Contributions:**
+    - I created the homepage template. Subsequent homepage developments proceeded through this page.
+    - I created the profile page template. Subsequent profile page developments proceeded through this page.
+    - I created post create and edit components.
+    - I made all the improvements regarding the lfg page, which is one of the 3 main features of the project.
 	- Code related significant issues: 
-	- Management related significant issues:
+[#284](https://github.com/bounswe/bounswe2023group6/issues/284)
+[#358](https://github.com/bounswe/bounswe2023group6/issues/358)
+[#389](https://github.com/bounswe/bounswe2023group6/issues/389)
+[#416](https://github.com/bounswe/bounswe2023group6/issues/416)
+[#503](https://github.com/bounswe/bounswe2023group6/issues/503)
+[#554](https://github.com/bounswe/bounswe2023group6/issues/554)
+[#598](https://github.com/bounswe/bounswe2023group6/issues/598)
+[#599](https://github.com/bounswe/bounswe2023group6/issues/599)
+[#640](https://github.com/bounswe/bounswe2023group6/issues/640)
+[#650](https://github.com/bounswe/bounswe2023group6/issues/650)
+
 - **Pull Requests:** 
+[#384](https://github.com/bounswe/bounswe2023group6/pull/384) [#397](https://github.com/bounswe/bounswe2023group6/pull/397) [#477](https://github.com/bounswe/bounswe2023group6/pull/477) [#484](https://github.com/bounswe/bounswe2023group6/pull/484) [#539](https://github.com/bounswe/bounswe2023group6/pull/539) [#564](https://github.com/bounswe/bounswe2023group6/pull/564) [#570](https://github.com/bounswe/bounswe2023group6/pull/570) [#578](https://github.com/bounswe/bounswe2023group6/pull/578) [#583](https://github.com/bounswe/bounswe2023group6/pull/583) [#634](https://github.com/bounswe/bounswe2023group6/pull/634) [#641](https://github.com/bounswe/bounswe2023group6/pull/641) [#646](https://github.com/bounswe/bounswe2023group6/pull/646) [#651](https://github.com/bounswe/bounswe2023group6/pull/651) [#669](https://github.com/bounswe/bounswe2023group6/pull/669)
+
 
 ### Requirements Coverage
 | ID | Name | Backend Status | Mobile Status | Frontend Status |
