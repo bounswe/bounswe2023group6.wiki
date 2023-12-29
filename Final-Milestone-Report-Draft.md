@@ -317,14 +317,24 @@ To run a Flutter project and test it using an emulator, follow these steps:
 #### Web
 
 ### Software Requirements Specification (SRS) 
-Requirements sayfası buraya konulacak(link de eklenebilir). 
-#### Glossary
-#### Requirements
+- [Click to go to related wiki page.](https://github.com/bounswe/bounswe2023group6/wiki/Requirements) 
 
 ### Software design documents (using UML) 
-Uml diagramları buraya konulacak(yine aynı şekilde link de eklenebilir)
+* [Use Case Diagram](https://github.com/bounswe/bounswe2023group6/wiki/Use-Case-Diagrams)
+* [Class Diagram](https://github.com/bounswe/bounswe2023group6/wiki/Class-Diagrams)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2023group6/wiki/Sequence-Diagrams)
 ### User scenarios and mockups
-Scenario ve mockuplar buraya konulacak(yine aynı şekilde link de eklenebilir)
+* Scenarios
+   - [Create Game Mobile](https://github.com/bounswe/bounswe2023group6/wiki/Scenario-about-Creating-Game-on-Mobile)
+   - [Create Game Web](https://github.com/bounswe/bounswe2023group6/wiki/Create-Game-Scenario)
+   - [Create Post Mobile](https://github.com/bounswe/bounswe2023group6/wiki/Create-Forum-Post-Scenario)
+   - [Join Group Web](https://github.com/bounswe/bounswe2023group6/wiki/Scenario-About-Joining-a-Group)
+* Mockups
+   - [Web Mockups](https://github.com/bounswe/bounswe2023group6/wiki/Web-Mockups)
+   - [Mobile Mockups](https://github.com/bounswe/bounswe2023group6/wiki/Mobile-Mockups)
+
+
+
 ### Research 
 ### Project plan 
 ### Unit tests reports
