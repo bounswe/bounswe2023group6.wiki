@@ -271,7 +271,7 @@ I was one of the frontend members responsible for the web part of our applicatio
 - `Unit Tests:` [676](https://github.com/bounswe/bounswe2023group6/pull/676) [478](https://github.com/bounswe/bounswe2023group6/pull/478)
 
 #### Beyzanur Bektan
-- `Member:` Beyzanur Bektan - Frontend Team
+- `Member:` Beyzanur Bektan - 2019400174 - Group 6 - Frontend Team
 - `Responsibilities:` 
 As a member of frontend team, I was responsible from implementing pages with proper styling and connecting them with backend services, serving a good user experience. 
 - `Contributions:`
