@@ -1,6 +1,8 @@
-**Member:** Beyzanur Bektan
+**Member:** Beyzanur Bektan - Group 6 - Frontend Team
 
-**Responsibilities:** During our project development, my key responsibility was contributing to the frontend part of the project. I attended all lab sessions during semester and played role in weekly plannings. As a fresh frontend developer, I quickly learned the concepts and adapted to my team to work collaboratively. I was also responsible from deciding general design and styling of the UI of our site. I contributed to almost every page of the website, but was responsible especially from forum page, game forum and profile page.
+**Responsibilities:** 
+
+During our project development, my key responsibility was contributing to the frontend part of the project. I attended all lab sessions during semester and played role in weekly plannings. As a fresh frontend developer, I quickly learned the concepts and adapted to my team to work collaboratively. I was also responsible from deciding general design and styling of the UI of our site. I contributed to almost every page of the website, but was responsible especially from forum page, game forum and profile page. Also I reviewed work done by my teammates carefully providing important feedback for their further developments.
 
 **Main Contributions:**
 * Implemented forum page with category/tag filtering mechanism
