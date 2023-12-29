@@ -1,8 +1,4 @@
 ## Group Milestone Report
-
-### 5 minutes video of the system
-You can reach video from this [link](https://youtu.be/wdKH5d7lddA). 
-
 ### Executive summary 
 The gaming platform has successfully implemented key features such as user registration, authentication, and profile management, allowing users to personalize their experience with profile pictures and about sections. For instance, users can seamlessly navigate through their own and others' profiles, fostering a sense of community within the platform.
 
@@ -1089,7 +1085,7 @@ build\app\outputs\flutter-apk\app-release.apk
 - [Halis Ayberk Erdem]
 - [Hüseyin Çivi](https://github.com/bounswe/bounswe2023group6/wiki/CMPE-451-%E2%80%90-Final-Individual-Contribution-Report-%E2%80%90-Hüseyin-Çivi)
 - [Ömer Huzeyfe Bahadıroğlu](https://github.com/bounswe/bounswe2023group6/wiki/CMPE-451-%E2%80%90-Final-Individual-Contribution-Report-%E2%80%90-%C3%96mer-Huzeyfe-Bahad%C4%B1ro%C4%9Flu)
-- [Ömer Talip Akalın]
+- [Ömer Talip Akalın](https://github.com/bounswe/bounswe2023group6/wiki/Individual-Contribution-Report-3-%7C-Omer-Talip-Akalin-%7C-CMPE451)
 - [Süleyman Melih Portakal]
 - [Umut Demir]
 - [Muhammet Mustafa Küçük]
