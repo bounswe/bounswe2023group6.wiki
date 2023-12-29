@@ -40,6 +40,20 @@ In summary, the platform has laid a strong foundation for a thriving gaming comm
 	- Management related significant issues:
 - **Pull Requests:** 
 
+#### Umut Demir
+- **Responsibilities:**
+  - Active participation in the development of the mobile side of the project.
+  - Key role in strategizing and planning weekly tasks during collaborative lab sessions.
+  - Provision of valuable insights as an experienced software developer for planning and implementing requirements, pages, services, etc.
+  - Execution of assigned tasks and implementation of necessary components for the mobile application.
+  - Conducting comprehensive task reviews to identify and address potential issues.
+
+- **Contributions to the Project:**
+  - Addressed code-related significant issues, including adding tag options, creating multiple-choice options, and updating pages and services for LFG and games.
+  - Worked on software-related significant issues, such as adding a guest user option and refactoring the model class for groups.
+  - Created and reviewed pull requests, implementing and updating various features in the mobile application.
+  - Contributed to the project's progress by actively participating in planning, implementation, and code reviews, ensuring the robustness and quality of the mobile application.
+
 
 ### Requirements Coverage
 | ID | Name | Backend Status | Frontend Status | Mobile Status |
