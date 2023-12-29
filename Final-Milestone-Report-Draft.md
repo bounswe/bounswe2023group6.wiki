@@ -69,6 +69,13 @@ In summary, the platform has laid a strong foundation for a thriving gaming comm
   - `Management related significant issues:` [#493](https://github.com/bounswe/bounswe2023group6/issues/493) [#502](https://github.com/bounswe/bounswe2023group6/issues/502) [#584](https://github.com/bounswe/bounswe2023group6/issues/584) [#262](https://github.com/bounswe/bounswe2023group6/issues/262) [#607](https://github.com/bounswe/bounswe2023group6/issues/607) [#347](https://github.com/bounswe/bounswe2023group6/issues/347) [#637](https://github.com/bounswe/bounswe2023group6/issues/637) [#491](https://github.com/bounswe/bounswe2023group6/issues/491) [#687](https://github.com/bounswe/bounswe2023group6/issues/687)
 - `Pull requests:` [#467](https://github.com/bounswe/bounswe2023group6/pull/467) [#540](https://github.com/bounswe/bounswe2023group6/pull/540) [#544](https://github.com/bounswe/bounswe2023group6/pull/544) [#607](https://github.com/bounswe/bounswe2023group6/pull/607) [#637](https://github.com/bounswe/bounswe2023group6/pull/637)
 
+#### Hüseyin Çivi
+- **Responsibilities:** 
+- **Contributions:**
+	- Code related significant issues: 
+	- Management related significant issues:
+- **Pull Requests:** 
+
 ### Requirements Coverage
 | ID | Name | Backend Status | Frontend Status | Mobile Status |
 | -- | ---- | -------------- | --------------- | ------------- |
