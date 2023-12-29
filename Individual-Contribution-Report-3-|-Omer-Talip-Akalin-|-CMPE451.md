@@ -78,6 +78,9 @@ In this context, I've worked on various tasks ranging from managing different te
 - **Category filter in forum page** [[#546](https://github.com/bounswe/bounswe2023group6/issues/546)]
     - Reviewed the addition of category filters in the forum page, improving navigation and topic discovery for users.
 
+## Unit Tests
+- None at the frontend.
+
 ## Additional Information
 I made the presentation for both the frontend and the mobile to the customer.
 I also occasionally helped my teammates to fix their git-related issues such as removing commits, fixing merge conflicts, and etc. Fair to say I played a crucial role for the implementation of the project (of course everyone worked hard).
