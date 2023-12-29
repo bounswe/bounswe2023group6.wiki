@@ -4,6 +4,9 @@
 
 In addition to planning, I took on the responsibility of executing my assigned tasks and implementing the necessary components for the mobile application. During this process, I conducted comprehensive task reviews, thoroughly examining each aspect to identify and address any potential issues. By doing so, I aimed to ensure the robustness and quality of the implemented features, contributing significantly to the overall progress of the project.
 
+**Main Contributions:**
+My contributions to the project until the Customer Milestone Presentation can be categorized as follows. I have chosen the most significant issues. Our task is looks similar to these tasks. I use my knowledge that i learned while handling these issues:
+
 
 **Code-related significant issues:**
 - [Mobile] Multiple choice option for create game. [#592](https://github.com/bounswe/bounswe2023group6/issues/592)
