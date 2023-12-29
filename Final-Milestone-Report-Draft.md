@@ -1,4 +1,8 @@
 ## Group Milestone Report
+
+### 5 minutes video of the system
+You can reach video from this [link](https://youtu.be/wdKH5d7lddA). 
+
 ### Executive summary 
 The gaming platform has successfully implemented key features such as user registration, authentication, and profile management, allowing users to personalize their experience with profile pictures and about sections. For instance, users can seamlessly navigate through their own and others' profiles, fostering a sense of community within the platform.
 
