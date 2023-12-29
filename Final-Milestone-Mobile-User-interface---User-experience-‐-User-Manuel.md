@@ -97,12 +97,21 @@ Other related codes:
 ### User Manuel 
 
 #### Signing In
-Password must have at least 8 characters. 
-Password should contain at least one upper case. 
-Password should contain at least one digit. 
-Password must be confirmed. 
+
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/95e1704b-2068-4998-be53-375f157314b7" width="360" >
+
+- 1 -> Username must be not selected. 
+- 2 -> Email must be valid address. 
+- 3 -> Password must have at least 8 characters. Password should contain at least one upper case. Password should contain at least one digit.  
+- 4 -> Confirm password must match with password.
+- 5 -> Click to submit register form.
 
 #### Login
+
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/b542105d-a3c5-4583-b986-3c70523356a8" width="360" >
+
+- Credentials must be true.
+- Click submit to login.
 
 #### Home Page
 ![image](https://github.com/bounswe/bounswe2023group6/assets/70749779/8d7ad3cc-9177-4b27-aaed-85b758b1289f)
@@ -233,5 +242,29 @@ Password must be confirmed.
 - 7 -> Related Lfg: See lfgs connected to this game. Redirects to post page on click.
 
 #### Admin Page
+
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/4fb2a990-a2c0-4d5e-a00c-b1217ac81ca1" width="360" >
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/60455103-b84e-4d9f-a7f9-b39e68f63fc5" width="360" >
+
+- 1 -> Drawer: Click admin panel on the drawer after logged as admin
+- 2 -> Game Card: Title and image of game shown. Redirects to Game page on click.
+- 3 -> Reports Tab: Reports to post shown in this tab.
+
+### Admin Game Page
+
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/af3b6000-eec6-40e2-9b12-7b5f68f11ac2" width="360" >
+
+- 1 -> Information: Created game information 
+- 2 -> Approve Button: Click to approve creation of game.
+- 3 -> Reject Button: Click to reject creation of game.
+
+### Admin Post Page
+
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/708f6800-8391-46e5-9ac7-fd83fc03a71e" width="360" >
+
+- 1 -> Report Message and Post Information 
+- 2 -> Cancel Button: Click to cancel report.
+- 3 -> Delete Button: Click to delete reported post.
+- 4 -> Ban User Button: Click to ban owner user of reported post.
 
 #### Annotations
