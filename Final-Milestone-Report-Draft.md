@@ -317,7 +317,7 @@ To run a Flutter project and test it using an emulator, follow these steps:
 #### Web
 
 ### Software Requirements Specification (SRS) 
-- [Click to go to related wiki page.](https://github.com/bounswe/bounswe2023group6/wiki/Requirements) 
+- [Link to the SRS wiki page](https://github.com/bounswe/bounswe2023group6/wiki/Requirements) 
 
 ### Software design documents (using UML) 
 * [Use Case Diagram](https://github.com/bounswe/bounswe2023group6/wiki/Use-Case-Diagrams)
@@ -333,9 +333,8 @@ To run a Flutter project and test it using an emulator, follow these steps:
    - [Web Mockups](https://github.com/bounswe/bounswe2023group6/wiki/Web-Mockups)
    - [Mobile Mockups](https://github.com/bounswe/bounswe2023group6/wiki/Mobile-Mockups)
 
-
-
 ### Research 
+- [Link to the all research issues](https://github.com/bounswe/bounswe2023group6/issues?q=is%3Aissue+research+is%3Aclosed)
 ### Project plan 
 ### Unit tests reports
 
