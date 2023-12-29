@@ -12,7 +12,7 @@
 
 
 #### Forum Page
-![image](https://github.com/bounswe/bounswe2023group6/assets/70749779/b602db8f-9518-4537-b15c-544c4e3ddcba)
+![image](https://github.com/bounswe/bounswe2023group6/assets/70749779/b602db8f-9518-4537-b15c-544c4e3ddcba )
 
 [Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/forum_page.dart)
 
@@ -33,37 +33,57 @@ Other related codes:
 
 #### Games Page
 
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/a7d79c87-d064-43fa-be2d-bb348e018666" width="360" >
+
 [Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/game_page.dart)
 
 #### Create Game Page
+
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/8e4c7379-8083-4232-b4e1-cd8881371492" width="360" >
 
 [Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/game_page_create.dart)
 
 #### Game Page
 
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/09350588-cb1a-46eb-a6e3-88568927fe54" width="360" >
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/22926c15-eff7-4e09-9da1-8fbb804a66b6" width="360" >
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/f471f1a8-11bb-4a14-8473-4935af868fb8" width="360" >
+
 [Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/game_wiki_page.dart)
 
 #### LFGs Page
 
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/bc922253-06a8-403c-817a-2a1944963619" width="360" >
+
 [Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/lfg_page.dart)
 
-#### Create LFG Page
+#### Create/Update LFG Page
+
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/d2cf778e-55f5-4ef2-a7e7-b048fa11f028" width="360" >
 
 [Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/lfg_page_create.dart)
 
 #### LFG Page
 
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/8123ba49-a117-42f8-bfde-0a420869786b" width="360" >
+
 [Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/group_page.dart)
 
 #### Profile Page
+
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/96771bc3-8940-4d72-a76a-71ec02177244" width="360" >
 
 [Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/profile_page.dart)
 
 #### Admin Panel Page
 
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/30e0bac9-9650-4887-964d-10be23354eb0" width="360" >
+
 [Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/admin_panel.dart)
 
 #### Game Approve Page
+
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/c46fe213-4cc3-4230-a185-ed4038e9e3ec" width="360" >
 
 [Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/admin/admin_game_page.dart)
 
