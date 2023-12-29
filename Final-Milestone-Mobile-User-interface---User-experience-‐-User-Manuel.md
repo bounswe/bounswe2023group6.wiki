@@ -59,7 +59,7 @@ Other related codes:
 
 #### Create/Update LFG Page
 
-<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/d2cf778e-55f5-4ef2-a7e7-b048fa11f028" width="360" >
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/ad9da35e-996c-4a21-ab71-67f120db0267" width="360" >
 
 [Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/lfg_page_create.dart)
 
@@ -88,6 +88,8 @@ Other related codes:
 [Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/admin/admin_game_page.dart)
 
 #### Post Reports Page
+
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/bc0c3970-0216-4952-ac77-38667110c16b" width="360" >
 
 [Source code](https://github.com/bounswe/bounswe2023group6/blob/develop/app/mobile/lib/presentation/pages/admin/admin_post_page.dart)
 
