@@ -266,6 +266,29 @@ I was one of the frontend members responsible for the web part of our applicatio
 - `Pull requests:` [649](https://github.com/bounswe/bounswe2023group6/pull/649) [676](https://github.com/bounswe/bounswe2023group6/pull/676) 
 - `Unit Tests:` [676](https://github.com/bounswe/bounswe2023group6/pull/676) [478](https://github.com/bounswe/bounswe2023group6/pull/478)
 
+#### Beyzanur Bektan
+- `Member:` Beyzanur Bektan - Frontend Team
+- `Responsibilities:` 
+As a member of frontend team, I was responsible from implementing pages with proper styling and connecting them with backend services, serving a good user experience. 
+- `Contributions:`
+    - Created the forum page and added post filtering section.
+    - Created the detailed post page.
+    - Created all games page with game images and titles.
+    - Created detailed game page.
+    - Implemented other user's profile page with follow/unfollow functions.
+    - Added liked posts/comments, created posts to the profile page.
+	- `Code related significant issues:`
+[#390](https://github.com/bounswe/bounswe2023group6/issues/390)
+[#468](https://github.com/bounswe/bounswe2023group6/issues/468)
+[#515](https://github.com/bounswe/bounswe2023group6/issues/515)
+[#574](https://github.com/bounswe/bounswe2023group6/issues/574)
+[#628](https://github.com/bounswe/bounswe2023group6/issues/628)
+[#629](https://github.com/bounswe/bounswe2023group6/issues/629)
+[#654](https://github.com/bounswe/bounswe2023group6/issues/654)
+
+- `Pull requests:`
+[#378](https://github.com/bounswe/bounswe2023group6/pull/378) [#410](https://github.com/bounswe/bounswe2023group6/pull/410) [#475](https://github.com/bounswe/bounswe2023group6/pull/475) [#546](https://github.com/bounswe/bounswe2023group6/pull/546) [#571](https://github.com/bounswe/bounswe2023group6/pull/571) [#582](https://github.com/bounswe/bounswe2023group6/pull/582) [#648](https://github.com/bounswe/bounswe2023group6/pull/648) [#653](https://github.com/bounswe/bounswe2023group6/pull/653) [#671](https://github.com/bounswe/bounswe2023group6/pull/671)
+
 
 ### Requirements Coverage
 | ID | Name | Backend Status | Mobile Status | Frontend Status |
