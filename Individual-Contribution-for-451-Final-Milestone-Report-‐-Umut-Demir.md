@@ -6,17 +6,18 @@ In addition to planning, I took on the responsibility of executing my assigned t
 
 
 **Code-related significant issues:**
-- [Mobile] Update Navigation Bar  [#374](https://github.com/bounswe/bounswe2023group6/issues/374)
-- [Mobile] Update Wiki Page [#377](https://github.com/bounswe/bounswe2023group6/issues/377)
-- [Mobile] Update Game List Page [#427](https://github.com/bounswe/bounswe2023group6/issues/427)
-- [Mobile] Update homepage [#375](https://github.com/bounswe/bounswe2023group6/issues/375)
-- [Mobile] Create/Update GamePage [#386](https://github.com/bounswe/bounswe2023group6/issues/386)
-- [Mobile] Implement create/update gamepage service [#426](https://github.com/bounswe/bounswe2023group6/issues/426)
+- [Mobile] Add tag option to lfg  [#594](https://github.com/bounswe/bounswe2023group6/issues/594)
+- [Mobile] Multiple choice option for create game. [#592](https://github.com/bounswe/bounswe2023group6/issues/592)
+- [Mobile] Update Page for LFG [#552](https://github.com/bounswe/bounswe2023group6/issues/552)
+- [Mobile] Update Service for LFG [#549](https://github.com/bounswe/bounswe2023group6/issues/549)
+- [Mobile] Create Service for LFG [#548](https://github.com/bounswe/bounswe2023group6/issues/548)
+- [Mobile] Game Update Page [#525](https://github.com/bounswe/bounswe2023group6/issues/525)
+- [Mobile] LFG List/Create Page [#518](https://github.com/bounswe/bounswe2023group6/issues/518
 
 
 **Software-related significant issues:**
-- [Mobile] Folder nanimg [#376](https://github.com/bounswe/bounswe2023group6/issues/376)
-- [Mobile] Update game model class [#462](https://github.com/bounswe/bounswe2023group6/issues/462)
+- [Mobile] Add Guest User Option [#587](https://github.com/bounswe/bounswe2023group6/issues/587)
+- [Mobile] Refactor Model Class for Groups [#547](https://github.com/bounswe/bounswe2023group6/issues/547)
 
 
 **Pull requests:**
