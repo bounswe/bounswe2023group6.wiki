@@ -199,6 +199,7 @@ Password must be confirmed.
 
 #### Lfg Page
 <img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/27b14ec6-a364-4b3e-94f2-bd274b7d1f0b" width="360" >
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/bdae8d24-1531-41ce-90ec-2c0cc8f9063a" width="360" >
 
 - 1 -> Lfg Information: See title, description, platform, language, Mic/Cam requirement, group size, game, tags, post owner and creation date
 - 2 -> Join/Leave button: Join/leave group
@@ -207,17 +208,29 @@ Password must be confirmed.
 - 5 -> Update Lfg: Update Lfg information. If you are not owner of post it doesn't let you update 
 
 #### Game List Page
-- Game card
-- Create button
-- Change View button
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/ab023e9d-57bb-4667-a09e-b7833208bfc3" width="360" >
+
+- 1 -> Game Card: Title and image of game shown. Redirects to Game page on click. 
+- 2 -> Change View Button: Change grid view of page.    
+- 3 -> Create Game Button: Redirects to Create Game page on click. If user is guest redirect to Login page on click 
 
 #### Create game page
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/10cb4312-f158-4290-9514-8b75edab0423" width="360" >
+
+- 1 -> Game Information: Fill title, description, genre, platforms, player number, release year, universe, mechanic and playtime information to create game.
+- 2 -> Choose Image: Choose image for game from image picker.
+- Create Button: Click to create game. Admin must approve after creation.
 
 #### Game page
-- Informations
-- Characters(adding new character)
-- Similar games(based on the fields of the game)
-- Related posts and related lfgs(posts and lfgs connected to this game) 
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/123f181d-f550-474e-9ed8-02de32da885b" width="360" >
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/df559ba3-3119-42db-be30-b896b6dc2a58" width="360" >
+
+- 1 -> Rating: Rate game. Rating will be updated after reopening page
+- 2-3 -> Information: Information about game
+- 4 -> Character: See characters of the game. Click plus button to create character
+- 5 -> Similar games: See similar games of this game. Click to redirect similar game's page
+- 6 -> Related Post: See posts connected to this game. Redirects to post page on click.
+- 7 -> Related Lfg: See lfgs connected to this game. Redirects to post page on click.
 
 #### Admin Page
 
