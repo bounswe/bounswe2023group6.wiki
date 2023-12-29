@@ -227,6 +227,21 @@ As a member of frontend team, I was responsible from implementing pages with pro
     - Key contributions include feature implementations and frontend enhancements, improving the overall user experience.
     - Pull Requests: [#490](https://github.com/bounswe/bounswe2023group6/pull/490), [#489](https://github.com/bounswe/bounswe2023group6/pull/489), [#488](https://github.com/bounswe/bounswe2023group6/pull/488), [#486](https://github.com/bounswe/bounswe2023group6/pull/486), [#452](https://github.com/bounswe/bounswe2023group6/pull/452), [#673](https://github.com/bounswe/bounswe2023group6/pull/673), [#653](https://github.com/bounswe/bounswe2023group6/pull/653), [#620](https://github.com/bounswe/bounswe2023group6/pull/620), [#619](https://github.com/bounswe/bounswe2023group6/pull/619), [#617](https://github.com/bounswe/bounswe2023group6/pull/617), [#560](https://github.com/bounswe/bounswe2023group6/pull/560).
 
+#### Halis Ayberk Erdem
+- `Member:` Halis Ayberk Erdem - 2019400099 - Group 6 - Frontend Team
+- `Responsibilities:` I worked on many parts of the web app. I developed game page related parts, navigation bar and I have made guest restriction additions to other pages such as  home page and forum page. I have also been actively working on the improvement of the styling. 
+- `Main contributions:`
+    - Created the game page then Beyza make styling changes.
+    - Connected the game page to backend.
+    - Created edit game page.
+    - Created navbar.
+    - I implemented the searchbar.
+    - I implemented the guest restrictions to web page.
+    - `Code related significant issues:` [684](https://github.com/bounswe/bounswe2023group6/issues/684) [683](https://github.com/bounswe/bounswe2023group6/issues/683) [586](https://github.com/bounswe/bounswe2023group6/issues/586) [543](https://github.com/bounswe/bounswe2023group6/issues/543) [514](https://github.com/bounswe/bounswe2023group6/issues/514) [512](https://github.com/bounswe/bounswe2023group6/issues/512) 
+    - `Management related significant issues:`
+[585](https://github.com/bounswe/bounswe2023group6/issues/585)
+
+- `Pull requests:` [685](https://github.com/bounswe/bounswe2023group6/pull/685) [682](https://github.com/bounswe/bounswe2023group6/pull/682) [668](https://github.com/bounswe/bounswe2023group6/pull/668) [662](https://github.com/bounswe/bounswe2023group6/pull/662) [660](https://github.com/bounswe/bounswe2023group6/pull/660) [601](https://github.com/bounswe/bounswe2023group6/pull/601) [542](https://github.com/bounswe/bounswe2023group6/pull/542) 
 
 ### Requirements Coverage
 | ID | Name | Backend Status | Mobile Status | Frontend Status |
