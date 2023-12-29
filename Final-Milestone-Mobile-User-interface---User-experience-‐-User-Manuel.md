@@ -163,16 +163,31 @@ Password must be confirmed.
 
 
 #### Profile Page(own profile)
-- Change image, visibility, information, about me; add tags
-- Created posts, liked posts
+
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/92db3853-c2ee-4dc5-b729-fa0dff1ad5b0" width="360" >
+
+- 1 -> Profile Image: Change profil image 
+- 2 -> Visibility: Change visibility of profile page.    
+- 3 -> Change Profile Information: Change Title and Company. 
+- 4 -> Add Tags: Add tags to profile page. 
+- 5 -> About Me: Edit your profile description. 
+- 6 -> Created Post: Created posts by user shown. Redirects to post page on click.
+- 7 -> Liked Post: Liked posts by user shown. Redirects to post page on click.
+- Games: Games rated 4 or above by user shown. Redirects to game page on click.
 
 #### Profile Page(other's profile)
-- Follow
+
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/a8bae2d0-4c21-446e-94c6-c63221496ffc" width="360" >
+
+- 1 -> Follow/Unfollow: Follow/unfollow user 
 
 #### Lfg List Page
-- Lfg Card
-- Create button
-- Change view button
+
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/1ce9ec7c-8575-4cd5-8acd-5f8447e5741f" width="360" >
+
+- 1 -> Lfg Card: Title of lfg shown. Redirects to Lfg page on click. 
+- 2 -> Change View Button: Change grid view of page.    
+- 3 -> Create Lfg Button: Redirects to Create Lfg page on click. If user is guest redirect to Login page on click 
 
 #### Create Lfg
 - Informations
