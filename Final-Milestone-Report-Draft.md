@@ -358,7 +358,7 @@ The project currently deployed on https://game-lounge.com.
 * Pgadmin: https://game-lounge.com:5000 --> http://167.99.242.175:4000/
 
 
-## 3.1 Docker Building
+### 3.1 Docker Building
 
 We utilize GitHub Actions for building/pushing Docker images to DockerHub and deploying to remote server via ssh connection. To view the specific Docker build commands, you can explore the .github/workflows directory.
 
@@ -377,7 +377,7 @@ In the app/annotation-service folder, annotation backend can be built by the fol
 Builded docker images can be accessed by following DockerHub repository:
 * https://hub.docker.com/u/erkamkavak
 
-## 3.2 Docker Deployment
+### 3.2 Docker Deployment
 
 Database(Postgresql):
 * sudo docker run --detach -p 5432:5432 -e POSTGRES_USER="postgres" -e POSTGRES_PASSWORD=<postgres_password> -e POSTGRES_DB="postgres" postgres
@@ -399,7 +399,7 @@ Note: The server at the address 167.99.242.175(game-lounge.com) hosts the app da
 
 Additional Note: The deployment of the databases, backends, and frontend should follow a sequential order. The frontend requires the backend for its initial setup, just as the backend depends on the database for its initial configuration.
 
-## 3.3 Mobile Application
+### 3.3 Mobile Application
 
 In the app/mobile folder, application can be run via:
 
