@@ -31,11 +31,12 @@ In addition to planning, I took on the responsibility of executing my assigned t
 - (Created) Update page implemented. [#535](https://github.com/bounswe/bounswe2023group6/pull/535)
 - (Created) LFG Pages are done. [#533](https://github.com/bounswe/bounswe2023group6/pull/533)
 
-- (Reviewed) [Mobile] opening page implemented, reset app implemented [#466](https://github.com/bounswe/bounswe2023group6/pull/466)
-- (Reviewed) [Mobile] update homepage design [#472](https://github.com/bounswe/bounswe2023group6/pull/472)
-- (Reviewed) [Mobile] user image null fix [#382](https://github.com/bounswe/bounswe2023group6/pull/382)
-- (Reviewed) [Mobile] initial game service [#455](https://github.com/bounswe/bounswe2023group6/pull/455)
-- (Reviewed) [Mobile] profile page initial complete implementation [#455](https://github.com/bounswe/bounswe2023group6/pull/373)
-- (Reviewed) [Mobile] Register page improved [#379](https://github.com/bounswe/bounswe2023group6/pull/379)
+- (Reviewed) [[Mobile] Recommendation implementation [#670](https://github.com/bounswe/bounswe2023group6/pull/670)
+- (Reviewed) [Mobile] Forum page filter posts [#665](https://github.com/bounswe/bounswe2023group6/pull/665)
+- (Reviewed) [Mobile] annotation backend complete connections [#661](https://github.com/bounswe/bounswe2023group6/pull/661)
+- (Reviewed) [Mobile] Lfg comment section [#618](https://github.com/bounswe/bounswe2023group6/pull/618)
+- (Reviewed) [Mobile] Profile page missing fields and backend connection [#609](https://github.com/bounswe/bounswe2023group6/pull/609)
+- (Reviewed) [Mobile] profile page update & follow feature [#534](https://github.com/bounswe/bounswe2023group6/pull/534)
+- (Reviewed) [Mobile] post page date tags categories [#532](https://github.com/bounswe/bounswe2023group6/pull/532)
 
 
