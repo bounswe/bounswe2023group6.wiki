@@ -30,7 +30,7 @@
 * (Created) Create Forum Page [#410](https://github.com/bounswe/bounswe2023group6/pull/410)
 * (Created) Fix Styling [#464](https://github.com/bounswe/bounswe2023group6/pull/464)
 * (Created) Improve Profile Page [#475](https://github.com/bounswe/bounswe2023group6/pull/475)
-* (Created) Filtering on Forum Page [#546](https://github.com/bounswe/bounswe2023group6/pull/546) [#571](https://github.com/bounswe/bounswe2023group6/pull/571)
+* (Created) Filtering on Forum Page [#546](https://github.com/bounswe/bounswe2023group6/pull/546), [#571](https://github.com/bounswe/bounswe2023group6/pull/571)
 * (Created) Fix Forum Post Operations [#582](https://github.com/bounswe/bounswe2023group6/pull/582)
 * (Created) Other Users' Profile [#648](https://github.com/bounswe/bounswe2023group6/pull/648)
 * (Created) Improve Game Forum [#653](https://github.com/bounswe/bounswe2023group6/pull/653) _Not: This PR contains both my and Ömer Talip Akalın's work_
@@ -38,10 +38,9 @@
 
 ***
 
-* (Reviewed) Profile Page Initialized [#671](https://github.com/bounswe/bounswe2023group6/pull/671)
+* (Reviewed) Profile Page Initialized [#384](https://github.com/bounswe/bounswe2023group6/pull/384)
 * (Reviewed) Game Part Added to Homepage [#477](https://github.com/bounswe/bounswe2023group6/pull/477)
 * (Reviewed) Edit Profile Page [#570](https://github.com/bounswe/bounswe2023group6/pull/570)
-* (Reviewed) Profile Page Initialized [#671](https://github.com/bounswe/bounswe2023group6/pull/671)
 * (Reviewed) Missing Parts Added [#578](https://github.com/bounswe/bounswe2023group6/pull/578)
 * (Reviewed) Implement LFG Page [#583](https://github.com/bounswe/bounswe2023group6/pull/583)
 * (Reviewed) Implement Admin Panel [#617](https://github.com/bounswe/bounswe2023group6/pull/617)
