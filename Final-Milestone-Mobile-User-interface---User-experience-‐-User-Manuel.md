@@ -192,10 +192,19 @@ Password must be confirmed.
 - 3 -> Create Lfg Button: Redirects to Create Lfg page on click. If user is guest redirect to Login page on click 
 
 #### Create Lfg
-- Informations
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/c4021391-531d-456d-ba67-677b086e17f8" width="360" >
+
+- 1 -> Lfg Information: Fill title, description, platform, language, Mic/Cam requirement, group size, game and tags(optional) information to create lfg.
+- 2 -> Create Button: Click to create lfg. To see the lfg after creating click on logo on appbar.
 
 #### Lfg Page
-- See Informations, see members - capacity, join-leave button
+<img src="https://github.com/bounswe/bounswe2023group6/assets/56885279/27b14ec6-a364-4b3e-94f2-bd274b7d1f0b" width="360" >
+
+- 1 -> Lfg Information: See title, description, platform, language, Mic/Cam requirement, group size, game, tags, post owner and creation date
+- 2 -> Join/Leave button: Join/leave group
+- 3 -> Members button: Members of group shown
+- 4 -> Comment: Comment to Lfg post
+- 5 -> Update Lfg: Update Lfg information. If you are not owner of post it doesn't let you update 
 
 #### Game List Page
 - Game card
