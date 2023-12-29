@@ -57,7 +57,17 @@ In summary, the platform has laid a strong foundation for a thriving gaming comm
   - `Management related significant issues:` [#587](https://github.com/bounswe/bounswe2023group6/issues/587) [#547](https://github.com/bounswe/bounswe2023group6/issues/547)
 - `Pull requests:` [#678](https://github.com/bounswe/bounswe2023group6/pull/678) [#666](https://github.com/bounswe/bounswe2023group6/pull/666) [#658](https://github.com/bounswe/bounswe2023group6/pull/658) [#656](https://github.com/bounswe/bounswe2023group6/pull/656) [#647](https://github.com/bounswe/bounswe2023group6/pull/647) [#632](https://github.com/bounswe/bounswe2023group6/pull/632) [#576](https://github.com/bounswe/bounswe2023group6/pull/576) [#535](https://github.com/bounswe/bounswe2023group6/pull/535) [#533](https://github.com/bounswe/bounswe2023group6/pull/533)
 
-
+#### Muhammet Mustafa Küçük
+- `Member:` Muhammet Mustafa Küçük - 2016400111 - Group 6 - Mobile Team/CICD
+- `Responsibilities:` I was responsible for managing the entire CI/CD pipeline, dockerization, and server configurations. Additionally, as a member of the mobile team, I contributed by implementing new features and addressing minor bugs.
+- `Main contributions:` 
+  - I have implemented github actions to automate the deployment of docker images to a remote server.
+  - I have configured the ssl certification and nginx reverse proxy.
+  - I have dockerized the annotation backend service and configured the database.
+  - I have helped mobile team with sorting/filtering features of forms and posts.
+  - `Code related significant issues:` [#509](https://github.com/bounswe/bounswe2023group6/issues/509) [#540](https://github.com/bounswe/bounswe2023group6/issues/540) [#544](https://github.com/bounswe/bounswe2023group6/issues/544) [#550](https://github.com/bounswe/bounswe2023group6/issues/550) [#553](https://github.com/bounswe/bounswe2023group6/issues/553) [#644](https://github.com/bounswe/bounswe2023group6/issues/644)
+  - `Management related significant issues:` [#240](https://github.com/bounswe/bounswe2023group6/issues/240) [#493](https://github.com/bounswe/bounswe2023group6/issues/493) [#502](https://github.com/bounswe/bounswe2023group6/issues/502) [#584](https://github.com/bounswe/bounswe2023group6/issues/584) [#262](https://github.com/bounswe/bounswe2023group6/issues/262) [#607](https://github.com/bounswe/bounswe2023group6/issues/607) [#347](https://github.com/bounswe/bounswe2023group6/issues/347) [#637](https://github.com/bounswe/bounswe2023group6/issues/637) [#491](https://github.com/bounswe/bounswe2023group6/issues/491) [#687](https://github.com/bounswe/bounswe2023group6/issues/687)
+- `Pull requests:` [#467](https://github.com/bounswe/bounswe2023group6/pull/467) [#540](https://github.com/bounswe/bounswe2023group6/pull/540) [#544](https://github.com/bounswe/bounswe2023group6/pull/544) [#607](https://github.com/bounswe/bounswe2023group6/pull/607) [#637](https://github.com/bounswe/bounswe2023group6/pull/637)
 
 ### Requirements Coverage
 | ID | Name | Backend Status | Frontend Status | Mobile Status |
