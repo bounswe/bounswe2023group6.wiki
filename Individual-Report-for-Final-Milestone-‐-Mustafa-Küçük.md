@@ -2,7 +2,7 @@
 
 - `Member:` Muhammet Mustafa Küçük - 2016400111- Group 6 - Mobile Team
     
-- `Responsibilities:` I have taken on the responsibilities of creating and designing the game page, creating and designing some part of the lfg page, establishing and linking game-related services, establishing and linking some lfg-related services, creating admin panel to approve game creation and evaluate post reports, designing the homepage, developing a cache manager, creating the bottom navigation bar, and creating a navigator to ensure page persistence and efficient routing across various pages. Moreover, I have been actively identifying and fixing bugs, and reviewing pull requests to enhance overall functionality.
+- `Responsibilities:` I have been taken responsibility for developing mobile base classes, designing the login and registration pages, and enhancing the features of the post and comments sections. I set up GitHub Actions for implementing a CI/CD pipeline. Additionally, I managed domain registration, server setup, SSL certification, and configured an Nginx reverse proxy to improve the system's architecture.
     
 - `Main contributions:`
     
