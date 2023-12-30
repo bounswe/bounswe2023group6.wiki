@@ -2,7 +2,7 @@
 
 - `Member:` Muhammet Mustafa Küçük - 2016400111- Group 6 - Mobile Team
     
-- `Responsibilities:` I have been taken responsibility for developing mobile base classes, designing the login and registration pages, and enhancing the features of the post and comments sections. I set up GitHub Actions for implementing a CI/CD pipeline. Additionally, I managed domain registration, server setup, SSL certification, and configured an Nginx reverse proxy to improve the system's architecture.
+- `Responsibilities:` I have been taken responsibility for developing mobile base classes, designing the login and registration pages, and enhancing the features of the post and comments sections. I set up GitHub Actions for implementing a CI/CD pipeline(docker build and deployment). Additionally, I managed domain registration, server setup, SSL certification, and configured an Nginx reverse proxy to improve the system's architecture.
     
 - `Main contributions:`
     
